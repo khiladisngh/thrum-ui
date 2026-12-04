@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-oss:
+    name: Verify MIT manifests and files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify MIT license, manifests, and source integrity
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const lic = fs.readFileSync("LICENSE", "utf8");
+            if (!lic.startsWith("MIT License")) throw new Error("Missing MIT LICENSE header");
+            const files = fs.readdirSync("registry/items").filter((f) => f.endsWith(".json"));
+            if (files.length === 0) throw new Error("No registry manifests found");
+            for (const f of files) {
+              const item = JSON.parse(fs.readFileSync(path.join("registry/items", f), "utf8"));
+              if (item?.meta?.tier !== "free") throw new Error("Non-free manifest in OSS repo: " + f);
+              for (const entry of item.files || []) {
+                if (!fs.existsSync(entry.path)) throw new Error("Missing source file " + entry.path + " for " + f);
+              }
+            }
+            console.log("Verified", files.length, "free MIT manifests and source files.");
+          '
