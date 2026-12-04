@@ -1,0 +1,215 @@
+{
+  "clock": {
+    "tags": [
+      "time",
+      "hour"
+    ],
+    "aliases": []
+  },
+  "calendar": {
+    "tags": [
+      "date",
+      "schedule"
+    ],
+    "aliases": []
+  },
+  "timer": {
+    "tags": [
+      "stopwatch",
+      "duration",
+      "countdown"
+    ],
+    "aliases": []
+  },
+  "history": {
+    "tags": [
+      "recent",
+      "past",
+      "audit"
+    ],
+    "aliases": []
+  },
+  "calendar-days": {
+    "tags": [
+      "month",
+      "dates",
+      "today"
+    ],
+    "aliases": []
+  },
+  "calendar-plus": {
+    "tags": [
+      "add event",
+      "new event"
+    ],
+    "aliases": []
+  },
+  "calendar-check": {
+    "tags": [
+      "scheduled",
+      "confirmed"
+    ],
+    "aliases": []
+  },
+  "calendar-range": {
+    "tags": [
+      "date range",
+      "period"
+    ],
+    "aliases": []
+  },
+  "hourglass": {
+    "tags": [
+      "waiting",
+      "pending"
+    ],
+    "aliases": []
+  },
+  "calendar-x": {
+    "tags": [
+      "cancelled",
+      "remove event"
+    ],
+    "aliases": []
+  },
+  "clock-alert": {
+    "tags": [
+      "overdue",
+      "late"
+    ],
+    "aliases": []
+  },
+  "alarm-clock": {
+    "tags": [
+      "wake up",
+      "alarm",
+      "morning",
+      "reminder",
+      "deadline"
+    ],
+    "aliases": []
+  },
+  "clock-plus": {
+    "tags": [
+      "add time",
+      "log time",
+      "extend",
+      "more time"
+    ],
+    "aliases": []
+  },
+  "clock-check": {
+    "tags": [
+      "on time",
+      "time approved",
+      "punctual",
+      "timesheet"
+    ],
+    "aliases": []
+  },
+  "timer-reset": {
+    "tags": [
+      "restart timer",
+      "reset stopwatch",
+      "start over",
+      "rewind"
+    ],
+    "aliases": []
+  },
+  "watch": {
+    "tags": [
+      "wristwatch",
+      "smartwatch",
+      "wearable",
+      "time"
+    ],
+    "aliases": []
+  },
+  "calendar-clock": {
+    "tags": [
+      "appointment",
+      "schedule",
+      "date and time",
+      "upcoming",
+      "reminder",
+      "cron"
+    ],
+    "aliases": []
+  },
+  "calendar-minus": {
+    "tags": [
+      "remove event",
+      "delete event",
+      "unschedule",
+      "remove date"
+    ],
+    "aliases": []
+  },
+  "calendar-search": {
+    "tags": [
+      "find date",
+      "find event",
+      "check availability",
+      "look up"
+    ],
+    "aliases": []
+  },
+  "calendar-sync": {
+    "tags": [
+      "refresh events",
+      "subscribe",
+      "recurring",
+      "import calendar",
+      "update"
+    ],
+    "aliases": []
+  },
+  "calendar-heart": {
+    "tags": [
+      "anniversary",
+      "special date",
+      "wedding",
+      "date night",
+      "birthday"
+    ],
+    "aliases": []
+  },
+  "calendar-week": {
+    "tags": [
+      "week view",
+      "weekly",
+      "seven days",
+      "sprint"
+    ],
+    "aliases": []
+  },
+  "calendar-arrow-right": {
+    "tags": [
+      "postpone",
+      "reschedule",
+      "move date",
+      "defer",
+      "next"
+    ],
+    "aliases": []
+  },
+  "snooze": {
+    "tags": [
+      "sleep",
+      "zzz",
+      "remind later",
+      "do not disturb",
+      "nap"
+    ],
+    "aliases": []
+  },
+  "globe-clock": {
+    "tags": [
+      "time zone",
+      "world clock",
+      "local time",
+      "region"
+    ],
+    "aliases": []
+  }
+}

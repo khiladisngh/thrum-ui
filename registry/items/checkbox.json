@@ -1,0 +1,36 @@
+{
+  "name": "checkbox",
+  "type": "registry:ui",
+  "title": "Checkbox",
+  "description": "A tick box with checked, unchecked and indeterminate states, in two sizes. A soft pair of clicks marks each change.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/checkbox.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "input",
+  "type": "registry:ui",
+  "title": "Input",
+  "description": "A one-line native text field that follows the theme, with focus, disabled and invalid states.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/input.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "tabs",
+  "type": "registry:ui",
+  "title": "Tabs",
+  "description": "Tabbed views with an indicator that slides to the selected tab. Underline or pill, horizontal or vertical, and a long list scrolls to keep the selected tab in view.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/tabs.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "navigation"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Navigation",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

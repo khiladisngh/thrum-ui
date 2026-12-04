@@ -1,0 +1,40 @@
+{
+  "name": "theme-switcher",
+  "type": "registry:ui",
+  "title": "Theme switcher",
+  "description": "A light, dark and system theme control as a segmented row, a single toggle or a menu. It reports the choice and leaves applying it to the app.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/button",
+    "@thrum/toggle-group"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/theme-switcher.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs",
+    "theming"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "select",
+      "open",
+      "close"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "sheet",
+  "type": "registry:ui",
+  "title": "Sheet",
+  "description": "A panel that slides in from an edge of the screen and holds the focus: filters, details, navigation. Four sides, four sizes, and content that scrolls inside.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/sheet.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

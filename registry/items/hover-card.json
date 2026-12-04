@@ -1,0 +1,31 @@
+{
+  "name": "hover-card",
+  "type": "registry:ui",
+  "title": "Hover card",
+  "description": "A preview card for a link, shown when the pointer rests on the link or the keyboard focuses it. The link works without it, so the card only repeats what the target says.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/ui/hover-card.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "combobox",
+  "type": "registry:ui",
+  "title": "Combobox",
+  "description": "A text field that filters a list and holds one option: groups, options loaded as the reader types with a loading row, an empty row, a clear button and an option to create a new entry.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/combobox.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "open",
+      "close",
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

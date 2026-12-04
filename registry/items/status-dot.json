@@ -1,0 +1,42 @@
+{
+  "name": "status-dot",
+  "type": "registry:ui",
+  "title": "Status dot",
+  "description": "A small coloured dot before a word that names a state: operational, degraded, down, offline. A live state can pulse.",
+  "registryDependencies": [
+    "@thrum/thrum-chart"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/status-dot.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "css": {
+    "@keyframes status-dot-pulse": {
+      "from": {
+        "scale": "1",
+        "opacity": "0.6"
+      },
+      "to": {
+        "scale": "2.75",
+        "opacity": "0"
+      }
+    }
+  },
+  "categories": [
+    "display"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

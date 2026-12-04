@@ -1,0 +1,41 @@
+{
+  "name": "context-menu",
+  "type": "registry:ui",
+  "title": "Context menu",
+  "description": "The menu of an area, opened where the pointer is by a right-click, a long press, the menu key or Shift+F10. It has the same items as the dropdown menu.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/context-menu.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays",
+    "menus"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close",
+      "select",
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

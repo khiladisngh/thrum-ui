@@ -1,0 +1,30 @@
+{
+  "name": "fieldset",
+  "type": "registry:ui",
+  "title": "Fieldset",
+  "description": "Groups related fields under a legend and a description. Disabling the group disables every control inside it.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/fieldset.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

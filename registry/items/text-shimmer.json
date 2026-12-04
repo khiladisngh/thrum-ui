@@ -1,0 +1,37 @@
+{
+  "name": "text-shimmer",
+  "type": "registry:ui",
+  "title": "Text shimmer",
+  "description": "Text with a band of light travelling across it, for loading and thinking labels. The words keep their contrast at every frame and stand still under reduced motion.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/text-shimmer.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "css": {
+    "@keyframes text-shimmer-sweep": {
+      "from": {
+        "background-position": "100% 0"
+      },
+      "to": {
+        "background-position": "0 0"
+      }
+    }
+  },
+  "categories": [
+    "effects"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Effects",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

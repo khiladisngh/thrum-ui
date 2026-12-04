@@ -1,0 +1,90 @@
+{
+  "drill": {
+    "tags": [
+      "power tool",
+      "bore",
+      "screw",
+      "diy",
+      "construction"
+    ],
+    "aliases": []
+  },
+  "hammer": {
+    "tags": [
+      "build",
+      "nail",
+      "repair",
+      "construction",
+      "diy"
+    ],
+    "aliases": []
+  },
+  "hard-hat": {
+    "tags": [
+      "helmet",
+      "construction",
+      "safety",
+      "site",
+      "worker",
+      "under construction"
+    ],
+    "aliases": []
+  },
+  "ladder": {
+    "tags": [
+      "climb",
+      "steps",
+      "rungs",
+      "levels",
+      "career ladder"
+    ],
+    "aliases": []
+  },
+  "nut": {
+    "tags": [
+      "hex nut",
+      "bolt",
+      "fastener",
+      "hardware",
+      "fitting"
+    ],
+    "aliases": []
+  },
+  "saw": {
+    "tags": [
+      "cut",
+      "wood",
+      "carpentry",
+      "hand saw",
+      "trim"
+    ],
+    "aliases": []
+  },
+  "shovel": {
+    "tags": [
+      "dig",
+      "spade",
+      "garden",
+      "snow",
+      "excavate"
+    ],
+    "aliases": []
+  },
+  "toolbox": {
+    "tags": [
+      "toolkit",
+      "repair kit",
+      "utilities",
+      "maintenance"
+    ],
+    "aliases": []
+  },
+  "wrench": {
+    "tags": [
+      "tool",
+      "fix",
+      "maintenance"
+    ],
+    "aliases": []
+  }
+}

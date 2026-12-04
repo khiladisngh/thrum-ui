@@ -1,0 +1,34 @@
+{
+  "name": "pagination",
+  "type": "registry:ui",
+  "title": "Pagination",
+  "description": "Page navigation with numbered pages, ellipses, previous and next, an optional rows-per-page select, and a compact form for narrow containers.",
+  "registryDependencies": [
+    "@thrum/button",
+    "@thrum/native-select",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/pagination.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "navigation"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Navigation",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

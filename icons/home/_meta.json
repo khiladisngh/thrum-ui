@@ -1,0 +1,251 @@
+{
+  "sofa": {
+    "tags": [
+      "couch",
+      "settee",
+      "living room",
+      "furniture",
+      "seating",
+      "lounge"
+    ],
+    "aliases": []
+  },
+  "armchair": {
+    "tags": [
+      "chair",
+      "seat",
+      "living room",
+      "furniture",
+      "reading corner"
+    ],
+    "aliases": []
+  },
+  "bed": {
+    "tags": [
+      "bedroom",
+      "sleep",
+      "accommodation",
+      "furniture",
+      "rest",
+      "overnight stay"
+    ],
+    "aliases": []
+  },
+  "lamp": {
+    "tags": [
+      "table lamp",
+      "light",
+      "bedside",
+      "lighting",
+      "desk lamp"
+    ],
+    "aliases": []
+  },
+  "ceiling-lamp": {
+    "tags": [
+      "pendant",
+      "hanging light",
+      "lighting",
+      "chandelier",
+      "dining room"
+    ],
+    "aliases": []
+  },
+  "door-open": {
+    "tags": [
+      "doorway",
+      "entrance",
+      "enter",
+      "leave",
+      "room available"
+    ],
+    "aliases": []
+  },
+  "door-closed": {
+    "tags": [
+      "door",
+      "entrance",
+      "exit",
+      "room",
+      "occupied"
+    ],
+    "aliases": []
+  },
+  "window": {
+    "tags": [
+      "casement",
+      "glass pane",
+      "view",
+      "ventilation",
+      "daylight"
+    ],
+    "aliases": []
+  },
+  "bathtub": {
+    "tags": [
+      "bath",
+      "tub",
+      "bathroom",
+      "soak",
+      "washing"
+    ],
+    "aliases": []
+  },
+  "shower": {
+    "tags": [
+      "bathroom",
+      "shower head",
+      "wash",
+      "rinse",
+      "hygiene"
+    ],
+    "aliases": []
+  },
+  "toilet": {
+    "tags": [
+      "wc",
+      "restroom",
+      "lavatory",
+      "bathroom",
+      "washroom",
+      "loo"
+    ],
+    "aliases": []
+  },
+  "washing-machine": {
+    "tags": [
+      "laundry",
+      "washer",
+      "tumble dryer",
+      "appliance",
+      "clothes"
+    ],
+    "aliases": []
+  },
+  "refrigerator": {
+    "tags": [
+      "fridge",
+      "freezer",
+      "kitchen",
+      "appliance",
+      "cold storage"
+    ],
+    "aliases": []
+  },
+  "microwave": {
+    "tags": [
+      "microwave oven",
+      "reheat",
+      "kitchen",
+      "appliance",
+      "defrost"
+    ],
+    "aliases": []
+  },
+  "oven": {
+    "tags": [
+      "stove",
+      "cooker",
+      "range",
+      "hob",
+      "baking",
+      "kitchen"
+    ],
+    "aliases": []
+  },
+  "fan": {
+    "tags": [
+      "ventilator",
+      "cooling",
+      "airflow",
+      "propeller",
+      "ventilation"
+    ],
+    "aliases": []
+  },
+  "air-conditioner": {
+    "tags": [
+      "ac unit",
+      "cooling",
+      "climate control",
+      "hvac",
+      "split unit"
+    ],
+    "aliases": []
+  },
+  "thermostat": {
+    "tags": [
+      "temperature control",
+      "heating",
+      "climate control",
+      "smart heating",
+      "room temperature",
+      "heater"
+    ],
+    "aliases": []
+  },
+  "broom": {
+    "tags": [
+      "sweep",
+      "clean up",
+      "housekeeping",
+      "clear cache",
+      "tidy",
+      "chores"
+    ],
+    "aliases": []
+  },
+  "plant-pot": {
+    "tags": [
+      "houseplant",
+      "potted plant",
+      "gardening",
+      "greenery",
+      "decor"
+    ],
+    "aliases": []
+  },
+  "faucet": {
+    "tags": [
+      "tap",
+      "water supply",
+      "plumbing",
+      "sink",
+      "utilities",
+      "drip"
+    ],
+    "aliases": []
+  },
+  "fire-extinguisher": {
+    "tags": [
+      "fire safety",
+      "emergency",
+      "put out",
+      "hazard",
+      "safety equipment"
+    ],
+    "aliases": []
+  },
+  "candle": {
+    "tags": [
+      "candlelight",
+      "flame",
+      "wax",
+      "cosy",
+      "memorial",
+      "power cut"
+    ],
+    "aliases": []
+  },
+  "stroller": {
+    "tags": [
+      "pram",
+      "buggy",
+      "pushchair",
+      "baby carriage",
+      "parenting",
+      "newborn"
+    ],
+    "aliases": []
+  }
+}

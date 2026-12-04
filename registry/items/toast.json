@@ -1,0 +1,39 @@
+{
+  "name": "toast",
+  "type": "registry:ui",
+  "title": "Toast",
+  "description": "Short notices that stack in a corner of the screen and leave on their own. A toast() function raises them from anywhere, with success, warning, error and promise types, an action button and swipe to dismiss.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/thrum-chart",
+    "@thrum/button"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/toast.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "success",
+      "warn",
+      "error"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "date-input",
+  "type": "registry:ui",
+  "title": "Date input",
+  "description": "A date typed in segments, day, month and year in the locale's order, with digits that move on by themselves, arrow keys, limits and a hidden input for forms.",
+  "registryDependencies": [
+    "@thrum/calendar",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/date-input.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs",
+    "dates"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "tick"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

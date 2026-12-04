@@ -1,0 +1,360 @@
+{
+  "anchor": {
+    "tags": [
+      "harbour",
+      "harbor",
+      "port",
+      "marine",
+      "nautical",
+      "dock"
+    ],
+    "aliases": []
+  },
+  "beach-umbrella": {
+    "tags": [
+      "parasol",
+      "sunshade",
+      "beach",
+      "vacation",
+      "holiday",
+      "seaside"
+    ],
+    "aliases": []
+  },
+  "bike": {
+    "tags": [
+      "bicycle",
+      "cycling",
+      "cycle",
+      "bike lane",
+      "ride"
+    ],
+    "aliases": []
+  },
+  "bus": {
+    "tags": [
+      "coach",
+      "public transport",
+      "transit",
+      "shuttle",
+      "bus stop"
+    ],
+    "aliases": []
+  },
+  "car": {
+    "tags": [
+      "automobile",
+      "vehicle",
+      "auto",
+      "drive",
+      "ride",
+      "rental"
+    ],
+    "aliases": []
+  },
+  "compass": {
+    "tags": [
+      "direction",
+      "north",
+      "explore",
+      "orientation",
+      "discover"
+    ],
+    "aliases": []
+  },
+  "elevator": {
+    "tags": [
+      "lift",
+      "floors",
+      "building access",
+      "step-free",
+      "up and down"
+    ],
+    "aliases": []
+  },
+  "ev-charger": {
+    "tags": [
+      "charging station",
+      "electric vehicle",
+      "electric car",
+      "charge point",
+      "recharge"
+    ],
+    "aliases": []
+  },
+  "footprints": {
+    "tags": [
+      "footsteps",
+      "steps",
+      "walking",
+      "walk",
+      "tracks",
+      "trail"
+    ],
+    "aliases": []
+  },
+  "fuel": {
+    "tags": [
+      "petrol",
+      "gas station",
+      "gasoline",
+      "petrol pump",
+      "diesel",
+      "refuel"
+    ],
+    "aliases": []
+  },
+  "globe": {
+    "tags": [
+      "world",
+      "web",
+      "language",
+      "earth",
+      "internet"
+    ],
+    "aliases": []
+  },
+  "helicopter": {
+    "tags": [
+      "chopper",
+      "aircraft",
+      "air rescue",
+      "heliport",
+      "rotor"
+    ],
+    "aliases": []
+  },
+  "locate": {
+    "tags": [
+      "my location",
+      "gps",
+      "find me",
+      "recenter",
+      "current position"
+    ],
+    "aliases": []
+  },
+  "luggage": {
+    "tags": [
+      "suitcase",
+      "baggage",
+      "trolley case",
+      "carry-on",
+      "packing",
+      "trip"
+    ],
+    "aliases": []
+  },
+  "map": {
+    "tags": [
+      "atlas",
+      "folded map",
+      "directions",
+      "navigation",
+      "area"
+    ],
+    "aliases": []
+  },
+  "map-pin": {
+    "tags": [
+      "location",
+      "marker",
+      "place"
+    ],
+    "aliases": []
+  },
+  "map-pin-check": {
+    "tags": [
+      "verified address",
+      "arrived",
+      "visited",
+      "confirmed location",
+      "check-in"
+    ],
+    "aliases": []
+  },
+  "map-pin-plus": {
+    "tags": [
+      "add location",
+      "new place",
+      "add address",
+      "drop pin",
+      "marker"
+    ],
+    "aliases": []
+  },
+  "navigation-arrow": {
+    "tags": [
+      "gps",
+      "heading",
+      "current location",
+      "directions",
+      "turn-by-turn"
+    ],
+    "aliases": []
+  },
+  "parking": {
+    "tags": [
+      "car park",
+      "parking lot",
+      "park",
+      "garage",
+      "parking space"
+    ],
+    "aliases": []
+  },
+  "passport": {
+    "tags": [
+      "travel document",
+      "visa",
+      "border control",
+      "immigration",
+      "identity document"
+    ],
+    "aliases": []
+  },
+  "plane": {
+    "tags": [
+      "airplane",
+      "aeroplane",
+      "flight",
+      "airport",
+      "air travel",
+      "aircraft"
+    ],
+    "aliases": []
+  },
+  "road": {
+    "tags": [
+      "street",
+      "highway",
+      "motorway",
+      "lane",
+      "drive"
+    ],
+    "aliases": []
+  },
+  "route": {
+    "tags": [
+      "path",
+      "itinerary",
+      "directions",
+      "journey",
+      "waypoints",
+      "trip"
+    ],
+    "aliases": []
+  },
+  "sailboat": {
+    "tags": [
+      "sailing",
+      "yacht",
+      "boat",
+      "regatta",
+      "marina"
+    ],
+    "aliases": []
+  },
+  "ship": {
+    "tags": [
+      "boat",
+      "ferry",
+      "cruise",
+      "vessel",
+      "shipping",
+      "freight"
+    ],
+    "aliases": []
+  },
+  "signpost": {
+    "tags": [
+      "directions",
+      "guidepost",
+      "crossroads",
+      "wayfinding",
+      "milestone"
+    ],
+    "aliases": []
+  },
+  "stairs": {
+    "tags": [
+      "staircase",
+      "steps",
+      "stairway",
+      "climb",
+      "floor"
+    ],
+    "aliases": []
+  },
+  "steering-wheel": {
+    "tags": [
+      "driving",
+      "driver",
+      "drive",
+      "wheel",
+      "car controls"
+    ],
+    "aliases": []
+  },
+  "taxi": {
+    "tags": [
+      "cab",
+      "ride",
+      "ride hailing",
+      "airport transfer",
+      "pickup"
+    ],
+    "aliases": []
+  },
+  "traffic-light": {
+    "tags": [
+      "stoplight",
+      "traffic signal",
+      "semaphore",
+      "intersection",
+      "red light"
+    ],
+    "aliases": []
+  },
+  "train": {
+    "tags": [
+      "railway",
+      "rail",
+      "metro",
+      "subway",
+      "station",
+      "commute"
+    ],
+    "aliases": []
+  },
+  "tram": {
+    "tags": [
+      "streetcar",
+      "trolley",
+      "light rail",
+      "public transport",
+      "tramway"
+    ],
+    "aliases": []
+  },
+  "u-turn": {
+    "tags": [
+      "turn around",
+      "turn back",
+      "go back",
+      "reverse direction",
+      "detour"
+    ],
+    "aliases": []
+  },
+  "traffic-cone": {
+    "tags": [
+      "road work",
+      "construction",
+      "under construction",
+      "barrier",
+      "caution"
+    ],
+    "aliases": []
+  }
+}

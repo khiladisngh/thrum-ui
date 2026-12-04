@@ -1,0 +1,163 @@
+{
+  "flask": {
+    "tags": [
+      "experiment",
+      "test",
+      "lab",
+      "sandbox"
+    ],
+    "aliases": []
+  },
+  "graduation-cap": {
+    "tags": [
+      "mortarboard",
+      "degree",
+      "university",
+      "student",
+      "course",
+      "learning",
+      "teacher"
+    ],
+    "aliases": []
+  },
+  "library": {
+    "tags": [
+      "bookshelf",
+      "books",
+      "collection",
+      "catalog",
+      "reading",
+      "resources"
+    ],
+    "aliases": []
+  },
+  "books": {
+    "tags": [
+      "stack of books",
+      "reading list",
+      "textbooks",
+      "study",
+      "literature"
+    ],
+    "aliases": []
+  },
+  "backpack": {
+    "tags": [
+      "school bag",
+      "rucksack",
+      "knapsack",
+      "student",
+      "travel",
+      "hiking"
+    ],
+    "aliases": []
+  },
+  "microscope": {
+    "tags": [
+      "lab",
+      "biology",
+      "examine",
+      "research",
+      "magnify",
+      "science"
+    ],
+    "aliases": []
+  },
+  "test-tube": {
+    "tags": [
+      "lab",
+      "sample",
+      "chemistry",
+      "experiment",
+      "vial",
+      "blood test"
+    ],
+    "aliases": []
+  },
+  "beaker": {
+    "tags": [
+      "lab",
+      "chemistry",
+      "measure",
+      "experiment",
+      "glass",
+      "liquid"
+    ],
+    "aliases": []
+  },
+  "dna": {
+    "tags": [
+      "genetics",
+      "gene",
+      "helix",
+      "biology",
+      "genome",
+      "heredity"
+    ],
+    "aliases": []
+  },
+  "magnet": {
+    "tags": [
+      "horseshoe",
+      "attract",
+      "attraction",
+      "lead magnet",
+      "snap",
+      "physics"
+    ],
+    "aliases": []
+  },
+  "pencil-ruler": {
+    "tags": [
+      "stationery",
+      "design tools",
+      "drafting",
+      "geometry",
+      "craft",
+      "assignment"
+    ],
+    "aliases": []
+  },
+  "exam": {
+    "tags": [
+      "test",
+      "quiz",
+      "graded paper",
+      "score",
+      "assessment",
+      "homework"
+    ],
+    "aliases": []
+  },
+  "protractor": {
+    "tags": [
+      "angle",
+      "degrees",
+      "geometry",
+      "measure",
+      "math"
+    ],
+    "aliases": []
+  },
+  "drafting-compass": {
+    "tags": [
+      "pair of compasses",
+      "draw circle",
+      "geometry",
+      "architecture",
+      "technical drawing"
+    ],
+    "aliases": []
+  },
+  "molecule": {
+    "tags": [
+      "chemistry",
+      "compound",
+      "atoms",
+      "formula",
+      "science",
+      "water"
+    ],
+    "aliases": []
+  }
+}

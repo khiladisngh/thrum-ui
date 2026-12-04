@@ -1,0 +1,466 @@
+{
+  "play": {
+    "tags": [
+      "start",
+      "run"
+    ],
+    "aliases": []
+  },
+  "shuffle": {
+    "tags": [
+      "random",
+      "mix"
+    ],
+    "aliases": []
+  },
+  "pause": {
+    "tags": [
+      "hold",
+      "suspend"
+    ],
+    "aliases": []
+  },
+  "volume": {
+    "tags": [
+      "speaker",
+      "sound",
+      "audio"
+    ],
+    "aliases": []
+  },
+  "volume-off": {
+    "tags": [
+      "mute",
+      "silent"
+    ],
+    "aliases": []
+  },
+  "mic": {
+    "tags": [
+      "microphone",
+      "record"
+    ],
+    "aliases": []
+  },
+  "waveform": {
+    "tags": [
+      "audio",
+      "signal",
+      "sound wave"
+    ],
+    "aliases": []
+  },
+  "image": {
+    "tags": [
+      "photo",
+      "picture"
+    ],
+    "aliases": []
+  },
+  "stop": {
+    "tags": [
+      "end",
+      "halt"
+    ],
+    "aliases": []
+  },
+  "skip-back": {
+    "tags": [
+      "previous track",
+      "previous"
+    ],
+    "aliases": []
+  },
+  "skip-forward": {
+    "tags": [
+      "next track",
+      "next"
+    ],
+    "aliases": []
+  },
+  "repeat": {
+    "tags": [
+      "loop",
+      "cycle"
+    ],
+    "aliases": []
+  },
+  "volume-low": {
+    "tags": [
+      "quiet",
+      "soft"
+    ],
+    "aliases": []
+  },
+  "mic-off": {
+    "tags": [
+      "muted microphone",
+      "mute"
+    ],
+    "aliases": []
+  },
+  "headphones": {
+    "tags": [
+      "audio",
+      "listen"
+    ],
+    "aliases": []
+  },
+  "music": {
+    "tags": [
+      "note",
+      "song"
+    ],
+    "aliases": []
+  },
+  "audio-lines": {
+    "tags": [
+      "equalizer",
+      "levels"
+    ],
+    "aliases": []
+  },
+  "camera": {
+    "tags": [
+      "photo",
+      "capture"
+    ],
+    "aliases": []
+  },
+  "vibrate": {
+    "tags": [
+      "haptic",
+      "buzz"
+    ],
+    "aliases": []
+  },
+  "fast-forward": {
+    "tags": [
+      "speed up",
+      "seek forward",
+      "skip ahead",
+      "double speed"
+    ],
+    "aliases": []
+  },
+  "rewind": {
+    "tags": [
+      "fast backward",
+      "seek back",
+      "go back",
+      "replay"
+    ],
+    "aliases": []
+  },
+  "circle-play": {
+    "tags": [
+      "play button",
+      "start",
+      "watch",
+      "resume",
+      "video"
+    ],
+    "aliases": []
+  },
+  "circle-pause": {
+    "tags": [
+      "pause button",
+      "hold",
+      "suspend",
+      "paused"
+    ],
+    "aliases": []
+  },
+  "circle-stop": {
+    "tags": [
+      "stop button",
+      "end",
+      "halt",
+      "cancel run",
+      "stop recording"
+    ],
+    "aliases": []
+  },
+  "eject": {
+    "tags": [
+      "unmount",
+      "remove disk",
+      "safely remove",
+      "open tray"
+    ],
+    "aliases": []
+  },
+  "play-pause": {
+    "tags": [
+      "toggle playback",
+      "media key",
+      "resume",
+      "hold"
+    ],
+    "aliases": []
+  },
+  "repeat-once": {
+    "tags": [
+      "repeat one",
+      "loop one",
+      "loop track",
+      "replay song"
+    ],
+    "aliases": []
+  },
+  "list-music": {
+    "tags": [
+      "playlist",
+      "queue",
+      "setlist",
+      "songs",
+      "tracks"
+    ],
+    "aliases": []
+  },
+  "list-video": {
+    "tags": [
+      "video playlist",
+      "watch list",
+      "queue",
+      "up next",
+      "episodes"
+    ],
+    "aliases": []
+  },
+  "disc": {
+    "tags": [
+      "cd",
+      "dvd",
+      "vinyl",
+      "record",
+      "album",
+      "compact disc"
+    ],
+    "aliases": []
+  },
+  "cassette": {
+    "tags": [
+      "tape",
+      "mixtape",
+      "audio tape",
+      "retro music",
+      "recording"
+    ],
+    "aliases": []
+  },
+  "speaker": {
+    "tags": [
+      "loudspeaker",
+      "cabinet",
+      "hi-fi",
+      "stereo",
+      "sound system"
+    ],
+    "aliases": []
+  },
+  "mic-vocal": {
+    "tags": [
+      "handheld microphone",
+      "singer",
+      "karaoke",
+      "vocals",
+      "lyrics"
+    ],
+    "aliases": []
+  },
+  "podcast": {
+    "tags": [
+      "show",
+      "episode",
+      "broadcast",
+      "host",
+      "on air"
+    ],
+    "aliases": []
+  },
+  "piano": {
+    "tags": [
+      "keyboard",
+      "keys",
+      "midi",
+      "instrument",
+      "synthesizer"
+    ],
+    "aliases": []
+  },
+  "drum": {
+    "tags": [
+      "snare",
+      "percussion",
+      "beat",
+      "drumsticks",
+      "instrument"
+    ],
+    "aliases": []
+  },
+  "film": {
+    "tags": [
+      "movie",
+      "cinema",
+      "film strip",
+      "reel",
+      "footage"
+    ],
+    "aliases": []
+  },
+  "clapperboard": {
+    "tags": [
+      "clapper",
+      "slate",
+      "movie",
+      "scene",
+      "take",
+      "director"
+    ],
+    "aliases": []
+  },
+  "tv": {
+    "tags": [
+      "television",
+      "channel",
+      "broadcast",
+      "watch",
+      "show"
+    ],
+    "aliases": []
+  },
+  "projector": {
+    "tags": [
+      "beamer",
+      "slideshow",
+      "home cinema",
+      "meeting room",
+      "present"
+    ],
+    "aliases": []
+  },
+  "screencast": {
+    "tags": [
+      "screen recording",
+      "video tutorial",
+      "demo",
+      "webinar",
+      "stream"
+    ],
+    "aliases": []
+  },
+  "cast": {
+    "tags": [
+      "stream to tv",
+      "mirror screen",
+      "send to device",
+      "wireless display"
+    ],
+    "aliases": []
+  },
+  "image-plus": {
+    "tags": [
+      "add photo",
+      "add picture",
+      "upload image",
+      "new image"
+    ],
+    "aliases": []
+  },
+  "image-off": {
+    "tags": [
+      "no photo",
+      "broken image",
+      "hide picture",
+      "missing image"
+    ],
+    "aliases": []
+  },
+  "images": {
+    "tags": [
+      "gallery",
+      "photos",
+      "album",
+      "pictures",
+      "photo library"
+    ],
+    "aliases": []
+  },
+  "camera-off": {
+    "tags": [
+      "no photos",
+      "photography forbidden",
+      "camera disabled",
+      "no camera"
+    ],
+    "aliases": []
+  },
+  "camera-switch": {
+    "tags": [
+      "flip camera",
+      "front camera",
+      "rear camera",
+      "selfie",
+      "reverse camera"
+    ],
+    "aliases": []
+  },
+  "aperture": {
+    "tags": [
+      "iris",
+      "f-stop",
+      "shutter",
+      "lens opening",
+      "exposure"
+    ],
+    "aliases": []
+  },
+  "focus": {
+    "tags": [
+      "autofocus",
+      "viewfinder",
+      "focus point",
+      "center",
+      "focus mode"
+    ],
+    "aliases": []
+  },
+  "captions": {
+    "tags": [
+      "subtitles",
+      "closed captions",
+      "cc",
+      "transcript"
+    ],
+    "aliases": []
+  },
+  "picture-in-picture": {
+    "tags": [
+      "pip",
+      "mini player",
+      "floating video",
+      "pop out"
+    ],
+    "aliases": []
+  },
+  "webcam": {
+    "tags": [
+      "web camera",
+      "video call",
+      "live stream",
+      "usb camera"
+    ],
+    "aliases": []
+  },
+  "music-note": {
+    "tags": [
+      "eighth note",
+      "quaver",
+      "song",
+      "melody",
+      "tune"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "label",
+  "type": "registry:ui",
+  "title": "Label",
+  "description": "The caption of a control: a native label with a required marker, which dims when its control is disabled.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/label.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

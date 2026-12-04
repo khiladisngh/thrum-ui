@@ -1,0 +1,38 @@
+{
+  "name": "bar-chart",
+  "type": "registry:ui",
+  "title": "Bar chart",
+  "description": "One series as vertical bars that grow from the zero line, with value lines, a reading cursor and a readout. Works with the pointer, touch and the arrow keys.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-chart",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/bar-chart.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "charts"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Charts",
+    "sound": [
+      "tick"
+    ],
+    "history": [
+      { "version": "1.0.1", "date": "2026-12-03", "note": "Corners follow the project's --radius, down to square." },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

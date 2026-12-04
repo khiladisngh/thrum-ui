@@ -1,0 +1,134 @@
+{
+  "bot": {
+    "tags": [
+      "robot",
+      "agent",
+      "ai"
+    ],
+    "aliases": []
+  },
+  "sparkles": {
+    "tags": [
+      "ai",
+      "magic",
+      "new"
+    ],
+    "aliases": []
+  },
+  "sparkle": {
+    "tags": [
+      "ai",
+      "magic",
+      "generate",
+      "assistant",
+      "new"
+    ],
+    "aliases": []
+  },
+  "wand": {
+    "tags": [
+      "magic wand",
+      "magic",
+      "auto fix",
+      "enhance",
+      "effects"
+    ],
+    "aliases": []
+  },
+  "neural-network": {
+    "tags": [
+      "deep learning",
+      "machine learning",
+      "model",
+      "nodes",
+      "layers"
+    ],
+    "aliases": []
+  },
+  "message-sparkle": {
+    "tags": [
+      "ai chat",
+      "ai reply",
+      "assistant",
+      "suggested reply",
+      "prompt"
+    ],
+    "aliases": []
+  },
+  "file-sparkle": {
+    "tags": [
+      "ai document",
+      "generate document",
+      "ai summary",
+      "draft"
+    ],
+    "aliases": []
+  },
+  "image-sparkle": {
+    "tags": [
+      "ai image",
+      "generate image",
+      "text to image",
+      "enhance photo"
+    ],
+    "aliases": []
+  },
+  "search-sparkle": {
+    "tags": [
+      "ai search",
+      "smart search",
+      "semantic search",
+      "ask ai"
+    ],
+    "aliases": []
+  },
+  "pencil-sparkle": {
+    "tags": [
+      "ai writing",
+      "ai edit",
+      "rewrite",
+      "improve writing",
+      "draft"
+    ],
+    "aliases": []
+  },
+  "bot-off": {
+    "tags": [
+      "ai off",
+      "disable assistant",
+      "no robots",
+      "agent stopped"
+    ],
+    "aliases": []
+  },
+  "bot-message": {
+    "tags": [
+      "chatbot",
+      "robot",
+      "ai chat",
+      "support bot",
+      "assistant"
+    ],
+    "aliases": []
+  },
+  "automation": {
+    "tags": [
+      "automatic",
+      "auto run",
+      "autopilot",
+      "scheduled",
+      "trigger"
+    ],
+    "aliases": []
+  },
+  "text-sparkle": {
+    "tags": [
+      "generate text",
+      "ai writing",
+      "summarize",
+      "copywriting",
+      "autocomplete"
+    ],
+    "aliases": []
+  }
+}

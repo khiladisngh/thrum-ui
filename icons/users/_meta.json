@@ -1,0 +1,291 @@
+{
+  "circle-user": {
+    "tags": [
+      "avatar",
+      "account"
+    ],
+    "aliases": []
+  },
+  "user-check": {
+    "tags": [
+      "verified",
+      "approved"
+    ],
+    "aliases": []
+  },
+  "user-cog": {
+    "tags": [
+      "account settings",
+      "role"
+    ],
+    "aliases": []
+  },
+  "user-minus": {
+    "tags": [
+      "remove member",
+      "remove"
+    ],
+    "aliases": []
+  },
+  "user-plus": {
+    "tags": [
+      "invite",
+      "add member",
+      "signup"
+    ],
+    "aliases": []
+  },
+  "user-x": {
+    "tags": [
+      "block",
+      "remove"
+    ],
+    "aliases": []
+  },
+  "user": {
+    "tags": [
+      "person",
+      "account",
+      "profile"
+    ],
+    "aliases": []
+  },
+  "users": {
+    "tags": [
+      "people",
+      "team",
+      "group",
+      "crm"
+    ],
+    "aliases": []
+  },
+  "users-three": {
+    "tags": [
+      "people",
+      "team",
+      "group",
+      "crowd",
+      "community",
+      "members"
+    ],
+    "aliases": []
+  },
+  "users-plus": {
+    "tags": [
+      "invite",
+      "add people",
+      "add members",
+      "new group",
+      "new team"
+    ],
+    "aliases": []
+  },
+  "user-search": {
+    "tags": [
+      "find person",
+      "people search",
+      "look up",
+      "recruiting",
+      "lead"
+    ],
+    "aliases": []
+  },
+  "user-pen": {
+    "tags": [
+      "edit profile",
+      "rename",
+      "edit account",
+      "author",
+      "update details"
+    ],
+    "aliases": []
+  },
+  "user-heart": {
+    "tags": [
+      "follower",
+      "favourite",
+      "fan",
+      "loved one",
+      "close friend"
+    ],
+    "aliases": []
+  },
+  "user-lock": {
+    "tags": [
+      "private account",
+      "locked account",
+      "permissions",
+      "restricted",
+      "access"
+    ],
+    "aliases": []
+  },
+  "user-clock": {
+    "tags": [
+      "pending",
+      "waiting",
+      "last seen",
+      "shift",
+      "temporary access"
+    ],
+    "aliases": []
+  },
+  "user-speaking": {
+    "tags": [
+      "talking",
+      "speaker",
+      "voice",
+      "announce",
+      "speech",
+      "presenter"
+    ],
+    "aliases": []
+  },
+  "square-user": {
+    "tags": [
+      "avatar",
+      "profile picture",
+      "account",
+      "portrait",
+      "contact"
+    ],
+    "aliases": []
+  },
+  "id-card": {
+    "tags": [
+      "identity",
+      "licence",
+      "identification",
+      "membership",
+      "passport",
+      "kyc"
+    ],
+    "aliases": []
+  },
+  "id-badge": {
+    "tags": [
+      "name tag",
+      "lanyard",
+      "employee",
+      "staff pass",
+      "conference",
+      "visitor"
+    ],
+    "aliases": []
+  },
+  "address-book": {
+    "tags": [
+      "contacts",
+      "phone book",
+      "directory",
+      "people",
+      "rolodex"
+    ],
+    "aliases": []
+  },
+  "baby": {
+    "tags": [
+      "infant",
+      "newborn",
+      "child",
+      "toddler",
+      "nursery",
+      "parenting"
+    ],
+    "aliases": []
+  },
+  "family": {
+    "tags": [
+      "parents",
+      "children",
+      "household",
+      "kids",
+      "relatives"
+    ],
+    "aliases": []
+  },
+  "crown": {
+    "tags": [
+      "owner",
+      "admin",
+      "king",
+      "queen",
+      "premium",
+      "vip"
+    ],
+    "aliases": []
+  },
+  "person": {
+    "tags": [
+      "human",
+      "body",
+      "adult",
+      "figure",
+      "standing",
+      "pedestrian"
+    ],
+    "aliases": []
+  },
+  "person-walking": {
+    "tags": [
+      "pedestrian",
+      "walk",
+      "steps",
+      "on foot",
+      "hiking",
+      "exercise"
+    ],
+    "aliases": []
+  },
+  "gender-male": {
+    "tags": [
+      "man",
+      "men",
+      "mars",
+      "sex",
+      "boy"
+    ],
+    "aliases": []
+  },
+  "gender-female": {
+    "tags": [
+      "woman",
+      "women",
+      "venus",
+      "sex",
+      "girl"
+    ],
+    "aliases": []
+  },
+  "user-switch": {
+    "tags": [
+      "change account",
+      "swap user",
+      "impersonate",
+      "reassign",
+      "handover"
+    ],
+    "aliases": []
+  },
+  "user-dashed": {
+    "tags": [
+      "guest",
+      "anonymous",
+      "placeholder",
+      "unknown",
+      "empty seat"
+    ],
+    "aliases": []
+  },
+  "person-raised-hand": {
+    "tags": [
+      "volunteer",
+      "question",
+      "attention",
+      "wave",
+      "hail",
+      "participate"
+    ],
+    "aliases": []
+  }
+}

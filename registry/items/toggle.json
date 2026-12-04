@@ -1,0 +1,36 @@
+{
+  "name": "toggle",
+  "type": "registry:ui",
+  "title": "Toggle",
+  "description": "A button that stays pressed until it is pressed again, for bold, pinned or muted. Two variants, three sizes, and a soft pair of clicks on each change.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/toggle.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

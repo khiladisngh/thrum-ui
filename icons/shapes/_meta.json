@@ -1,0 +1,155 @@
+{
+  "capsule": {
+    "tags": [
+      "pill",
+      "stadium",
+      "rounded",
+      "chip",
+      "lozenge"
+    ],
+    "aliases": []
+  },
+  "circle": {
+    "tags": [
+      "dot",
+      "status",
+      "empty"
+    ],
+    "aliases": []
+  },
+  "cylinder": {
+    "tags": [
+      "can",
+      "tube",
+      "drum",
+      "solid",
+      "3d"
+    ],
+    "aliases": []
+  },
+  "diamond": {
+    "tags": [
+      "rhombus",
+      "decision",
+      "flowchart",
+      "milestone",
+      "keyframe"
+    ],
+    "aliases": []
+  },
+  "hexagon": {
+    "tags": [
+      "polygon",
+      "six sides",
+      "honeycomb",
+      "nut",
+      "module"
+    ],
+    "aliases": []
+  },
+  "octagon": {
+    "tags": [
+      "polygon",
+      "eight sides",
+      "stop sign",
+      "halt"
+    ],
+    "aliases": []
+  },
+  "parallelogram": {
+    "tags": [
+      "slanted",
+      "skew",
+      "input output",
+      "flowchart",
+      "geometry"
+    ],
+    "aliases": []
+  },
+  "pyramid": {
+    "tags": [
+      "solid",
+      "3d",
+      "geometry",
+      "egypt",
+      "tetrahedron"
+    ],
+    "aliases": []
+  },
+  "rectangle-horizontal": {
+    "tags": [
+      "landscape",
+      "wide",
+      "aspect ratio",
+      "banner",
+      "frame"
+    ],
+    "aliases": []
+  },
+  "rectangle-vertical": {
+    "tags": [
+      "portrait",
+      "tall",
+      "aspect ratio",
+      "poster",
+      "frame"
+    ],
+    "aliases": []
+  },
+  "right-triangle": {
+    "tags": [
+      "set square",
+      "geometry",
+      "trigonometry",
+      "slope",
+      "ramp"
+    ],
+    "aliases": []
+  },
+  "semicircle": {
+    "tags": [
+      "half circle",
+      "half disc",
+      "dome",
+      "protractor",
+      "arch"
+    ],
+    "aliases": []
+  },
+  "sphere": {
+    "tags": [
+      "ball",
+      "orb",
+      "planet",
+      "solid",
+      "3d"
+    ],
+    "aliases": []
+  },
+  "square": {
+    "tags": [
+      "checkbox empty",
+      "unchecked"
+    ],
+    "aliases": []
+  },
+  "trapezoid": {
+    "tags": [
+      "trapezium",
+      "quadrilateral",
+      "manual step",
+      "flowchart",
+      "geometry"
+    ],
+    "aliases": []
+  },
+  "cone": {
+    "tags": [
+      "solid",
+      "geometry",
+      "3d",
+      "volume"
+    ],
+    "aliases": []
+  }
+}

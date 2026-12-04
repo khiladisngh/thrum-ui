@@ -1,0 +1,263 @@
+{
+  "fingerprint": {
+    "tags": [
+      "biometric",
+      "identity"
+    ],
+    "aliases": []
+  },
+  "key": {
+    "tags": [
+      "password",
+      "api key",
+      "access"
+    ],
+    "aliases": []
+  },
+  "lock-open": {
+    "tags": [
+      "unlock",
+      "unsecured"
+    ],
+    "aliases": []
+  },
+  "lock": {
+    "tags": [
+      "secure",
+      "private",
+      "password"
+    ],
+    "aliases": []
+  },
+  "shield-alert": {
+    "tags": [
+      "risk",
+      "warning"
+    ],
+    "aliases": []
+  },
+  "shield-check": {
+    "tags": [
+      "secure",
+      "verified"
+    ],
+    "aliases": []
+  },
+  "shield": {
+    "tags": [
+      "security",
+      "protection"
+    ],
+    "aliases": []
+  },
+  "shield-off": {
+    "tags": [
+      "unprotected",
+      "security off",
+      "disabled",
+      "insecure",
+      "vulnerable"
+    ],
+    "aliases": []
+  },
+  "shield-x": {
+    "tags": [
+      "blocked",
+      "denied",
+      "failed",
+      "insecure",
+      "threat"
+    ],
+    "aliases": []
+  },
+  "shield-plus": {
+    "tags": [
+      "add protection",
+      "antivirus",
+      "insurance",
+      "health cover"
+    ],
+    "aliases": []
+  },
+  "shield-question": {
+    "tags": [
+      "unknown risk",
+      "security help",
+      "unverified",
+      "privacy question"
+    ],
+    "aliases": []
+  },
+  "shield-keyhole": {
+    "tags": [
+      "access",
+      "private",
+      "privacy",
+      "secure login",
+      "safe"
+    ],
+    "aliases": []
+  },
+  "shield-user": {
+    "tags": [
+      "account protection",
+      "guard",
+      "moderator",
+      "admin",
+      "identity"
+    ],
+    "aliases": []
+  },
+  "shield-half": {
+    "tags": [
+      "defence",
+      "partial protection",
+      "security level",
+      "guard"
+    ],
+    "aliases": []
+  },
+  "key-card": {
+    "tags": [
+      "access card",
+      "hotel key",
+      "room key",
+      "door pass",
+      "entry"
+    ],
+    "aliases": []
+  },
+  "password": {
+    "tags": [
+      "passcode",
+      "pin",
+      "secret",
+      "login",
+      "credentials",
+      "masked"
+    ],
+    "aliases": []
+  },
+  "passkey": {
+    "tags": [
+      "passwordless",
+      "sign in",
+      "login",
+      "credentials",
+      "webauthn"
+    ],
+    "aliases": []
+  },
+  "scan-face": {
+    "tags": [
+      "face recognition",
+      "biometric",
+      "face unlock",
+      "identity",
+      "selfie check"
+    ],
+    "aliases": []
+  },
+  "scan-eye": {
+    "tags": [
+      "iris scan",
+      "biometric",
+      "retina",
+      "visual search",
+      "inspect"
+    ],
+    "aliases": []
+  },
+  "incognito": {
+    "tags": [
+      "private browsing",
+      "anonymous",
+      "spy",
+      "hidden",
+      "disguise",
+      "detective"
+    ],
+    "aliases": []
+  },
+  "vault": {
+    "tags": [
+      "safe",
+      "strongbox",
+      "secrets",
+      "bank",
+      "storage",
+      "savings"
+    ],
+    "aliases": []
+  },
+  "cctv": {
+    "tags": [
+      "security camera",
+      "surveillance",
+      "monitoring",
+      "video feed",
+      "watch"
+    ],
+    "aliases": []
+  },
+  "two-factor": {
+    "tags": [
+      "2fa",
+      "mfa",
+      "authenticator",
+      "verification code",
+      "one-time code"
+    ],
+    "aliases": []
+  },
+  "firewall": {
+    "tags": [
+      "brick wall",
+      "network security",
+      "blocked traffic",
+      "barrier",
+      "masonry"
+    ],
+    "aliases": []
+  },
+  "globe-lock": {
+    "tags": [
+      "vpn",
+      "https",
+      "secure web",
+      "private network",
+      "ssl"
+    ],
+    "aliases": []
+  },
+  "keyhole": {
+    "tags": [
+      "lock",
+      "access",
+      "private",
+      "entry",
+      "door"
+    ],
+    "aliases": []
+  },
+  "database-lock": {
+    "tags": [
+      "encrypted data",
+      "data security",
+      "locked records",
+      "backup protection",
+      "private data"
+    ],
+    "aliases": []
+  },
+  "lock-clock": {
+    "tags": [
+      "time lock",
+      "session timeout",
+      "temporary access",
+      "auto lock",
+      "expiry"
+    ],
+    "aliases": []
+  }
+}

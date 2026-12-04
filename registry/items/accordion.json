@@ -1,0 +1,31 @@
+{
+  "name": "accordion",
+  "type": "registry:ui",
+  "title": "Accordion",
+  "description": "Stacked sections whose bodies open and close, one or several at a time, in a lined or boxed style. Heights animate in CSS and each trigger sits in a heading.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": ["@thrum/thrum-sound"],
+  "files": [
+    {
+      "path": "registry/thrum/ui/accordion.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "layout"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Layout",
+    "sound": ["open", "close"],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

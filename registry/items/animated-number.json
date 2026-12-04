@@ -1,0 +1,37 @@
+{
+  "name": "animated-number",
+  "type": "registry:ui",
+  "title": "Animated number",
+  "description": "A number that rolls to its value like a meter needle and never overshoots. While it rolls it keeps the width of the wider of the old and the new number, so it never runs over its neighbour.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-chart",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/animated-number.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "numbers"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Numbers",
+    "sound": [
+      "countDone"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

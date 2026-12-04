@@ -1,0 +1,49 @@
+{
+  "name": "calendar",
+  "type": "registry:ui",
+  "title": "Calendar",
+  "description": "A month grid for picking one day, several days or a range, with full keyboard support, minimum and maximum days, disabled days and several months side by side.",
+  "registryDependencies": [
+    "@thrum/icon-button",
+    "@thrum/native-select",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/calendar.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs",
+    "dates"
+  ],
+  "css": {
+    "@keyframes calendar-from-end": {
+      "from": {
+        "translate": "0.5rem 0",
+        "opacity": "0"
+      }
+    },
+    "@keyframes calendar-from-start": {
+      "from": {
+        "translate": "-0.5rem 0",
+        "opacity": "0"
+      }
+    }
+  },
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

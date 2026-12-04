@@ -1,0 +1,34 @@
+{
+  "name": "skeleton",
+  "type": "registry:ui",
+  "title": "Skeleton",
+  "description": "A placeholder in the shape of content that is still loading: a block, lines of text or an avatar, with a shimmer that can be paused.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/skeleton.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "css": {
+    "@keyframes skeleton-shimmer": {
+      "to": {
+        "background-position": "0 0"
+      }
+    }
+  },
+  "categories": [
+    "display"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

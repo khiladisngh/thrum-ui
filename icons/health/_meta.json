@@ -1,0 +1,172 @@
+{
+  "heart-pulse": {
+    "tags": [
+      "heartbeat",
+      "heart rate",
+      "cardio",
+      "ecg",
+      "vitals"
+    ],
+    "aliases": []
+  },
+  "stethoscope": {
+    "tags": [
+      "doctor",
+      "physician",
+      "checkup",
+      "diagnosis",
+      "clinic"
+    ],
+    "aliases": []
+  },
+  "pill": {
+    "tags": [
+      "medicine",
+      "tablet",
+      "drug",
+      "medication",
+      "pharmacy"
+    ],
+    "aliases": []
+  },
+  "pill-bottle": {
+    "tags": [
+      "prescription",
+      "medicine",
+      "medication",
+      "pharmacy",
+      "drugs"
+    ],
+    "aliases": []
+  },
+  "syringe": {
+    "tags": [
+      "injection",
+      "vaccine",
+      "shot",
+      "needle",
+      "immunization"
+    ],
+    "aliases": []
+  },
+  "first-aid-kit": {
+    "tags": [
+      "medical kit",
+      "emergency",
+      "medkit",
+      "treatment",
+      "rescue"
+    ],
+    "aliases": []
+  },
+  "ambulance": {
+    "tags": [
+      "emergency",
+      "paramedic",
+      "rescue",
+      "medic",
+      "first responder"
+    ],
+    "aliases": []
+  },
+  "bandage": {
+    "tags": [
+      "plaster",
+      "band aid",
+      "wound",
+      "injury",
+      "patch"
+    ],
+    "aliases": []
+  },
+  "brain": {
+    "tags": [
+      "mind",
+      "intelligence",
+      "neurology",
+      "thinking",
+      "mental health"
+    ],
+    "aliases": []
+  },
+  "virus": {
+    "tags": [
+      "germ",
+      "disease",
+      "infection",
+      "microbe",
+      "malware",
+      "pathogen"
+    ],
+    "aliases": []
+  },
+  "medical-cross": {
+    "tags": [
+      "health",
+      "clinic",
+      "pharmacy",
+      "first aid",
+      "hospital"
+    ],
+    "aliases": []
+  },
+  "health-record": {
+    "tags": [
+      "medical record",
+      "patient chart",
+      "vitals",
+      "medical history",
+      "test results"
+    ],
+    "aliases": []
+  },
+  "skull": {
+    "tags": [
+      "danger",
+      "death",
+      "poison",
+      "toxic",
+      "deadly"
+    ],
+    "aliases": []
+  },
+  "hand-heart": {
+    "tags": [
+      "donate",
+      "charity",
+      "care",
+      "give",
+      "volunteer"
+    ],
+    "aliases": []
+  },
+  "heart-crack": {
+    "tags": [
+      "broken heart",
+      "heartbreak",
+      "breakup",
+      "sad"
+    ],
+    "aliases": []
+  },
+  "blood-drop": {
+    "tags": [
+      "blood donation",
+      "transfusion",
+      "blood test",
+      "donor",
+      "blood type"
+    ],
+    "aliases": []
+  },
+  "hospital-bed": {
+    "tags": [
+      "patient",
+      "inpatient",
+      "ward",
+      "admission",
+      "surgery"
+    ],
+    "aliases": []
+  }
+}

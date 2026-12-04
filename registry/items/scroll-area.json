@@ -1,0 +1,30 @@
+{
+  "name": "scroll-area",
+  "type": "registry:ui",
+  "title": "Scroll area",
+  "description": "A fixed-size box whose content scrolls natively, vertically, horizontally or both, with thin theme-coloured scrollbars that appear on hover, focus and scroll.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/scroll-area.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "layout"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Layout",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

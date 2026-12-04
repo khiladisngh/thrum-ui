@@ -1,0 +1,510 @@
+{
+  "file-text": {
+    "tags": [
+      "document",
+      "doc",
+      "text"
+    ],
+    "aliases": []
+  },
+  "file": {
+    "tags": [
+      "document",
+      "page"
+    ],
+    "aliases": []
+  },
+  "folder": {
+    "tags": [
+      "directory",
+      "files"
+    ],
+    "aliases": []
+  },
+  "folder-open": {
+    "tags": [
+      "directory open",
+      "browse"
+    ],
+    "aliases": []
+  },
+  "clipboard": {
+    "tags": [
+      "paste",
+      "copy"
+    ],
+    "aliases": []
+  },
+  "file-plus": {
+    "tags": [
+      "new document",
+      "add"
+    ],
+    "aliases": []
+  },
+  "file-code": {
+    "tags": [
+      "source",
+      "script",
+      "yaml",
+      "css"
+    ],
+    "aliases": []
+  },
+  "file-spreadsheet": {
+    "tags": [
+      "csv",
+      "sheet",
+      "excel"
+    ],
+    "aliases": []
+  },
+  "file-chart": {
+    "tags": [
+      "report",
+      "analytics"
+    ],
+    "aliases": []
+  },
+  "file-download": {
+    "tags": [
+      "export file",
+      "save"
+    ],
+    "aliases": []
+  },
+  "folder-plus": {
+    "tags": [
+      "new folder",
+      "add"
+    ],
+    "aliases": []
+  },
+  "clipboard-check": {
+    "tags": [
+      "copied",
+      "done"
+    ],
+    "aliases": []
+  },
+  "clipboard-list": {
+    "tags": [
+      "tasks",
+      "checklist"
+    ],
+    "aliases": []
+  },
+  "book-open": {
+    "tags": [
+      "docs",
+      "read",
+      "guide"
+    ],
+    "aliases": []
+  },
+  "file-check": {
+    "tags": [
+      "approved",
+      "verified"
+    ],
+    "aliases": []
+  },
+  "file-x": {
+    "tags": [
+      "invalid",
+      "remove"
+    ],
+    "aliases": []
+  },
+  "file-search": {
+    "tags": [
+      "find in file",
+      "lookup"
+    ],
+    "aliases": []
+  },
+  "file-minus": {
+    "tags": [
+      "remove document",
+      "delete",
+      "subtract",
+      "exclude"
+    ],
+    "aliases": []
+  },
+  "file-pen": {
+    "tags": [
+      "edit document",
+      "write",
+      "draft",
+      "rename",
+      "revise"
+    ],
+    "aliases": []
+  },
+  "file-image": {
+    "tags": [
+      "photo",
+      "picture",
+      "jpg",
+      "png",
+      "attachment"
+    ],
+    "aliases": []
+  },
+  "file-video": {
+    "tags": [
+      "movie",
+      "clip",
+      "mp4",
+      "recording",
+      "footage"
+    ],
+    "aliases": []
+  },
+  "file-audio": {
+    "tags": [
+      "music",
+      "sound",
+      "mp3",
+      "song",
+      "podcast"
+    ],
+    "aliases": []
+  },
+  "file-archive": {
+    "tags": [
+      "zip",
+      "compressed",
+      "rar",
+      "package",
+      "bundle"
+    ],
+    "aliases": []
+  },
+  "file-lock": {
+    "tags": [
+      "protected",
+      "confidential",
+      "encrypted",
+      "private",
+      "read only"
+    ],
+    "aliases": []
+  },
+  "file-user": {
+    "tags": [
+      "cv",
+      "resume",
+      "job application",
+      "candidate",
+      "profile"
+    ],
+    "aliases": []
+  },
+  "file-clock": {
+    "tags": [
+      "document history",
+      "version",
+      "recent",
+      "pending",
+      "expires"
+    ],
+    "aliases": []
+  },
+  "file-alert": {
+    "tags": [
+      "file error",
+      "warning",
+      "corrupt",
+      "problem",
+      "failed"
+    ],
+    "aliases": []
+  },
+  "file-upload": {
+    "tags": [
+      "import file",
+      "send",
+      "attach",
+      "submit"
+    ],
+    "aliases": []
+  },
+  "file-braces": {
+    "tags": [
+      "json",
+      "config",
+      "schema",
+      "object"
+    ],
+    "aliases": []
+  },
+  "file-diff": {
+    "tags": [
+      "changes",
+      "compare",
+      "patch",
+      "pull request",
+      "revision"
+    ],
+    "aliases": []
+  },
+  "files": {
+    "tags": [
+      "documents",
+      "attachments",
+      "pages",
+      "papers"
+    ],
+    "aliases": []
+  },
+  "file-type": {
+    "tags": [
+      "font",
+      "typeface",
+      "text document",
+      "ttf",
+      "typography"
+    ],
+    "aliases": []
+  },
+  "file-signature": {
+    "tags": [
+      "contract",
+      "sign",
+      "agreement",
+      "e-signature",
+      "consent"
+    ],
+    "aliases": []
+  },
+  "file-arrow-right": {
+    "tags": [
+      "move file",
+      "send document",
+      "forward",
+      "transfer",
+      "export"
+    ],
+    "aliases": []
+  },
+  "folder-minus": {
+    "tags": [
+      "remove folder",
+      "delete directory",
+      "subtract"
+    ],
+    "aliases": []
+  },
+  "folder-x": {
+    "tags": [
+      "delete folder",
+      "remove directory",
+      "unavailable",
+      "missing"
+    ],
+    "aliases": []
+  },
+  "folder-check": {
+    "tags": [
+      "directory synced",
+      "completed",
+      "verified",
+      "approved"
+    ],
+    "aliases": []
+  },
+  "folder-search": {
+    "tags": [
+      "find in folder",
+      "browse",
+      "explore",
+      "locate"
+    ],
+    "aliases": []
+  },
+  "folder-lock": {
+    "tags": [
+      "private folder",
+      "protected",
+      "secure",
+      "restricted",
+      "vault"
+    ],
+    "aliases": []
+  },
+  "folder-heart": {
+    "tags": [
+      "favourites",
+      "favorites",
+      "saved",
+      "liked",
+      "collection"
+    ],
+    "aliases": []
+  },
+  "folder-user": {
+    "tags": [
+      "shared folder",
+      "home directory",
+      "team folder",
+      "personal"
+    ],
+    "aliases": []
+  },
+  "folder-up": {
+    "tags": [
+      "upload folder",
+      "parent directory",
+      "go up",
+      "import"
+    ],
+    "aliases": []
+  },
+  "folder-down": {
+    "tags": [
+      "download folder",
+      "export",
+      "save to",
+      "downloads"
+    ],
+    "aliases": []
+  },
+  "folder-tree": {
+    "tags": [
+      "directory structure",
+      "hierarchy",
+      "subfolders",
+      "nested",
+      "file explorer"
+    ],
+    "aliases": []
+  },
+  "folder-code": {
+    "tags": [
+      "source folder",
+      "repository",
+      "codebase",
+      "src",
+      "project"
+    ],
+    "aliases": []
+  },
+  "folders": {
+    "tags": [
+      "directories",
+      "projects",
+      "collections",
+      "categories"
+    ],
+    "aliases": []
+  },
+  "clipboard-plus": {
+    "tags": [
+      "add task",
+      "new form",
+      "medical record",
+      "intake"
+    ],
+    "aliases": []
+  },
+  "clipboard-x": {
+    "tags": [
+      "rejected",
+      "failed inspection",
+      "clear",
+      "cancelled task"
+    ],
+    "aliases": []
+  },
+  "clipboard-paste": {
+    "tags": [
+      "paste",
+      "insert",
+      "put",
+      "ctrl v"
+    ],
+    "aliases": []
+  },
+  "clipboard-pen": {
+    "tags": [
+      "fill in form",
+      "survey",
+      "questionnaire",
+      "registration",
+      "notes"
+    ],
+    "aliases": []
+  },
+  "clipboard-chart": {
+    "tags": [
+      "report",
+      "results",
+      "statistics",
+      "audit",
+      "summary"
+    ],
+    "aliases": []
+  },
+  "notebook": {
+    "tags": [
+      "notepad",
+      "journal",
+      "diary",
+      "notes",
+      "spiral"
+    ],
+    "aliases": []
+  },
+  "sticky-note": {
+    "tags": [
+      "post-it",
+      "memo",
+      "reminder",
+      "annotation",
+      "comment"
+    ],
+    "aliases": []
+  },
+  "book": {
+    "tags": [
+      "read",
+      "manual",
+      "library",
+      "documentation",
+      "course"
+    ],
+    "aliases": []
+  },
+  "book-bookmark": {
+    "tags": [
+      "reading list",
+      "saved page",
+      "continue reading",
+      "chapter"
+    ],
+    "aliases": []
+  },
+  "file-cabinet": {
+    "tags": [
+      "filing cabinet",
+      "drawers",
+      "records",
+      "storage",
+      "office"
+    ],
+    "aliases": []
+  },
+  "scroll": {
+    "tags": [
+      "parchment",
+      "license",
+      "terms",
+      "decree",
+      "history",
+      "quest"
+    ],
+    "aliases": []
+  }
+}

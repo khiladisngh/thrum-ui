@@ -1,0 +1,484 @@
+{
+  "arrow-big-down": {
+    "tags": [
+      "block arrow",
+      "downvote",
+      "drop here",
+      "lower"
+    ],
+    "aliases": []
+  },
+  "arrow-big-left": {
+    "tags": [
+      "block arrow",
+      "back",
+      "previous",
+      "direction"
+    ],
+    "aliases": []
+  },
+  "arrow-big-right": {
+    "tags": [
+      "block arrow",
+      "next",
+      "forward",
+      "direction",
+      "this way"
+    ],
+    "aliases": []
+  },
+  "arrow-big-up": {
+    "tags": [
+      "shift",
+      "block arrow",
+      "keyboard",
+      "upvote",
+      "capitalize"
+    ],
+    "aliases": []
+  },
+  "arrow-down-left": {
+    "tags": [
+      "diagonal",
+      "inbound"
+    ],
+    "aliases": []
+  },
+  "arrow-down-right": {
+    "tags": [
+      "decline",
+      "drop"
+    ],
+    "aliases": []
+  },
+  "arrow-down-to-line": {
+    "tags": [
+      "move to bottom",
+      "send to back",
+      "align bottom",
+      "page down"
+    ],
+    "aliases": []
+  },
+  "arrow-down": {
+    "tags": [
+      "decrease",
+      "descending"
+    ],
+    "aliases": []
+  },
+  "arrow-left-right": {
+    "tags": [
+      "swap",
+      "compare",
+      "exchange"
+    ],
+    "aliases": []
+  },
+  "arrow-left-to-line": {
+    "tags": [
+      "move to start",
+      "jump to start",
+      "align left",
+      "shift tab",
+      "outdent"
+    ],
+    "aliases": []
+  },
+  "arrow-left": {
+    "tags": [
+      "back",
+      "previous"
+    ],
+    "aliases": []
+  },
+  "arrow-merge": {
+    "tags": [
+      "join",
+      "combine",
+      "converge",
+      "unite",
+      "consolidate"
+    ],
+    "aliases": []
+  },
+  "arrow-right-to-line": {
+    "tags": [
+      "tab key",
+      "move to end",
+      "jump to end",
+      "align right",
+      "indent"
+    ],
+    "aliases": []
+  },
+  "arrow-right": {
+    "tags": [
+      "next",
+      "continue"
+    ],
+    "aliases": []
+  },
+  "arrow-split": {
+    "tags": [
+      "fork",
+      "branch",
+      "diverge",
+      "a/b test",
+      "condition"
+    ],
+    "aliases": []
+  },
+  "arrow-up-down": {
+    "tags": [
+      "sort",
+      "swap vertical"
+    ],
+    "aliases": []
+  },
+  "arrow-up-left": {
+    "tags": [
+      "diagonal",
+      "top left"
+    ],
+    "aliases": []
+  },
+  "arrow-up-right": {
+    "tags": [
+      "open",
+      "growth",
+      "outbound"
+    ],
+    "aliases": []
+  },
+  "arrow-up-to-line": {
+    "tags": [
+      "move to top",
+      "bring to front",
+      "align top",
+      "page up"
+    ],
+    "aliases": []
+  },
+  "arrow-up": {
+    "tags": [
+      "increase",
+      "ascending"
+    ],
+    "aliases": []
+  },
+  "caret-down": {
+    "tags": [
+      "triangle",
+      "dropdown",
+      "sort descending",
+      "select",
+      "menu"
+    ],
+    "aliases": []
+  },
+  "caret-left": {
+    "tags": [
+      "triangle",
+      "previous",
+      "collapse",
+      "back"
+    ],
+    "aliases": []
+  },
+  "caret-right": {
+    "tags": [
+      "triangle",
+      "disclosure",
+      "expand",
+      "tree",
+      "submenu"
+    ],
+    "aliases": []
+  },
+  "caret-up-down": {
+    "tags": [
+      "sortable",
+      "sort",
+      "column header",
+      "unsorted",
+      "stepper"
+    ],
+    "aliases": []
+  },
+  "caret-up": {
+    "tags": [
+      "triangle",
+      "sort ascending",
+      "collapse",
+      "increase",
+      "stepper"
+    ],
+    "aliases": []
+  },
+  "chevron-down": {
+    "tags": [
+      "caret",
+      "dropdown",
+      "expand"
+    ],
+    "aliases": []
+  },
+  "chevron-first": {
+    "tags": [
+      "first page",
+      "pagination"
+    ],
+    "aliases": []
+  },
+  "chevron-last": {
+    "tags": [
+      "last page",
+      "pagination"
+    ],
+    "aliases": []
+  },
+  "chevron-left": {
+    "tags": [
+      "back",
+      "previous"
+    ],
+    "aliases": []
+  },
+  "chevron-right": {
+    "tags": [
+      "next",
+      "forward",
+      "breadcrumb"
+    ],
+    "aliases": []
+  },
+  "chevron-up": {
+    "tags": [
+      "caret",
+      "collapse"
+    ],
+    "aliases": []
+  },
+  "chevrons-down": {
+    "tags": [
+      "double",
+      "expand all",
+      "scroll down",
+      "lowest priority"
+    ],
+    "aliases": []
+  },
+  "chevrons-left": {
+    "tags": [
+      "first",
+      "double",
+      "collapse"
+    ],
+    "aliases": []
+  },
+  "chevrons-right": {
+    "tags": [
+      "last",
+      "double",
+      "expand"
+    ],
+    "aliases": []
+  },
+  "chevrons-up-down": {
+    "tags": [
+      "select",
+      "combobox",
+      "sort"
+    ],
+    "aliases": []
+  },
+  "chevrons-up": {
+    "tags": [
+      "double",
+      "collapse all",
+      "scroll to top",
+      "highest priority"
+    ],
+    "aliases": []
+  },
+  "circle-arrow-down": {
+    "tags": [
+      "scroll down",
+      "download",
+      "jump to latest",
+      "lower"
+    ],
+    "aliases": []
+  },
+  "circle-arrow-left": {
+    "tags": [
+      "back",
+      "previous",
+      "return",
+      "slide"
+    ],
+    "aliases": []
+  },
+  "circle-arrow-right": {
+    "tags": [
+      "next",
+      "continue",
+      "proceed",
+      "slide",
+      "call to action"
+    ],
+    "aliases": []
+  },
+  "circle-arrow-up": {
+    "tags": [
+      "scroll to top",
+      "back to top",
+      "upload",
+      "send",
+      "raise"
+    ],
+    "aliases": []
+  },
+  "circle-chevron-down": {
+    "tags": [
+      "expand",
+      "dropdown",
+      "show more",
+      "accordion"
+    ],
+    "aliases": []
+  },
+  "circle-chevron-left": {
+    "tags": [
+      "previous",
+      "back",
+      "carousel",
+      "slide"
+    ],
+    "aliases": []
+  },
+  "circle-chevron-right": {
+    "tags": [
+      "next",
+      "forward",
+      "carousel",
+      "slide"
+    ],
+    "aliases": []
+  },
+  "circle-chevron-up": {
+    "tags": [
+      "collapse",
+      "back to top",
+      "fold",
+      "accordion"
+    ],
+    "aliases": []
+  },
+  "corner-down-left": {
+    "tags": [
+      "return",
+      "enter",
+      "submit",
+      "newline",
+      "keyboard"
+    ],
+    "aliases": []
+  },
+  "corner-down-right": {
+    "tags": [
+      "indent",
+      "nested",
+      "child"
+    ],
+    "aliases": []
+  },
+  "corner-right-down": {
+    "tags": [
+      "turn down",
+      "step into",
+      "next step",
+      "cascade"
+    ],
+    "aliases": []
+  },
+  "corner-up-left": {
+    "tags": [
+      "turn left",
+      "go back",
+      "reply",
+      "parent"
+    ],
+    "aliases": []
+  },
+  "corner-up-right": {
+    "tags": [
+      "turn right",
+      "forward",
+      "share",
+      "redirect"
+    ],
+    "aliases": []
+  },
+  "expand": {
+    "tags": [
+      "fullscreen",
+      "enlarge",
+      "maximize",
+      "open larger",
+      "zoom"
+    ],
+    "aliases": []
+  },
+  "move-diagonal": {
+    "tags": [
+      "resize",
+      "scale",
+      "drag corner",
+      "stretch",
+      "diagonal"
+    ],
+    "aliases": []
+  },
+  "move-horizontal": {
+    "tags": [
+      "resize width",
+      "stretch",
+      "drag sideways",
+      "both ways",
+      "column width"
+    ],
+    "aliases": []
+  },
+  "move-vertical": {
+    "tags": [
+      "resize height",
+      "stretch",
+      "drag up and down",
+      "both ways",
+      "row height"
+    ],
+    "aliases": []
+  },
+  "move": {
+    "tags": [
+      "drag",
+      "pan",
+      "reposition",
+      "four way",
+      "position"
+    ],
+    "aliases": []
+  },
+  "shrink": {
+    "tags": [
+      "exit fullscreen",
+      "reduce",
+      "minimize",
+      "compress",
+      "collapse"
+    ],
+    "aliases": []
+  }
+}

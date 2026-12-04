@@ -1,0 +1,34 @@
+{
+  "name": "search-field",
+  "type": "registry:ui",
+  "title": "Search field",
+  "description": "A search box with a magnifier, a clear button, a loading spinner and a place for a shortcut hint.",
+  "registryDependencies": [
+    "@thrum/input-group",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/search-field.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "select",
+      "tick"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

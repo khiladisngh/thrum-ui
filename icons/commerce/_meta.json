@@ -1,0 +1,316 @@
+{
+  "shopping-cart": {
+    "tags": [
+      "basket",
+      "checkout"
+    ],
+    "aliases": []
+  },
+  "tag": {
+    "tags": [
+      "label",
+      "price"
+    ],
+    "aliases": []
+  },
+  "package": {
+    "tags": [
+      "box",
+      "product",
+      "shipment",
+      "dependency"
+    ],
+    "aliases": []
+  },
+  "store": {
+    "tags": [
+      "shop",
+      "storefront",
+      "marketplace"
+    ],
+    "aliases": []
+  },
+  "truck": {
+    "tags": [
+      "delivery",
+      "shipping"
+    ],
+    "aliases": []
+  },
+  "qr-code": {
+    "tags": [
+      "scan",
+      "2d code"
+    ],
+    "aliases": []
+  },
+  "badge-percent": {
+    "tags": [
+      "discount",
+      "sale",
+      "offer"
+    ],
+    "aliases": []
+  },
+  "gift": {
+    "tags": [
+      "present",
+      "reward"
+    ],
+    "aliases": []
+  },
+  "shopping-bag": {
+    "tags": [
+      "bag",
+      "carrier bag",
+      "purchase",
+      "checkout",
+      "order"
+    ],
+    "aliases": []
+  },
+  "shopping-basket": {
+    "tags": [
+      "hand basket",
+      "cart",
+      "groceries",
+      "checkout",
+      "supermarket"
+    ],
+    "aliases": []
+  },
+  "shopping-cart-plus": {
+    "tags": [
+      "add to cart",
+      "buy",
+      "basket",
+      "add item"
+    ],
+    "aliases": []
+  },
+  "shopping-cart-check": {
+    "tags": [
+      "in cart",
+      "order placed",
+      "purchased",
+      "checkout complete"
+    ],
+    "aliases": []
+  },
+  "shopping-cart-x": {
+    "tags": [
+      "remove from cart",
+      "empty cart",
+      "cancel order",
+      "abandoned cart"
+    ],
+    "aliases": []
+  },
+  "package-check": {
+    "tags": [
+      "delivered",
+      "parcel received",
+      "order fulfilled",
+      "shipment complete"
+    ],
+    "aliases": []
+  },
+  "package-x": {
+    "tags": [
+      "delivery failed",
+      "lost parcel",
+      "cancel shipment",
+      "undelivered"
+    ],
+    "aliases": []
+  },
+  "package-search": {
+    "tags": [
+      "track order",
+      "find parcel",
+      "track shipment",
+      "inspect"
+    ],
+    "aliases": []
+  },
+  "package-open": {
+    "tags": [
+      "open box",
+      "unbox",
+      "unpack",
+      "empty",
+      "parcel"
+    ],
+    "aliases": []
+  },
+  "package-return": {
+    "tags": [
+      "send back",
+      "refund",
+      "rma",
+      "exchange"
+    ],
+    "aliases": []
+  },
+  "barcode": {
+    "tags": [
+      "upc",
+      "ean",
+      "sku",
+      "product code",
+      "scan"
+    ],
+    "aliases": []
+  },
+  "barcode-scan": {
+    "tags": [
+      "barcode reader",
+      "scanner",
+      "sku lookup",
+      "point of sale"
+    ],
+    "aliases": []
+  },
+  "ticket": {
+    "tags": [
+      "admission",
+      "pass",
+      "event",
+      "stub",
+      "entry"
+    ],
+    "aliases": []
+  },
+  "ticket-percent": {
+    "tags": [
+      "coupon",
+      "voucher",
+      "discount",
+      "promo code"
+    ],
+    "aliases": []
+  },
+  "tags": {
+    "tags": [
+      "labels",
+      "prices",
+      "categories",
+      "keywords"
+    ],
+    "aliases": []
+  },
+  "hand-truck": {
+    "tags": [
+      "dolly",
+      "trolley",
+      "sack barrow",
+      "moving",
+      "delivery"
+    ],
+    "aliases": []
+  },
+  "gift-card": {
+    "tags": [
+      "voucher",
+      "store credit",
+      "gift certificate",
+      "present"
+    ],
+    "aliases": []
+  },
+  "shirt": {
+    "tags": [
+      "t-shirt",
+      "tee",
+      "clothing",
+      "apparel",
+      "fashion"
+    ],
+    "aliases": []
+  },
+  "shoe": {
+    "tags": [
+      "sneaker",
+      "footwear",
+      "trainer",
+      "running"
+    ],
+    "aliases": []
+  },
+  "hanger": {
+    "tags": [
+      "coat hanger",
+      "wardrobe",
+      "closet",
+      "fitting room",
+      "clothes"
+    ],
+    "aliases": []
+  },
+  "ring": {
+    "tags": [
+      "engagement",
+      "wedding",
+      "jewelry",
+      "jewellery",
+      "diamond"
+    ],
+    "aliases": []
+  },
+  "gem": {
+    "tags": [
+      "diamond",
+      "jewel",
+      "premium",
+      "precious stone",
+      "jewelry"
+    ],
+    "aliases": []
+  },
+  "handbag": {
+    "tags": [
+      "purse",
+      "bag",
+      "fashion",
+      "accessories"
+    ],
+    "aliases": []
+  },
+  "glasses": {
+    "tags": [
+      "spectacles",
+      "eyewear",
+      "reading",
+      "optician"
+    ],
+    "aliases": []
+  },
+  "open-sign": {
+    "tags": [
+      "shop open",
+      "open for business",
+      "opening hours",
+      "store sign"
+    ],
+    "aliases": []
+  },
+  "weight": {
+    "tags": [
+      "mass",
+      "kilogram",
+      "heavy",
+      "scale",
+      "shipping weight"
+    ],
+    "aliases": []
+  },
+  "truck-check": {
+    "tags": [
+      "delivered",
+      "order shipped",
+      "delivery confirmed",
+      "dispatched"
+    ],
+    "aliases": []
+  }
+}

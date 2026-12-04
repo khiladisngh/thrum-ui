@@ -1,0 +1,39 @@
+{
+  "name": "progress-bar",
+  "type": "registry:ui",
+  "title": "Progress bar",
+  "description": "A linear bar for one value on a fixed scale, with the value written beside it. The fill grows to the reading without overshoot, and reaching the maximum lights a lamp beside the word Complete.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-chart",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound",
+    "@thrum/animated-number"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/progress-bar.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "progress"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Progress",
+    "sound": [
+      "success"
+    ],
+    "history": [
+      { "version": "1.0.1", "date": "2026-12-03", "note": "Corners follow the project's --radius, down to square." },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

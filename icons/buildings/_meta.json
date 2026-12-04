@@ -1,0 +1,164 @@
+{
+  "building": {
+    "tags": [
+      "company",
+      "office",
+      "organization"
+    ],
+    "aliases": []
+  },
+  "buildings": {
+    "tags": [
+      "offices",
+      "city",
+      "company",
+      "real estate",
+      "organizations"
+    ],
+    "aliases": []
+  },
+  "hospital": {
+    "tags": [
+      "clinic",
+      "medical center",
+      "emergency",
+      "healthcare"
+    ],
+    "aliases": []
+  },
+  "school": {
+    "tags": [
+      "education",
+      "campus",
+      "classroom",
+      "university",
+      "college"
+    ],
+    "aliases": []
+  },
+  "factory": {
+    "tags": [
+      "plant",
+      "manufacturing",
+      "industry",
+      "production"
+    ],
+    "aliases": []
+  },
+  "warehouse": {
+    "tags": [
+      "storage",
+      "depot",
+      "stock",
+      "inventory",
+      "distribution"
+    ],
+    "aliases": []
+  },
+  "church": {
+    "tags": [
+      "chapel",
+      "christian",
+      "worship",
+      "religion",
+      "cathedral"
+    ],
+    "aliases": []
+  },
+  "mosque": {
+    "tags": [
+      "masjid",
+      "islam",
+      "muslim",
+      "prayer",
+      "minaret"
+    ],
+    "aliases": []
+  },
+  "temple": {
+    "tags": [
+      "mandir",
+      "hindu",
+      "shrine",
+      "worship",
+      "pagoda"
+    ],
+    "aliases": []
+  },
+  "castle": {
+    "tags": [
+      "fortress",
+      "fort",
+      "rook",
+      "medieval",
+      "stronghold"
+    ],
+    "aliases": []
+  },
+  "tent": {
+    "tags": [
+      "camping",
+      "campsite",
+      "outdoors",
+      "shelter"
+    ],
+    "aliases": []
+  },
+  "hotel": {
+    "tags": [
+      "accommodation",
+      "lodging",
+      "booking",
+      "stay",
+      "motel"
+    ],
+    "aliases": []
+  },
+  "lighthouse": {
+    "tags": [
+      "beacon",
+      "coast",
+      "guidance",
+      "navigation",
+      "harbor"
+    ],
+    "aliases": []
+  },
+  "house-plus": {
+    "tags": [
+      "add property",
+      "new listing",
+      "add home",
+      "real estate"
+    ],
+    "aliases": []
+  },
+  "smart-home": {
+    "tags": [
+      "home automation",
+      "iot",
+      "connected home",
+      "house wifi"
+    ],
+    "aliases": []
+  },
+  "garage": {
+    "tags": [
+      "carport",
+      "parking",
+      "garage door",
+      "car storage"
+    ],
+    "aliases": []
+  },
+  "bridge": {
+    "tags": [
+      "suspension bridge",
+      "crossing",
+      "river",
+      "infrastructure",
+      "connection"
+    ],
+    "aliases": []
+  }
+}

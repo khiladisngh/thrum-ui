@@ -1,0 +1,43 @@
+{
+  "name": "data-table",
+  "type": "registry:ui",
+  "title": "Data table",
+  "description": "A table driven by columns and rows: sorting on one or several columns, row selection, pages, a column menu, and loading and empty states.",
+  "registryDependencies": [
+    "@thrum/table",
+    "@thrum/checkbox",
+    "@thrum/button",
+    "@thrum/dropdown-menu",
+    "@thrum/pagination",
+    "@thrum/skeleton",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/data-table.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "display",
+    "tables"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [
+      "select",
+      "toggleOn",
+      "toggleOff",
+      "open",
+      "close"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

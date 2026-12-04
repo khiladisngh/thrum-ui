@@ -1,0 +1,29 @@
+{
+  "name": "thrum-motion",
+  "type": "registry:lib",
+  "title": "Motion tokens",
+  "description": "Shared durations, easings and springs, plus a reduced-motion hook. Data marks settle without overshoot; only chrome may spring.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/lib/thrum-motion.ts",
+      "type": "registry:lib"
+    }
+  ],
+  "categories": [],
+  "meta": {
+    "tier": "free",
+    "group": "Foundations",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "home": {
+    "tags": [
+      "house",
+      "start"
+    ],
+    "aliases": []
+  },
+  "menu": {
+    "tags": [
+      "hamburger",
+      "bars"
+    ],
+    "aliases": []
+  },
+  "more-horizontal": {
+    "tags": [
+      "ellipsis",
+      "options",
+      "overflow",
+      "meatballs"
+    ],
+    "aliases": []
+  },
+  "more-vertical": {
+    "tags": [
+      "ellipsis",
+      "options",
+      "kebab"
+    ],
+    "aliases": []
+  },
+  "search": {
+    "tags": [
+      "magnifying glass",
+      "find"
+    ],
+    "aliases": []
+  },
+  "external-link": {
+    "tags": [
+      "open",
+      "new tab"
+    ],
+    "aliases": []
+  },
+  "apps": {
+    "tags": [
+      "launcher",
+      "app grid",
+      "all apps",
+      "products",
+      "switcher"
+    ],
+    "aliases": []
+  },
+  "menu-open": {
+    "tags": [
+      "collapse menu",
+      "close sidebar",
+      "hide navigation",
+      "hamburger"
+    ],
+    "aliases": []
+  },
+  "search-x": {
+    "tags": [
+      "no results",
+      "not found",
+      "clear search",
+      "empty state"
+    ],
+    "aliases": []
+  },
+  "search-check": {
+    "tags": [
+      "found",
+      "match",
+      "results",
+      "verified search",
+      "seo"
+    ],
+    "aliases": []
+  },
+  "circle-ellipsis": {
+    "tags": [
+      "more",
+      "options",
+      "overflow menu",
+      "three dots",
+      "actions"
+    ],
+    "aliases": []
+  },
+  "sitemap": {
+    "tags": [
+      "site structure",
+      "hierarchy",
+      "tree",
+      "page tree",
+      "information architecture"
+    ],
+    "aliases": []
+  },
+  "breadcrumbs": {
+    "tags": [
+      "path",
+      "trail",
+      "navigation",
+      "you are here",
+      "page location"
+    ],
+    "aliases": []
+  },
+  "tabs": {
+    "tags": [
+      "tabbed view",
+      "browser tabs",
+      "tab bar",
+      "tab panel"
+    ],
+    "aliases": []
+  },
+  "pagination": {
+    "tags": [
+      "pages",
+      "pager",
+      "next page",
+      "previous page",
+      "page numbers"
+    ],
+    "aliases": []
+  },
+  "stepper": {
+    "tags": [
+      "steps",
+      "wizard",
+      "onboarding",
+      "checkout progress",
+      "multi-step form"
+    ],
+    "aliases": []
+  },
+  "toggle-on": {
+    "tags": [
+      "switch on",
+      "enabled",
+      "active",
+      "setting",
+      "feature flag"
+    ],
+    "aliases": []
+  },
+  "toggle-off": {
+    "tags": [
+      "switch off",
+      "disabled",
+      "inactive",
+      "setting",
+      "feature flag"
+    ],
+    "aliases": []
+  },
+  "text-field": {
+    "tags": [
+      "input",
+      "text box",
+      "form field",
+      "type here",
+      "rename"
+    ],
+    "aliases": []
+  },
+  "select-field": {
+    "tags": [
+      "dropdown",
+      "combobox",
+      "picker",
+      "select box",
+      "choose option"
+    ],
+    "aliases": []
+  },
+  "button-press": {
+    "tags": [
+      "call to action",
+      "cta",
+      "click",
+      "press",
+      "submit"
+    ],
+    "aliases": []
+  },
+  "form": {
+    "tags": [
+      "fields",
+      "questionnaire",
+      "survey",
+      "input form",
+      "sign up"
+    ],
+    "aliases": []
+  },
+  "tooltip": {
+    "tags": [
+      "hint",
+      "popover",
+      "callout",
+      "help text",
+      "hover label"
+    ],
+    "aliases": []
+  },
+  "dialog": {
+    "tags": [
+      "modal",
+      "popup",
+      "confirm",
+      "alert box",
+      "overlay"
+    ],
+    "aliases": []
+  },
+  "accordion": {
+    "tags": [
+      "collapsible",
+      "expand",
+      "disclosure",
+      "faq",
+      "details"
+    ],
+    "aliases": []
+  },
+  "carousel": {
+    "tags": [
+      "slider",
+      "slideshow",
+      "gallery",
+      "card slider",
+      "swipe through"
+    ],
+    "aliases": []
+  },
+  "progress-bar": {
+    "tags": [
+      "loading",
+      "upload progress",
+      "completion",
+      "percent done",
+      "meter"
+    ],
+    "aliases": []
+  },
+  "cursor-text": {
+    "tags": [
+      "i beam",
+      "caret",
+      "text insertion",
+      "typing",
+      "select text"
+    ],
+    "aliases": []
+  },
+  "mouse-click": {
+    "tags": [
+      "click",
+      "pointer",
+      "tap",
+      "cursor click",
+      "select"
+    ],
+    "aliases": []
+  },
+  "hand-pointer": {
+    "tags": [
+      "pointing finger",
+      "link cursor",
+      "tap",
+      "click",
+      "index finger"
+    ],
+    "aliases": []
+  },
+  "hand": {
+    "tags": [
+      "palm",
+      "stop",
+      "grab",
+      "pan",
+      "wait",
+      "raise hand"
+    ],
+    "aliases": []
+  },
+  "swipe": {
+    "tags": [
+      "gesture",
+      "slide finger",
+      "touch",
+      "drag sideways",
+      "scroll"
+    ],
+    "aliases": []
+  },
+  "drag-and-drop": {
+    "tags": [
+      "move item",
+      "drop zone",
+      "reorder",
+      "drag",
+      "rearrange"
+    ],
+    "aliases": []
+  },
+  "app-badge": {
+    "tags": [
+      "unread",
+      "app notification",
+      "home screen badge",
+      "new message count"
+    ],
+    "aliases": []
+  },
+  "cookie": {
+    "tags": [
+      "consent",
+      "biscuit",
+      "privacy banner",
+      "tracking",
+      "snack"
+    ],
+    "aliases": []
+  },
+  "keycap": {
+    "tags": [
+      "keyboard key",
+      "shortcut",
+      "hotkey",
+      "press key",
+      "button",
+      "escape"
+    ],
+    "aliases": []
+  },
+  "skeleton": {
+    "tags": [
+      "placeholder",
+      "loading state",
+      "shimmer",
+      "content loading",
+      "ghost"
+    ],
+    "aliases": []
+  },
+  "grid-plus": {
+    "tags": [
+      "add widget",
+      "add app",
+      "new tile",
+      "dashboard"
+    ],
+    "aliases": []
+  },
+  "globe-search": {
+    "tags": [
+      "web search",
+      "find website",
+      "browse",
+      "internet search",
+      "domain lookup"
+    ],
+    "aliases": []
+  },
+  "backspace": {
+    "tags": [
+      "delete key",
+      "erase",
+      "keypad",
+      "remove character"
+    ],
+    "aliases": []
+  }
+}

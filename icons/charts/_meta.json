@@ -1,0 +1,417 @@
+{
+  "axis-3d": {
+    "tags": [
+      "xyz",
+      "coordinates",
+      "three dimensions",
+      "gizmo",
+      "space"
+    ],
+    "aliases": []
+  },
+  "chart-anomaly": {
+    "tags": [
+      "outlier",
+      "anomaly detection",
+      "unusual",
+      "spike",
+      "monitoring"
+    ],
+    "aliases": []
+  },
+  "chart-area": {
+    "tags": [
+      "area graph",
+      "volume"
+    ],
+    "aliases": []
+  },
+  "chart-bar-stacked": {
+    "tags": [
+      "stacked horizontal bars",
+      "composition",
+      "breakdown",
+      "part to whole"
+    ],
+    "aliases": []
+  },
+  "chart-bar": {
+    "tags": [
+      "horizontal bars",
+      "ranking"
+    ],
+    "aliases": []
+  },
+  "chart-bell-curve": {
+    "tags": [
+      "normal distribution",
+      "gaussian",
+      "probability",
+      "standard deviation",
+      "grading"
+    ],
+    "aliases": []
+  },
+  "chart-box-plot": {
+    "tags": [
+      "box and whisker",
+      "quartiles",
+      "median",
+      "statistics",
+      "spread"
+    ],
+    "aliases": []
+  },
+  "chart-bubble": {
+    "tags": [
+      "bubble plot",
+      "three variables",
+      "portfolio",
+      "weighted scatter"
+    ],
+    "aliases": []
+  },
+  "chart-bullet": {
+    "tags": [
+      "bullet graph",
+      "goal progress",
+      "actual vs target",
+      "quota",
+      "benchmark"
+    ],
+    "aliases": []
+  },
+  "chart-candlestick": {
+    "tags": [
+      "ohlc",
+      "trading",
+      "stocks"
+    ],
+    "aliases": []
+  },
+  "chart-column-down": {
+    "tags": [
+      "decline",
+      "decrease",
+      "falling bars",
+      "loss",
+      "churn"
+    ],
+    "aliases": []
+  },
+  "chart-column-grouped": {
+    "tags": [
+      "clustered columns",
+      "grouped bars",
+      "side by side",
+      "year over year",
+      "comparison"
+    ],
+    "aliases": []
+  },
+  "chart-column-stacked": {
+    "tags": [
+      "stacked bars",
+      "composition"
+    ],
+    "aliases": []
+  },
+  "chart-column-up": {
+    "tags": [
+      "growth",
+      "increase",
+      "rising bars",
+      "revenue",
+      "improvement"
+    ],
+    "aliases": []
+  },
+  "chart-column": {
+    "tags": [
+      "vertical bars",
+      "histogram"
+    ],
+    "aliases": []
+  },
+  "chart-combo": {
+    "tags": [
+      "bar and line",
+      "mixed"
+    ],
+    "aliases": []
+  },
+  "chart-donut": {
+    "tags": [
+      "ring",
+      "proportion"
+    ],
+    "aliases": []
+  },
+  "chart-forecast": {
+    "tags": [
+      "prediction",
+      "projection",
+      "estimate",
+      "outlook",
+      "planning"
+    ],
+    "aliases": []
+  },
+  "chart-funnel": {
+    "tags": [
+      "conversion",
+      "stages"
+    ],
+    "aliases": []
+  },
+  "chart-gantt": {
+    "tags": [
+      "timeline",
+      "schedule",
+      "project"
+    ],
+    "aliases": []
+  },
+  "chart-heatmap": {
+    "tags": [
+      "matrix",
+      "density"
+    ],
+    "aliases": []
+  },
+  "chart-histogram": {
+    "tags": [
+      "distribution",
+      "frequency",
+      "bins",
+      "statistics"
+    ],
+    "aliases": []
+  },
+  "chart-line": {
+    "tags": [
+      "graph",
+      "trend",
+      "time series"
+    ],
+    "aliases": []
+  },
+  "chart-lollipop": {
+    "tags": [
+      "stem plot",
+      "dot plot",
+      "ranking",
+      "pins"
+    ],
+    "aliases": []
+  },
+  "chart-pie": {
+    "tags": [
+      "share",
+      "proportion"
+    ],
+    "aliases": []
+  },
+  "chart-quadrant": {
+    "tags": [
+      "matrix",
+      "two by two",
+      "prioritization",
+      "impact effort",
+      "swot"
+    ],
+    "aliases": []
+  },
+  "chart-radar": {
+    "tags": [
+      "spider",
+      "comparison"
+    ],
+    "aliases": []
+  },
+  "chart-sankey": {
+    "tags": [
+      "flow diagram",
+      "user journey",
+      "energy flow",
+      "budget flow",
+      "alluvial"
+    ],
+    "aliases": []
+  },
+  "chart-scatter": {
+    "tags": [
+      "plot",
+      "correlation",
+      "points"
+    ],
+    "aliases": []
+  },
+  "chart-spline": {
+    "tags": [
+      "smooth line",
+      "curved line",
+      "s-curve",
+      "adoption",
+      "interpolation"
+    ],
+    "aliases": []
+  },
+  "chart-step": {
+    "tags": [
+      "step line",
+      "stairs",
+      "price changes",
+      "discrete values"
+    ],
+    "aliases": []
+  },
+  "chart-threshold": {
+    "tags": [
+      "limit",
+      "alert rule",
+      "cutoff",
+      "baseline",
+      "budget cap"
+    ],
+    "aliases": []
+  },
+  "chart-timeline": {
+    "tags": [
+      "events",
+      "milestones",
+      "roadmap",
+      "chronology",
+      "history"
+    ],
+    "aliases": []
+  },
+  "chart-treemap": {
+    "tags": [
+      "tree map",
+      "hierarchy",
+      "nested tiles",
+      "disk usage",
+      "proportion"
+    ],
+    "aliases": []
+  },
+  "chart-waterfall": {
+    "tags": [
+      "bridge",
+      "cascade",
+      "profit and loss",
+      "running total",
+      "variance"
+    ],
+    "aliases": []
+  },
+  "dial": {
+    "tags": [
+      "knob",
+      "control",
+      "rotary"
+    ],
+    "aliases": []
+  },
+  "gauge": {
+    "tags": [
+      "speedometer",
+      "meter",
+      "kpi"
+    ],
+    "aliases": []
+  },
+  "kpi-card": {
+    "tags": [
+      "stat card",
+      "metric tile",
+      "big number",
+      "scorecard",
+      "widget"
+    ],
+    "aliases": []
+  },
+  "monitor-chart": {
+    "tags": [
+      "analytics",
+      "observability",
+      "reporting screen",
+      "performance",
+      "metrics"
+    ],
+    "aliases": []
+  },
+  "podium": {
+    "tags": [
+      "leaderboard",
+      "ranking",
+      "winners",
+      "top three",
+      "first place"
+    ],
+    "aliases": []
+  },
+  "presentation-chart": {
+    "tags": [
+      "slides",
+      "slideshow",
+      "pitch deck",
+      "flip chart",
+      "meeting",
+      "keynote"
+    ],
+    "aliases": []
+  },
+  "sparkline": {
+    "tags": [
+      "mini chart",
+      "inline trend"
+    ],
+    "aliases": []
+  },
+  "trending-down": {
+    "tags": [
+      "decline",
+      "decrease",
+      "negative"
+    ],
+    "aliases": []
+  },
+  "trending-flat": {
+    "tags": [
+      "steady",
+      "no change",
+      "neutral"
+    ],
+    "aliases": []
+  },
+  "trending-up-down": {
+    "tags": [
+      "volatility",
+      "fluctuation",
+      "uncertain",
+      "scenarios",
+      "best and worst case"
+    ],
+    "aliases": []
+  },
+  "trending-up": {
+    "tags": [
+      "growth",
+      "increase",
+      "positive"
+    ],
+    "aliases": []
+  },
+  "venn": {
+    "tags": [
+      "overlap",
+      "intersection",
+      "sets",
+      "in common",
+      "audience overlap"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "resizable-panels",
+  "type": "registry:ui",
+  "title": "Resizable panels",
+  "description": "Panes split by handles you drag or move with the keyboard, side by side or stacked, with limits, collapsing panels and an optional grip. A window splitter by the WAI-ARIA pattern.",
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/resizable-panels.tsx",
+      "type": "registry:ui"
+    },
+    {
+      "path": "registry/thrum/ui/resizable-panels-layout.ts",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "layout"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Layout",
+    "sound": [
+      "tick"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

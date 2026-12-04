@@ -1,0 +1,37 @@
+{
+  "name": "carousel",
+  "type": "registry:ui",
+  "title": "Carousel",
+  "description": "Slides on CSS scroll snap that a reader swipes or steps through with buttons, dots and arrow keys. Optional loop, vertical layout and autoplay that pauses on hover and focus.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/button",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/carousel.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "layout"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Layout",
+    "sound": [
+      "tick"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

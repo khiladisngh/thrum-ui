@@ -1,0 +1,40 @@
+{
+  "name": "dropdown-menu",
+  "type": "registry:ui",
+  "title": "Dropdown menu",
+  "description": "A menu of actions that opens from a button, with groups, checkbox and radio items, key hints and submenus. Arrow keys, type-ahead and Escape all work.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/dropdown-menu.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays",
+    "menus"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close",
+      "select",
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

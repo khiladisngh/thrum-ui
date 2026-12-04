@@ -1,0 +1,32 @@
+{
+  "name": "native-select",
+  "type": "registry:ui",
+  "title": "Native select",
+  "description": "A native select with the theme's border, focus ring and chevron, in three sizes. The platform draws the list, which suits phones and dense forms.",
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/native-select.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

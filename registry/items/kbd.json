@@ -1,0 +1,27 @@
+{
+  "name": "kbd",
+  "type": "registry:ui",
+  "title": "Kbd",
+  "description": "A keyboard key, and a shortcut made of several. A shortcut written as a string shows the Command key on Apple devices and Ctrl elsewhere.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/kbd.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "display"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

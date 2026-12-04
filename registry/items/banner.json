@@ -1,0 +1,35 @@
+{
+  "name": "banner",
+  "type": "registry:ui",
+  "title": "Banner",
+  "description": "A full-width bar for an announcement that concerns the whole page: a message with a link, one action and a close button that folds the bar away.",
+  "registryDependencies": [
+    "@thrum/icon-button",
+    "@thrum/thrum-chart",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/banner.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "feedback"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Feedback",
+    "sound": [
+      "warn",
+      "error"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

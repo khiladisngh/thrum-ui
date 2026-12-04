@@ -1,0 +1,31 @@
+{
+  "name": "tooltip",
+  "type": "registry:ui",
+  "title": "Tooltip",
+  "description": "A short text hint for a control, shown on hover and on keyboard focus after 400 ms. Tooltips in one provider share the delay, so the next one shows at once.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/ui/tooltip.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

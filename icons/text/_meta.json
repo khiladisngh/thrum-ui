@@ -1,0 +1,448 @@
+{
+  "align-center": {
+    "tags": [
+      "text align",
+      "center"
+    ],
+    "aliases": []
+  },
+  "align-justify": {
+    "tags": [
+      "text align",
+      "justify"
+    ],
+    "aliases": []
+  },
+  "align-left": {
+    "tags": [
+      "text align",
+      "left"
+    ],
+    "aliases": []
+  },
+  "align-right": {
+    "tags": [
+      "text align",
+      "right"
+    ],
+    "aliases": []
+  },
+  "bold": {
+    "tags": [
+      "strong",
+      "text weight"
+    ],
+    "aliases": []
+  },
+  "heading": {
+    "tags": [
+      "title",
+      "h1"
+    ],
+    "aliases": []
+  },
+  "italic": {
+    "tags": [
+      "emphasis",
+      "slanted"
+    ],
+    "aliases": []
+  },
+  "list-checks": {
+    "tags": [
+      "todo",
+      "checklist",
+      "changelog"
+    ],
+    "aliases": []
+  },
+  "list-filter": {
+    "tags": [
+      "refine list",
+      "narrow"
+    ],
+    "aliases": []
+  },
+  "list-ordered": {
+    "tags": [
+      "numbered",
+      "steps"
+    ],
+    "aliases": []
+  },
+  "list-tree": {
+    "tags": [
+      "hierarchy",
+      "outline"
+    ],
+    "aliases": []
+  },
+  "list": {
+    "tags": [
+      "bullets",
+      "items"
+    ],
+    "aliases": []
+  },
+  "strikethrough": {
+    "tags": [
+      "crossed out",
+      "delete text"
+    ],
+    "aliases": []
+  },
+  "type": {
+    "tags": [
+      "text",
+      "font"
+    ],
+    "aliases": []
+  },
+  "underline": {
+    "tags": [
+      "text decoration",
+      "underscore"
+    ],
+    "aliases": []
+  },
+  "heading-1": {
+    "tags": [
+      "h1",
+      "title",
+      "heading level",
+      "page title"
+    ],
+    "aliases": []
+  },
+  "heading-2": {
+    "tags": [
+      "h2",
+      "subtitle",
+      "heading level",
+      "section title"
+    ],
+    "aliases": []
+  },
+  "heading-3": {
+    "tags": [
+      "h3",
+      "subheading",
+      "heading level",
+      "subsection"
+    ],
+    "aliases": []
+  },
+  "pilcrow": {
+    "tags": [
+      "paragraph",
+      "paragraph mark",
+      "formatting marks",
+      "line break",
+      "typography"
+    ],
+    "aliases": []
+  },
+  "quote": {
+    "tags": [
+      "quotation marks",
+      "citation",
+      "testimonial",
+      "review",
+      "speech"
+    ],
+    "aliases": []
+  },
+  "text-quote": {
+    "tags": [
+      "blockquote",
+      "quotation",
+      "citation",
+      "reply",
+      "excerpt"
+    ],
+    "aliases": []
+  },
+  "subscript": {
+    "tags": [
+      "index",
+      "below baseline",
+      "chemical formula",
+      "math"
+    ],
+    "aliases": []
+  },
+  "superscript": {
+    "tags": [
+      "exponent",
+      "power",
+      "squared",
+      "footnote",
+      "math"
+    ],
+    "aliases": []
+  },
+  "square-code": {
+    "tags": [
+      "code block",
+      "snippet",
+      "embed",
+      "source",
+      "html"
+    ],
+    "aliases": []
+  },
+  "indent-increase": {
+    "tags": [
+      "indent",
+      "tab",
+      "nest",
+      "move right"
+    ],
+    "aliases": []
+  },
+  "indent-decrease": {
+    "tags": [
+      "outdent",
+      "dedent",
+      "unindent",
+      "shift tab",
+      "move left"
+    ],
+    "aliases": []
+  },
+  "line-height": {
+    "tags": [
+      "leading",
+      "line spacing",
+      "row height",
+      "typography"
+    ],
+    "aliases": []
+  },
+  "letter-spacing": {
+    "tags": [
+      "tracking",
+      "kerning",
+      "character spacing",
+      "typography"
+    ],
+    "aliases": []
+  },
+  "text-size": {
+    "tags": [
+      "font size",
+      "larger text",
+      "smaller text",
+      "readability",
+      "typography"
+    ],
+    "aliases": []
+  },
+  "text-wrap": {
+    "tags": [
+      "word wrap",
+      "line wrap",
+      "soft wrap",
+      "reflow",
+      "overflow"
+    ],
+    "aliases": []
+  },
+  "text-color": {
+    "tags": [
+      "font color",
+      "foreground",
+      "text colour",
+      "ink",
+      "swatch"
+    ],
+    "aliases": []
+  },
+  "case-sensitive": {
+    "tags": [
+      "match case",
+      "uppercase",
+      "lowercase",
+      "capitalize",
+      "letter case"
+    ],
+    "aliases": []
+  },
+  "clear-formatting": {
+    "tags": [
+      "remove formatting",
+      "remove styles",
+      "plain text",
+      "reset",
+      "unstyled"
+    ],
+    "aliases": []
+  },
+  "list-plus": {
+    "tags": [
+      "add to list",
+      "add item",
+      "new row",
+      "queue",
+      "append"
+    ],
+    "aliases": []
+  },
+  "list-x": {
+    "tags": [
+      "remove from list",
+      "remove item",
+      "clear list",
+      "clear queue"
+    ],
+    "aliases": []
+  },
+  "separator": {
+    "tags": [
+      "divider",
+      "horizontal rule",
+      "hr",
+      "section break",
+      "split"
+    ],
+    "aliases": []
+  },
+  "page-break": {
+    "tags": [
+      "new page",
+      "print",
+      "pagination",
+      "split page",
+      "pdf"
+    ],
+    "aliases": []
+  },
+  "table-of-contents": {
+    "tags": [
+      "toc",
+      "outline",
+      "index",
+      "chapters",
+      "on this page"
+    ],
+    "aliases": []
+  },
+  "spell-check": {
+    "tags": [
+      "spelling",
+      "grammar",
+      "proofread",
+      "autocorrect",
+      "typo"
+    ],
+    "aliases": []
+  },
+  "regex": {
+    "tags": [
+      "regular expression",
+      "pattern",
+      "match",
+      "wildcard",
+      "find and replace"
+    ],
+    "aliases": []
+  },
+  "asterisk": {
+    "tags": [
+      "star",
+      "wildcard",
+      "required field",
+      "footnote",
+      "multiply"
+    ],
+    "aliases": []
+  },
+  "ampersand": {
+    "tags": [
+      "and",
+      "et",
+      "plus",
+      "typography",
+      "character"
+    ],
+    "aliases": []
+  },
+  "section-sign": {
+    "tags": [
+      "paragraph",
+      "legal",
+      "law",
+      "clause",
+      "statute"
+    ],
+    "aliases": []
+  },
+  "text-select": {
+    "tags": [
+      "selection",
+      "select text",
+      "highlight",
+      "marquee",
+      "copy text"
+    ],
+    "aliases": []
+  },
+  "text-rtl": {
+    "tags": [
+      "right to left",
+      "text direction",
+      "arabic",
+      "hebrew",
+      "bidi"
+    ],
+    "aliases": []
+  },
+  "align-top": {
+    "tags": [
+      "vertical align",
+      "top",
+      "cell alignment",
+      "text position"
+    ],
+    "aliases": []
+  },
+  "align-middle": {
+    "tags": [
+      "vertical align",
+      "middle",
+      "vertical center",
+      "cell alignment"
+    ],
+    "aliases": []
+  },
+  "align-bottom": {
+    "tags": [
+      "vertical align",
+      "bottom",
+      "baseline",
+      "cell alignment",
+      "text position"
+    ],
+    "aliases": []
+  },
+  "question-mark": {
+    "tags": [
+      "help",
+      "question",
+      "faq",
+      "support",
+      "unknown"
+    ],
+    "aliases": []
+  },
+  "copyright": {
+    "tags": [
+      "license",
+      "rights reserved",
+      "intellectual property",
+      "legal",
+      "footer"
+    ],
+    "aliases": []
+  }
+}

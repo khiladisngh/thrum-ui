@@ -1,0 +1,263 @@
+{
+  "app-window": {
+    "tags": [
+      "window",
+      "browser"
+    ],
+    "aliases": []
+  },
+  "aspect-ratio": {
+    "tags": [
+      "proportions",
+      "widescreen",
+      "crop size",
+      "resize",
+      "dimensions"
+    ],
+    "aliases": []
+  },
+  "card": {
+    "tags": [
+      "tile",
+      "preview",
+      "article",
+      "product card",
+      "content block"
+    ],
+    "aliases": []
+  },
+  "cards-stack": {
+    "tags": [
+      "deck",
+      "pile",
+      "collection",
+      "flashcards",
+      "carousel"
+    ],
+    "aliases": []
+  },
+  "columns-three": {
+    "tags": [
+      "three columns",
+      "split in three",
+      "vertical thirds",
+      "page layout"
+    ],
+    "aliases": []
+  },
+  "columns": {
+    "tags": [
+      "split",
+      "two columns"
+    ],
+    "aliases": []
+  },
+  "component": {
+    "tags": [
+      "symbol",
+      "design system"
+    ],
+    "aliases": []
+  },
+  "fit-height": {
+    "tags": [
+      "full height",
+      "stretch vertically",
+      "fill container",
+      "page zoom",
+      "measure"
+    ],
+    "aliases": []
+  },
+  "fit-width": {
+    "tags": [
+      "full width",
+      "stretch horizontally",
+      "fill container",
+      "page zoom",
+      "measure"
+    ],
+    "aliases": []
+  },
+  "fold-horizontal": {
+    "tags": [
+      "collapse columns",
+      "narrow",
+      "squeeze",
+      "hide columns"
+    ],
+    "aliases": []
+  },
+  "fold-vertical": {
+    "tags": [
+      "collapse all",
+      "fold"
+    ],
+    "aliases": []
+  },
+  "grid-three": {
+    "tags": [
+      "three by three",
+      "cells",
+      "matrix",
+      "rule of thirds",
+      "gallery view"
+    ],
+    "aliases": []
+  },
+  "kanban": {
+    "tags": [
+      "board",
+      "tasks"
+    ],
+    "aliases": []
+  },
+  "layout-dashboard": {
+    "tags": [
+      "overview",
+      "widgets"
+    ],
+    "aliases": []
+  },
+  "layout-grid": {
+    "tags": [
+      "grid view",
+      "tiles"
+    ],
+    "aliases": []
+  },
+  "layout-list": {
+    "tags": [
+      "list view",
+      "rows"
+    ],
+    "aliases": []
+  },
+  "layout-masonry": {
+    "tags": [
+      "staggered grid",
+      "pin board",
+      "gallery",
+      "feed",
+      "waterfall layout"
+    ],
+    "aliases": []
+  },
+  "layout-template": {
+    "tags": [
+      "page layout",
+      "wireframe",
+      "scaffold",
+      "app shell",
+      "theme"
+    ],
+    "aliases": []
+  },
+  "panel-bottom": {
+    "tags": [
+      "footer",
+      "bottom bar",
+      "console",
+      "drawer"
+    ],
+    "aliases": []
+  },
+  "panel-left-close": {
+    "tags": [
+      "collapse sidebar",
+      "hide"
+    ],
+    "aliases": []
+  },
+  "panel-left-open": {
+    "tags": [
+      "expand sidebar",
+      "show"
+    ],
+    "aliases": []
+  },
+  "panel-left": {
+    "tags": [
+      "sidebar",
+      "drawer"
+    ],
+    "aliases": []
+  },
+  "panel-right-close": {
+    "tags": [
+      "collapse inspector",
+      "hide details",
+      "right sidebar",
+      "close drawer"
+    ],
+    "aliases": []
+  },
+  "panel-right-open": {
+    "tags": [
+      "expand inspector",
+      "show details",
+      "right sidebar",
+      "open drawer"
+    ],
+    "aliases": []
+  },
+  "panel-right": {
+    "tags": [
+      "inspector",
+      "details"
+    ],
+    "aliases": []
+  },
+  "panel-top": {
+    "tags": [
+      "header",
+      "top bar",
+      "toolbar",
+      "banner",
+      "navbar"
+    ],
+    "aliases": []
+  },
+  "rows-three": {
+    "tags": [
+      "three rows",
+      "split in three",
+      "horizontal thirds",
+      "stack"
+    ],
+    "aliases": []
+  },
+  "rows": {
+    "tags": [
+      "split horizontal",
+      "stack"
+    ],
+    "aliases": []
+  },
+  "unfold-horizontal": {
+    "tags": [
+      "expand columns",
+      "widen",
+      "spread",
+      "show columns"
+    ],
+    "aliases": []
+  },
+  "unfold-vertical": {
+    "tags": [
+      "expand all",
+      "unfold"
+    ],
+    "aliases": []
+  },
+  "windows": {
+    "tags": [
+      "multiple windows",
+      "switch window",
+      "multitasking",
+      "cascade",
+      "overlapping"
+    ],
+    "aliases": []
+  }
+}

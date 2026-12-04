@@ -1,0 +1,37 @@
+{
+  "name": "alert-dialog",
+  "type": "registry:ui",
+  "title": "Alert dialog",
+  "description": "A modal question that waits for an answer before a destructive action. A press outside does not close it, and focus starts on Cancel.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/button"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/alert-dialog.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

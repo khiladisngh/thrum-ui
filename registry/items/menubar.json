@@ -1,0 +1,41 @@
+{
+  "name": "menubar",
+  "type": "registry:ui",
+  "title": "Menubar",
+  "description": "A row of menus for an app or an editor: File, Edit, View. The bar is one tab stop, the arrow keys walk between menus, and an open menu follows the pointer.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/menubar.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays",
+    "menus"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close",
+      "select",
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

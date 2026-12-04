@@ -1,0 +1,103 @@
+{
+  "briefcase": {
+    "tags": [
+      "work",
+      "business",
+      "portfolio"
+    ],
+    "aliases": []
+  },
+  "certificate": {
+    "tags": [
+      "diploma",
+      "award",
+      "license",
+      "credential",
+      "qualification"
+    ],
+    "aliases": []
+  },
+  "gavel": {
+    "tags": [
+      "auction",
+      "judge",
+      "court",
+      "law",
+      "ruling",
+      "bid"
+    ],
+    "aliases": []
+  },
+  "handshake": {
+    "tags": [
+      "deal",
+      "partnership",
+      "agreement",
+      "welcome",
+      "contract"
+    ],
+    "aliases": []
+  },
+  "lectern": {
+    "tags": [
+      "podium",
+      "speaker",
+      "talk",
+      "conference",
+      "keynote",
+      "speech"
+    ],
+    "aliases": []
+  },
+  "org-chart": {
+    "tags": [
+      "hierarchy",
+      "reporting line",
+      "team structure",
+      "departments"
+    ],
+    "aliases": []
+  },
+  "presentation": {
+    "tags": [
+      "slides",
+      "slideshow",
+      "pitch",
+      "keynote",
+      "projector screen",
+      "whiteboard"
+    ],
+    "aliases": []
+  },
+  "scale-balance": {
+    "tags": [
+      "justice",
+      "legal",
+      "law",
+      "compare",
+      "fairness",
+      "compliance"
+    ],
+    "aliases": []
+  },
+  "stamp": {
+    "tags": [
+      "approve",
+      "notary",
+      "certify",
+      "visa",
+      "seal"
+    ],
+    "aliases": []
+  },
+  "strategy": {
+    "tags": [
+      "playbook",
+      "tactics",
+      "plan",
+      "game plan",
+      "approach"
+    ],
+    "aliases": []
+  }
+}

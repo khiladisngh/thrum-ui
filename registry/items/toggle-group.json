@@ -1,0 +1,36 @@
+{
+  "name": "toggle-group",
+  "type": "registry:ui",
+  "title": "Toggle group",
+  "description": "A set of toggles that share one value: one pressed at a time, or several. It is one tab stop and the arrow keys move inside it.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/toggle"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/toggle-group.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

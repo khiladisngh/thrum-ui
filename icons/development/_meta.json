@@ -1,0 +1,404 @@
+{
+  "box": {
+    "tags": [
+      "cube",
+      "module"
+    ],
+    "aliases": []
+  },
+  "braces": {
+    "tags": [
+      "json",
+      "object",
+      "curly",
+      "yaml",
+      "css"
+    ],
+    "aliases": []
+  },
+  "bug": {
+    "tags": [
+      "issue",
+      "defect",
+      "debug"
+    ],
+    "aliases": []
+  },
+  "cloud-download": {
+    "tags": [
+      "sync down",
+      "download"
+    ],
+    "aliases": []
+  },
+  "cloud-off": {
+    "tags": [
+      "offline",
+      "disconnected"
+    ],
+    "aliases": []
+  },
+  "cloud-upload": {
+    "tags": [
+      "sync up",
+      "upload",
+      "publish"
+    ],
+    "aliases": []
+  },
+  "cloud": {
+    "tags": [
+      "hosting",
+      "storage",
+      "weather"
+    ],
+    "aliases": []
+  },
+  "code": {
+    "tags": [
+      "brackets",
+      "source",
+      "embed"
+    ],
+    "aliases": []
+  },
+  "container": {
+    "tags": [
+      "docker",
+      "image"
+    ],
+    "aliases": []
+  },
+  "git-branch": {
+    "tags": [
+      "version control",
+      "branch"
+    ],
+    "aliases": []
+  },
+  "git-commit": {
+    "tags": [
+      "version control",
+      "commit"
+    ],
+    "aliases": []
+  },
+  "git-merge": {
+    "tags": [
+      "version control",
+      "merge"
+    ],
+    "aliases": []
+  },
+  "git-pull-request": {
+    "tags": [
+      "pr",
+      "review"
+    ],
+    "aliases": []
+  },
+  "logs": {
+    "tags": [
+      "log lines",
+      "entries",
+      "audit"
+    ],
+    "aliases": []
+  },
+  "puzzle": {
+    "tags": [
+      "plugin",
+      "extension",
+      "addon"
+    ],
+    "aliases": []
+  },
+  "rocket": {
+    "tags": [
+      "launch",
+      "deploy",
+      "release",
+      "publish"
+    ],
+    "aliases": []
+  },
+  "server": {
+    "tags": [
+      "host",
+      "rack",
+      "backend"
+    ],
+    "aliases": []
+  },
+  "terminal": {
+    "tags": [
+      "console",
+      "command line",
+      "shell"
+    ],
+    "aliases": []
+  },
+  "webhook": {
+    "tags": [
+      "callback",
+      "integration",
+      "event"
+    ],
+    "aliases": []
+  },
+  "brackets": {
+    "tags": [
+      "square brackets",
+      "array",
+      "list",
+      "index"
+    ],
+    "aliases": []
+  },
+  "parentheses": {
+    "tags": [
+      "round brackets",
+      "parens",
+      "group",
+      "arguments",
+      "expression"
+    ],
+    "aliases": []
+  },
+  "code-xml": {
+    "tags": [
+      "html",
+      "markup",
+      "closing tag",
+      "embed",
+      "element"
+    ],
+    "aliases": []
+  },
+  "square-terminal": {
+    "tags": [
+      "console",
+      "shell",
+      "command line",
+      "prompt",
+      "cli"
+    ],
+    "aliases": []
+  },
+  "git-fork": {
+    "tags": [
+      "copy repository",
+      "fork",
+      "derive",
+      "open source"
+    ],
+    "aliases": []
+  },
+  "git-compare": {
+    "tags": [
+      "compare branches",
+      "review changes",
+      "sync branches",
+      "exchange",
+      "changelog"
+    ],
+    "aliases": []
+  },
+  "git-pull-request-closed": {
+    "tags": [
+      "rejected pull request",
+      "declined",
+      "merge request closed",
+      "abandoned"
+    ],
+    "aliases": []
+  },
+  "git-pull-request-draft": {
+    "tags": [
+      "draft pull request",
+      "work in progress",
+      "merge request draft",
+      "unfinished"
+    ],
+    "aliases": []
+  },
+  "git-branch-plus": {
+    "tags": [
+      "new branch",
+      "create branch",
+      "add branch",
+      "checkout"
+    ],
+    "aliases": []
+  },
+  "server-cog": {
+    "tags": [
+      "server settings",
+      "configure host",
+      "administration",
+      "maintenance"
+    ],
+    "aliases": []
+  },
+  "cloud-check": {
+    "tags": [
+      "synced",
+      "saved to cloud",
+      "backup complete",
+      "deployed",
+      "online"
+    ],
+    "aliases": []
+  },
+  "cloud-alert": {
+    "tags": [
+      "cloud error",
+      "sync failed",
+      "outage",
+      "service warning"
+    ],
+    "aliases": []
+  },
+  "cloud-sync": {
+    "tags": [
+      "cloud refresh",
+      "syncing",
+      "replicate",
+      "backup",
+      "update"
+    ],
+    "aliases": []
+  },
+  "lambda": {
+    "tags": [
+      "serverless function",
+      "anonymous function",
+      "greek letter",
+      "wavelength",
+      "functional programming"
+    ],
+    "aliases": []
+  },
+  "blocks": {
+    "tags": [
+      "integrations",
+      "add-ons",
+      "extensions",
+      "apps",
+      "modules",
+      "plugins"
+    ],
+    "aliases": []
+  },
+  "boxes": {
+    "tags": [
+      "stack",
+      "packages",
+      "inventory",
+      "dependencies",
+      "stock"
+    ],
+    "aliases": []
+  },
+  "load-balancer": {
+    "tags": [
+      "distribute traffic",
+      "reverse proxy",
+      "high availability",
+      "scaling",
+      "gateway"
+    ],
+    "aliases": []
+  },
+  "queue": {
+    "tags": [
+      "message queue",
+      "jobs",
+      "buffer",
+      "first in first out",
+      "backlog",
+      "worker"
+    ],
+    "aliases": []
+  },
+  "unplug": {
+    "tags": [
+      "disconnect",
+      "detach",
+      "remove integration",
+      "connection lost",
+      "power off"
+    ],
+    "aliases": []
+  },
+  "bug-play": {
+    "tags": [
+      "debug",
+      "start debugging",
+      "run debugger",
+      "reproduce",
+      "test run"
+    ],
+    "aliases": []
+  },
+  "feature-flag": {
+    "tags": [
+      "feature toggle",
+      "rollout",
+      "experiment",
+      "release switch",
+      "a/b test"
+    ],
+    "aliases": []
+  },
+  "pipeline": {
+    "tags": [
+      "ci/cd",
+      "continuous integration",
+      "deployment stages",
+      "build",
+      "delivery"
+    ],
+    "aliases": []
+  },
+  "diff": {
+    "tags": [
+      "compare",
+      "changes",
+      "side by side",
+      "code review",
+      "patch"
+    ],
+    "aliases": []
+  },
+  "microservices": {
+    "tags": [
+      "honeycomb",
+      "service mesh",
+      "distributed system",
+      "architecture",
+      "cells"
+    ],
+    "aliases": []
+  },
+  "app-window-code": {
+    "tags": [
+      "web app",
+      "developer tools",
+      "source code",
+      "frontend",
+      "code preview"
+    ],
+    "aliases": []
+  },
+  "breakpoint": {
+    "tags": [
+      "debugger",
+      "pause execution",
+      "stop point",
+      "gutter",
+      "step through"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "date-picker",
+  "type": "registry:ui",
+  "title": "Date picker",
+  "description": "A date field with a calendar in a popover. Typing and picking stay in sync; optional presets for today, tomorrow and a week ahead, and a clear button.",
+  "registryDependencies": [
+    "@thrum/button",
+    "@thrum/calendar",
+    "@thrum/date-input",
+    "@thrum/icon-button",
+    "@thrum/popover",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/date-picker.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "inputs",
+    "dates"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Inputs",
+    "sound": [
+      "open",
+      "close",
+      "select",
+      "remove"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

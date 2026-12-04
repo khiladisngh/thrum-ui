@@ -1,0 +1,27 @@
+{
+  "name": "thrum-chart",
+  "type": "registry:lib",
+  "title": "Chart foundations",
+  "description": "Scales, ticks, smooth paths, colour slots, number formatting, and the size and keyboard-cursor hooks every Thrum chart draws through. No dependencies beyond React.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/lib/thrum-chart.ts",
+      "type": "registry:lib"
+    }
+  ],
+  "categories": [],
+  "meta": {
+    "tier": "free",
+    "group": "Foundations",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

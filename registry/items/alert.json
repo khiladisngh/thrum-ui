@@ -1,0 +1,36 @@
+{
+  "name": "alert",
+  "type": "registry:ui",
+  "title": "Alert",
+  "description": "An inline message in four variants, each with its own glyph: a title, a description, an optional row of actions and an optional close button.",
+  "registryDependencies": [
+    "@thrum/icon-button",
+    "@thrum/thrum-chart",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/alert.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "feedback"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Feedback",
+    "sound": [
+      "success",
+      "warn",
+      "error"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

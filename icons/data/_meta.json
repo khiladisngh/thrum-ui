@@ -1,0 +1,359 @@
+{
+  "table": {
+    "tags": [
+      "grid",
+      "rows",
+      "cells"
+    ],
+    "aliases": []
+  },
+  "database": {
+    "tags": [
+      "storage",
+      "sql",
+      "cylinder"
+    ],
+    "aliases": []
+  },
+  "percent": {
+    "tags": [
+      "percentage",
+      "ratio",
+      "rate"
+    ],
+    "aliases": []
+  },
+  "target": {
+    "tags": [
+      "goal",
+      "aim",
+      "kpi"
+    ],
+    "aliases": []
+  },
+  "crosshair": {
+    "tags": [
+      "inspect",
+      "precise",
+      "cursor"
+    ],
+    "aliases": []
+  },
+  "radar": {
+    "tags": [
+      "scan",
+      "detect",
+      "monitoring"
+    ],
+    "aliases": []
+  },
+  "layers": {
+    "tags": [
+      "stack",
+      "levels"
+    ],
+    "aliases": []
+  },
+  "network": {
+    "tags": [
+      "nodes",
+      "graph",
+      "topology"
+    ],
+    "aliases": []
+  },
+  "workflow": {
+    "tags": [
+      "pipeline",
+      "flow",
+      "automation"
+    ],
+    "aliases": []
+  },
+  "sigma": {
+    "tags": [
+      "sum",
+      "total",
+      "aggregate"
+    ],
+    "aliases": []
+  },
+  "delta": {
+    "tags": [
+      "change",
+      "difference"
+    ],
+    "aliases": []
+  },
+  "hash": {
+    "tags": [
+      "number",
+      "count",
+      "id",
+      "hashtag"
+    ],
+    "aliases": []
+  },
+  "calculator": {
+    "tags": [
+      "math",
+      "compute"
+    ],
+    "aliases": []
+  },
+  "database-backup": {
+    "tags": [
+      "restore",
+      "snapshot",
+      "recovery",
+      "dump",
+      "sql"
+    ],
+    "aliases": []
+  },
+  "database-search": {
+    "tags": [
+      "query",
+      "lookup",
+      "find records",
+      "explore data",
+      "sql"
+    ],
+    "aliases": []
+  },
+  "database-plus": {
+    "tags": [
+      "add database",
+      "new data source",
+      "connect",
+      "create",
+      "storage"
+    ],
+    "aliases": []
+  },
+  "table-plus": {
+    "tags": [
+      "add table",
+      "insert table",
+      "new table",
+      "create",
+      "grid"
+    ],
+    "aliases": []
+  },
+  "table-column-insert": {
+    "tags": [
+      "add column",
+      "new column",
+      "insert right",
+      "add field",
+      "spreadsheet"
+    ],
+    "aliases": []
+  },
+  "table-row-insert": {
+    "tags": [
+      "add row",
+      "new row",
+      "insert below",
+      "add record",
+      "spreadsheet"
+    ],
+    "aliases": []
+  },
+  "cells-merge": {
+    "tags": [
+      "combine cells",
+      "join",
+      "colspan",
+      "merge columns",
+      "spreadsheet"
+    ],
+    "aliases": []
+  },
+  "cells-split": {
+    "tags": [
+      "unmerge",
+      "divide cells",
+      "separate",
+      "split columns",
+      "spreadsheet"
+    ],
+    "aliases": []
+  },
+  "table-pivot": {
+    "tags": [
+      "pivot",
+      "transpose",
+      "swap axes",
+      "crosstab",
+      "summarize",
+      "report"
+    ],
+    "aliases": []
+  },
+  "plus-minus": {
+    "tags": [
+      "tolerance",
+      "margin of error",
+      "add or subtract",
+      "adjust",
+      "deviation"
+    ],
+    "aliases": []
+  },
+  "equal": {
+    "tags": [
+      "equals",
+      "is",
+      "same",
+      "result",
+      "match"
+    ],
+    "aliases": []
+  },
+  "equal-not": {
+    "tags": [
+      "not equal",
+      "is not",
+      "unequal",
+      "different",
+      "mismatch",
+      "exclude"
+    ],
+    "aliases": []
+  },
+  "divide": {
+    "tags": [
+      "division",
+      "obelus",
+      "quotient",
+      "per",
+      "math"
+    ],
+    "aliases": []
+  },
+  "square-root": {
+    "tags": [
+      "radical",
+      "sqrt",
+      "root",
+      "formula",
+      "math"
+    ],
+    "aliases": []
+  },
+  "pi": {
+    "tags": [
+      "greek letter",
+      "constant",
+      "circumference",
+      "geometry",
+      "math"
+    ],
+    "aliases": []
+  },
+  "infinity": {
+    "tags": [
+      "endless",
+      "unlimited",
+      "loop",
+      "forever",
+      "lemniscate",
+      "infinite"
+    ],
+    "aliases": []
+  },
+  "function": {
+    "tags": [
+      "formula",
+      "fx",
+      "method",
+      "expression",
+      "f of x",
+      "compute"
+    ],
+    "aliases": []
+  },
+  "less-or-equal": {
+    "tags": [
+      "at most",
+      "maximum",
+      "up to",
+      "lte",
+      "comparison"
+    ],
+    "aliases": []
+  },
+  "greater-or-equal": {
+    "tags": [
+      "at least",
+      "minimum",
+      "from",
+      "gte",
+      "comparison"
+    ],
+    "aliases": []
+  },
+  "binary": {
+    "tags": [
+      "bits",
+      "zeros and ones",
+      "machine code",
+      "digital",
+      "bytes"
+    ],
+    "aliases": []
+  },
+  "variable": {
+    "tags": [
+      "unknown",
+      "parameter",
+      "placeholder",
+      "dynamic value",
+      "token"
+    ],
+    "aliases": []
+  },
+  "schema": {
+    "tags": [
+      "data model",
+      "entity relation",
+      "erd",
+      "foreign key",
+      "join tables"
+    ],
+    "aliases": []
+  },
+  "flowchart": {
+    "tags": [
+      "process map",
+      "diagram",
+      "steps",
+      "procedure",
+      "logic"
+    ],
+    "aliases": []
+  },
+  "decision": {
+    "tags": [
+      "condition",
+      "branch",
+      "if else",
+      "choice",
+      "yes or no",
+      "gateway"
+    ],
+    "aliases": []
+  },
+  "integral": {
+    "tags": [
+      "calculus",
+      "area under curve",
+      "antiderivative",
+      "long s",
+      "math"
+    ],
+    "aliases": []
+  }
+}

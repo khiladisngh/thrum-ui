@@ -1,0 +1,45 @@
+{
+  "name": "app-shell",
+  "type": "registry:block",
+  "title": "App shell",
+  "description": "A complete SaaS application frame with a collapsible sidebar, workspace switcher, container-responsive mobile drawer, top bar with breadcrumbs and search trigger, and main content canvas.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/avatar",
+    "@thrum/breadcrumb",
+    "@thrum/kbd",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/blocks/app-shell.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "categories": [
+    "blocks",
+    "navigation",
+    "layout"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Blocks",
+    "sound": [
+      "select",
+      "toggleOn",
+      "toggleOff",
+      "open",
+      "close"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-04",
+        "note": "First release."
+      }
+    ]
+  }
+}

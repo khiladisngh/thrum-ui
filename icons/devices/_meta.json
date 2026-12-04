@@ -1,0 +1,366 @@
+{
+  "battery-alert": {
+    "tags": [
+      "battery warning",
+      "power",
+      "dead",
+      "replace battery"
+    ],
+    "aliases": []
+  },
+  "battery-charging": {
+    "tags": [
+      "charge",
+      "power",
+      "plugged in",
+      "energy"
+    ],
+    "aliases": []
+  },
+  "battery-full": {
+    "tags": [
+      "charged",
+      "power",
+      "energy",
+      "100 percent"
+    ],
+    "aliases": []
+  },
+  "battery-low": {
+    "tags": [
+      "power",
+      "empty",
+      "charge",
+      "energy saver"
+    ],
+    "aliases": []
+  },
+  "battery": {
+    "tags": [
+      "charge",
+      "power"
+    ],
+    "aliases": []
+  },
+  "circuit-board": {
+    "tags": [
+      "pcb",
+      "electronics",
+      "hardware",
+      "chip",
+      "traces"
+    ],
+    "aliases": []
+  },
+  "command": {
+    "tags": [
+      "cmd",
+      "shortcut"
+    ],
+    "aliases": []
+  },
+  "cpu": {
+    "tags": [
+      "processor",
+      "chip",
+      "compute",
+      "gpu"
+    ],
+    "aliases": []
+  },
+  "desktop-tower": {
+    "tags": [
+      "pc",
+      "computer",
+      "workstation",
+      "case"
+    ],
+    "aliases": []
+  },
+  "devices": {
+    "tags": [
+      "responsive",
+      "multi-device",
+      "screens",
+      "sync",
+      "phone and computer"
+    ],
+    "aliases": []
+  },
+  "earbuds": {
+    "tags": [
+      "earphones",
+      "headset",
+      "audio",
+      "music",
+      "wireless"
+    ],
+    "aliases": []
+  },
+  "ethernet-port": {
+    "tags": [
+      "network",
+      "lan",
+      "rj45",
+      "socket",
+      "wired",
+      "cable"
+    ],
+    "aliases": []
+  },
+  "flashlight": {
+    "tags": [
+      "torch",
+      "light",
+      "beam",
+      "dark"
+    ],
+    "aliases": []
+  },
+  "gamepad": {
+    "tags": [
+      "controller",
+      "gaming",
+      "play",
+      "console",
+      "video game"
+    ],
+    "aliases": []
+  },
+  "hard-drive": {
+    "tags": [
+      "disk",
+      "storage"
+    ],
+    "aliases": []
+  },
+  "hotspot": {
+    "tags": [
+      "tethering",
+      "share internet",
+      "personal hotspot",
+      "mobile data"
+    ],
+    "aliases": []
+  },
+  "joystick": {
+    "tags": [
+      "arcade",
+      "gaming",
+      "controller",
+      "retro"
+    ],
+    "aliases": []
+  },
+  "keyboard": {
+    "tags": [
+      "input",
+      "shortcuts"
+    ],
+    "aliases": []
+  },
+  "laptop": {
+    "tags": [
+      "computer",
+      "notebook"
+    ],
+    "aliases": []
+  },
+  "memory-card": {
+    "tags": [
+      "sd card",
+      "storage",
+      "camera",
+      "flash"
+    ],
+    "aliases": []
+  },
+  "monitor-off": {
+    "tags": [
+      "display off",
+      "screen off",
+      "no signal",
+      "sleep"
+    ],
+    "aliases": []
+  },
+  "monitor": {
+    "tags": [
+      "desktop",
+      "screen",
+      "display"
+    ],
+    "aliases": []
+  },
+  "mouse-pointer": {
+    "tags": [
+      "cursor",
+      "click"
+    ],
+    "aliases": []
+  },
+  "mouse": {
+    "tags": [
+      "click",
+      "scroll",
+      "wheel",
+      "pointing device"
+    ],
+    "aliases": []
+  },
+  "plug-zap": {
+    "tags": [
+      "charging",
+      "electricity",
+      "power",
+      "connected"
+    ],
+    "aliases": []
+  },
+  "plug": {
+    "tags": [
+      "connect",
+      "integration",
+      "power"
+    ],
+    "aliases": []
+  },
+  "power-outlet": {
+    "tags": [
+      "socket",
+      "electricity",
+      "wall plug",
+      "mains"
+    ],
+    "aliases": []
+  },
+  "printer": {
+    "tags": [
+      "print",
+      "paper",
+      "fax"
+    ],
+    "aliases": []
+  },
+  "ram": {
+    "tags": [
+      "memory",
+      "module",
+      "dimm",
+      "hardware"
+    ],
+    "aliases": []
+  },
+  "remote-control": {
+    "tags": [
+      "tv remote",
+      "television",
+      "channel",
+      "clicker"
+    ],
+    "aliases": []
+  },
+  "robot-arm": {
+    "tags": [
+      "automation",
+      "manufacturing",
+      "industrial",
+      "robotics"
+    ],
+    "aliases": []
+  },
+  "rotate-screen": {
+    "tags": [
+      "orientation",
+      "landscape",
+      "portrait",
+      "turn phone"
+    ],
+    "aliases": []
+  },
+  "router": {
+    "tags": [
+      "modem",
+      "wireless",
+      "network",
+      "internet",
+      "gateway"
+    ],
+    "aliases": []
+  },
+  "scanner": {
+    "tags": [
+      "flatbed",
+      "scan",
+      "digitize",
+      "document"
+    ],
+    "aliases": []
+  },
+  "sim-card": {
+    "tags": [
+      "mobile",
+      "carrier",
+      "phone number",
+      "cellular",
+      "roaming"
+    ],
+    "aliases": []
+  },
+  "smartphone-charging": {
+    "tags": [
+      "phone charging",
+      "mobile",
+      "power",
+      "battery"
+    ],
+    "aliases": []
+  },
+  "smartphone": {
+    "tags": [
+      "mobile",
+      "phone"
+    ],
+    "aliases": []
+  },
+  "tablet": {
+    "tags": [
+      "ipad",
+      "device"
+    ],
+    "aliases": []
+  },
+  "usb-drive": {
+    "tags": [
+      "flash drive",
+      "thumb drive",
+      "memory stick",
+      "storage",
+      "backup"
+    ],
+    "aliases": []
+  },
+  "vr-headset": {
+    "tags": [
+      "virtual reality",
+      "goggles",
+      "immersive",
+      "3d"
+    ],
+    "aliases": []
+  },
+  "wifi-off": {
+    "tags": [
+      "offline",
+      "disconnected"
+    ],
+    "aliases": []
+  },
+  "wifi": {
+    "tags": [
+      "wireless",
+      "network"
+    ],
+    "aliases": []
+  }
+}

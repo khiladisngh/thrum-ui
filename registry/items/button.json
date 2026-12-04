@@ -1,0 +1,27 @@
+{
+  "name": "button",
+  "type": "registry:ui",
+  "title": "Button",
+  "description": "A native button in six variants and four sizes, with a loading state that keeps its width, its name and the focus.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/button.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "x": {
+    "tags": [
+      "close",
+      "cancel",
+      "dismiss"
+    ],
+    "aliases": []
+  },
+  "check": {
+    "tags": [
+      "done",
+      "confirm",
+      "tick"
+    ],
+    "aliases": []
+  },
+  "settings": {
+    "tags": [
+      "gear",
+      "cog",
+      "preferences"
+    ],
+    "aliases": []
+  },
+  "rotate-ccw": {
+    "tags": [
+      "reset",
+      "counterclockwise"
+    ],
+    "aliases": []
+  },
+  "copy": {
+    "tags": [
+      "duplicate",
+      "clipboard"
+    ],
+    "aliases": []
+  },
+  "plus": {
+    "tags": [
+      "add",
+      "new",
+      "create"
+    ],
+    "aliases": []
+  },
+  "minus": {
+    "tags": [
+      "remove",
+      "subtract"
+    ],
+    "aliases": []
+  },
+  "pencil": {
+    "tags": [
+      "edit",
+      "write"
+    ],
+    "aliases": []
+  },
+  "square-pen": {
+    "tags": [
+      "edit",
+      "compose",
+      "new"
+    ],
+    "aliases": []
+  },
+  "trash": {
+    "tags": [
+      "delete",
+      "remove",
+      "bin"
+    ],
+    "aliases": []
+  },
+  "download": {
+    "tags": [
+      "save",
+      "export"
+    ],
+    "aliases": []
+  },
+  "upload": {
+    "tags": [
+      "import",
+      "send"
+    ],
+    "aliases": []
+  },
+  "refresh": {
+    "tags": [
+      "reload",
+      "sync",
+      "rotate"
+    ],
+    "aliases": []
+  },
+  "filter": {
+    "tags": [
+      "funnel",
+      "refine"
+    ],
+    "aliases": []
+  },
+  "sliders-horizontal": {
+    "tags": [
+      "adjust",
+      "controls",
+      "filters"
+    ],
+    "aliases": []
+  },
+  "link": {
+    "tags": [
+      "url",
+      "chain",
+      "hyperlink"
+    ],
+    "aliases": []
+  },
+  "eye": {
+    "tags": [
+      "show",
+      "view",
+      "visible"
+    ],
+    "aliases": []
+  },
+  "eye-off": {
+    "tags": [
+      "hide",
+      "invisible",
+      "password"
+    ],
+    "aliases": []
+  },
+  "grip-vertical": {
+    "tags": [
+      "drag handle",
+      "reorder"
+    ],
+    "aliases": []
+  },
+  "log-out": {
+    "tags": [
+      "sign out",
+      "exit",
+      "logout",
+      "leave"
+    ],
+    "aliases": []
+  },
+  "sort-ascending": {
+    "tags": [
+      "order",
+      "a to z"
+    ],
+    "aliases": []
+  },
+  "sort-descending": {
+    "tags": [
+      "order",
+      "z to a"
+    ],
+    "aliases": []
+  },
+  "share": {
+    "tags": [
+      "send",
+      "export"
+    ],
+    "aliases": []
+  },
+  "save": {
+    "tags": [
+      "disk",
+      "store",
+      "floppy"
+    ],
+    "aliases": []
+  },
+  "undo": {
+    "tags": [
+      "revert",
+      "back"
+    ],
+    "aliases": []
+  },
+  "redo": {
+    "tags": [
+      "repeat",
+      "forward"
+    ],
+    "aliases": []
+  },
+  "circle-plus": {
+    "tags": [
+      "add",
+      "new"
+    ],
+    "aliases": []
+  },
+  "circle-minus": {
+    "tags": [
+      "remove",
+      "subtract"
+    ],
+    "aliases": []
+  },
+  "pin": {
+    "tags": [
+      "stick",
+      "fix",
+      "keep"
+    ],
+    "aliases": []
+  },
+  "pin-off": {
+    "tags": [
+      "unpin",
+      "release"
+    ],
+    "aliases": []
+  },
+  "bookmark": {
+    "tags": [
+      "save",
+      "read later"
+    ],
+    "aliases": []
+  },
+  "zoom-in": {
+    "tags": [
+      "magnify",
+      "enlarge"
+    ],
+    "aliases": []
+  },
+  "zoom-out": {
+    "tags": [
+      "shrink",
+      "reduce"
+    ],
+    "aliases": []
+  },
+  "maximize": {
+    "tags": [
+      "fullscreen",
+      "expand"
+    ],
+    "aliases": []
+  },
+  "minimize": {
+    "tags": [
+      "collapse",
+      "exit fullscreen"
+    ],
+    "aliases": []
+  },
+  "power": {
+    "tags": [
+      "on off",
+      "shutdown"
+    ],
+    "aliases": []
+  },
+  "log-in": {
+    "tags": [
+      "sign in",
+      "enter",
+      "signup"
+    ],
+    "aliases": []
+  },
+  "archive": {
+    "tags": [
+      "box",
+      "store"
+    ],
+    "aliases": []
+  },
+  "paperclip": {
+    "tags": [
+      "attachment",
+      "attach"
+    ],
+    "aliases": []
+  },
+  "star": {
+    "tags": [
+      "favorite",
+      "rating"
+    ],
+    "aliases": []
+  },
+  "rotate-cw": {
+    "tags": [
+      "clockwise",
+      "turn",
+      "rotate right",
+      "redo",
+      "retry"
+    ],
+    "aliases": []
+  },
+  "scissors": {
+    "tags": [
+      "cut",
+      "clip",
+      "trim",
+      "snip",
+      "coupon"
+    ],
+    "aliases": []
+  },
+  "eraser": {
+    "tags": [
+      "rubber",
+      "erase",
+      "clear",
+      "rub out",
+      "clear formatting"
+    ],
+    "aliases": []
+  },
+  "flag": {
+    "tags": [
+      "report",
+      "milestone",
+      "mark",
+      "priority",
+      "banner"
+    ],
+    "aliases": []
+  },
+  "flag-off": {
+    "tags": [
+      "unflag",
+      "remove flag",
+      "clear report",
+      "unmark"
+    ],
+    "aliases": []
+  },
+  "heart": {
+    "tags": [
+      "love",
+      "like",
+      "favorite",
+      "wishlist",
+      "health"
+    ],
+    "aliases": []
+  },
+  "heart-plus": {
+    "tags": [
+      "add to favorites",
+      "add to wishlist",
+      "like",
+      "save"
+    ],
+    "aliases": []
+  },
+  "heart-off": {
+    "tags": [
+      "unlike",
+      "unfavorite",
+      "dislike",
+      "remove from wishlist"
+    ],
+    "aliases": []
+  },
+  "star-half": {
+    "tags": [
+      "half star",
+      "rating",
+      "review",
+      "score"
+    ],
+    "aliases": []
+  },
+  "star-off": {
+    "tags": [
+      "unstar",
+      "unfavorite",
+      "remove rating",
+      "not starred"
+    ],
+    "aliases": []
+  },
+  "bookmark-plus": {
+    "tags": [
+      "add bookmark",
+      "save for later",
+      "read later",
+      "add to list"
+    ],
+    "aliases": []
+  },
+  "bookmark-check": {
+    "tags": [
+      "bookmarked",
+      "saved",
+      "read later",
+      "in your list"
+    ],
+    "aliases": []
+  },
+  "bookmarks": {
+    "tags": [
+      "saved items",
+      "reading list",
+      "collection",
+      "favorites"
+    ],
+    "aliases": []
+  },
+  "copy-plus": {
+    "tags": [
+      "duplicate",
+      "clone",
+      "make a copy",
+      "new copy"
+    ],
+    "aliases": []
+  },
+  "copy-check": {
+    "tags": [
+      "copied",
+      "copied to clipboard",
+      "duplicate done"
+    ],
+    "aliases": []
+  },
+  "unlink": {
+    "tags": [
+      "broken link",
+      "remove link",
+      "disconnect",
+      "detach",
+      "unchain",
+      "link off"
+    ],
+    "aliases": []
+  },
+  "import": {
+    "tags": [
+      "bring in",
+      "load",
+      "add data",
+      "insert"
+    ],
+    "aliases": []
+  },
+  "export": {
+    "tags": [
+      "send out",
+      "take out",
+      "share",
+      "save as"
+    ],
+    "aliases": []
+  },
+  "filter-x": {
+    "tags": [
+      "clear filters",
+      "remove filter",
+      "reset filters",
+      "funnel"
+    ],
+    "aliases": []
+  },
+  "sort-alphabetical": {
+    "tags": [
+      "a to z",
+      "sort by name",
+      "alphabetic order",
+      "a-z"
+    ],
+    "aliases": []
+  },
+  "sort-numeric": {
+    "tags": [
+      "1 to 9",
+      "sort by number",
+      "numeric order",
+      "sort by amount"
+    ],
+    "aliases": []
+  },
+  "sliders-vertical": {
+    "tags": [
+      "equalizer",
+      "mixer",
+      "adjust",
+      "controls",
+      "levels"
+    ],
+    "aliases": []
+  },
+  "grip-horizontal": {
+    "tags": [
+      "drag handle",
+      "reorder",
+      "move",
+      "dots"
+    ],
+    "aliases": []
+  },
+  "pencil-off": {
+    "tags": [
+      "read only",
+      "editing off",
+      "not editable",
+      "view only"
+    ],
+    "aliases": []
+  },
+  "trash-restore": {
+    "tags": [
+      "undelete",
+      "recover",
+      "put back",
+      "restore from bin"
+    ],
+    "aliases": []
+  },
+  "archive-restore": {
+    "tags": [
+      "unarchive",
+      "take out of archive",
+      "recover",
+      "put back"
+    ],
+    "aliases": []
+  },
+  "scan": {
+    "tags": [
+      "scanner",
+      "barcode",
+      "qr code",
+      "capture",
+      "read code"
+    ],
+    "aliases": []
+  },
+  "scan-search": {
+    "tags": [
+      "inspect",
+      "visual search",
+      "find in image",
+      "look closer"
+    ],
+    "aliases": []
+  },
+  "replace": {
+    "tags": [
+      "swap",
+      "substitute",
+      "find and replace",
+      "exchange"
+    ],
+    "aliases": []
+  },
+  "square-plus": {
+    "tags": [
+      "add",
+      "new",
+      "insert",
+      "expand"
+    ],
+    "aliases": []
+  },
+  "square-x": {
+    "tags": [
+      "close",
+      "cancel",
+      "dismiss",
+      "reject",
+      "unchecked"
+    ],
+    "aliases": []
+  },
+  "signature": {
+    "tags": [
+      "sign",
+      "autograph",
+      "sign here",
+      "contract",
+      "e-signature"
+    ],
+    "aliases": []
+  },
+  "select-all": {
+    "tags": [
+      "selection",
+      "marquee",
+      "choose everything",
+      "highlight all"
+    ],
+    "aliases": []
+  }
+}

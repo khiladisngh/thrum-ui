@@ -1,0 +1,28 @@
+{
+  "name": "empty-state",
+  "type": "registry:ui",
+  "title": "Empty state",
+  "description": "What a list, table or page shows when it has nothing in it: a picture drawn in theme colours, a heading, a sentence and the actions that fill it.",
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/ui/empty-state.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "feedback"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Feedback",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

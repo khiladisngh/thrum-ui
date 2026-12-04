@@ -1,0 +1,405 @@
+{
+  "align-objects-bottom": {
+    "tags": [
+      "align bottom edges",
+      "arrange",
+      "flush bottom",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "align-objects-center": {
+    "tags": [
+      "align horizontal centers",
+      "arrange",
+      "centre",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "align-objects-left": {
+    "tags": [
+      "align left edges",
+      "arrange",
+      "flush left",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "align-objects-middle": {
+    "tags": [
+      "align vertical centers",
+      "arrange",
+      "centre",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "align-objects-right": {
+    "tags": [
+      "align right edges",
+      "arrange",
+      "flush right",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "align-objects-top": {
+    "tags": [
+      "align top edges",
+      "arrange",
+      "flush top",
+      "position",
+      "line up"
+    ],
+    "aliases": []
+  },
+  "blend": {
+    "tags": [
+      "blend mode",
+      "mix",
+      "overlay",
+      "multiply",
+      "overlap",
+      "transparency"
+    ],
+    "aliases": []
+  },
+  "bring-to-front": {
+    "tags": [
+      "layer order",
+      "move to top",
+      "z-index",
+      "stack",
+      "arrange"
+    ],
+    "aliases": []
+  },
+  "corner-radius": {
+    "tags": [
+      "border radius",
+      "rounded corners",
+      "round",
+      "smooth corner"
+    ],
+    "aliases": []
+  },
+  "crop": {
+    "tags": [
+      "trim",
+      "cut",
+      "image editing",
+      "resize photo",
+      "framing"
+    ],
+    "aliases": []
+  },
+  "distribute-horizontal": {
+    "tags": [
+      "spacing",
+      "even gaps",
+      "space between",
+      "arrange",
+      "tidy up"
+    ],
+    "aliases": []
+  },
+  "distribute-vertical": {
+    "tags": [
+      "spacing",
+      "even gaps",
+      "space between",
+      "arrange",
+      "tidy up"
+    ],
+    "aliases": []
+  },
+  "easel": {
+    "tags": [
+      "painting",
+      "canvas",
+      "art",
+      "artist",
+      "studio",
+      "drawing board"
+    ],
+    "aliases": []
+  },
+  "flip-horizontal": {
+    "tags": [
+      "mirror",
+      "reflect",
+      "flip image",
+      "reverse",
+      "left to right"
+    ],
+    "aliases": []
+  },
+  "flip-vertical": {
+    "tags": [
+      "mirror",
+      "reflect",
+      "flip image",
+      "upside down",
+      "top to bottom"
+    ],
+    "aliases": []
+  },
+  "frame": {
+    "tags": [
+      "artboard",
+      "canvas",
+      "board",
+      "section",
+      "layout"
+    ],
+    "aliases": []
+  },
+  "gradient": {
+    "tags": [
+      "fade",
+      "color ramp",
+      "dither",
+      "linear fill",
+      "shading"
+    ],
+    "aliases": []
+  },
+  "group": {
+    "tags": [
+      "combine objects",
+      "bundle",
+      "selection",
+      "join",
+      "bounding box"
+    ],
+    "aliases": []
+  },
+  "highlighter": {
+    "tags": [
+      "marker",
+      "highlight",
+      "annotate",
+      "mark text",
+      "felt tip"
+    ],
+    "aliases": []
+  },
+  "measure": {
+    "tags": [
+      "dimension",
+      "distance",
+      "width",
+      "size",
+      "span",
+      "spacing"
+    ],
+    "aliases": []
+  },
+  "opacity": {
+    "tags": [
+      "transparency",
+      "alpha",
+      "see-through",
+      "checkerboard",
+      "fade"
+    ],
+    "aliases": []
+  },
+  "padding": {
+    "tags": [
+      "inner spacing",
+      "inset",
+      "box model",
+      "gutter",
+      "space inside"
+    ],
+    "aliases": []
+  },
+  "paint-roller": {
+    "tags": [
+      "roller",
+      "paint",
+      "decorating",
+      "wall",
+      "theme",
+      "renovation"
+    ],
+    "aliases": []
+  },
+  "paintbrush": {
+    "tags": [
+      "brush",
+      "paint",
+      "art",
+      "color",
+      "drawing",
+      "theme"
+    ],
+    "aliases": []
+  },
+  "palette": {
+    "tags": [
+      "color",
+      "theme"
+    ],
+    "aliases": []
+  },
+  "pen-tool": {
+    "tags": [
+      "nib",
+      "fountain pen",
+      "vector",
+      "path",
+      "bezier",
+      "illustration"
+    ],
+    "aliases": []
+  },
+  "pipette": {
+    "tags": [
+      "eyedropper",
+      "color picker",
+      "dropper",
+      "sample",
+      "pick color"
+    ],
+    "aliases": []
+  },
+  "resize": {
+    "tags": [
+      "scale",
+      "drag corner",
+      "transform",
+      "change size",
+      "enlarge"
+    ],
+    "aliases": []
+  },
+  "ruler": {
+    "tags": [
+      "measure",
+      "scale",
+      "length",
+      "size",
+      "units",
+      "dimensions"
+    ],
+    "aliases": []
+  },
+  "send-to-back": {
+    "tags": [
+      "layer order",
+      "move to bottom",
+      "z-index",
+      "stack",
+      "arrange"
+    ],
+    "aliases": []
+  },
+  "shapes": {
+    "tags": [
+      "categories",
+      "types",
+      "forms",
+      "geometry",
+      "elements",
+      "objects"
+    ],
+    "aliases": []
+  },
+  "shapes-exclude": {
+    "tags": [
+      "boolean",
+      "xor",
+      "exclusion",
+      "remove overlap",
+      "pathfinder"
+    ],
+    "aliases": []
+  },
+  "shapes-intersect": {
+    "tags": [
+      "boolean",
+      "overlap",
+      "common area",
+      "intersection",
+      "pathfinder"
+    ],
+    "aliases": []
+  },
+  "shapes-subtract": {
+    "tags": [
+      "boolean",
+      "cut out",
+      "minus front",
+      "difference",
+      "knock out"
+    ],
+    "aliases": []
+  },
+  "shapes-union": {
+    "tags": [
+      "merge shapes",
+      "combine",
+      "boolean",
+      "add",
+      "unite",
+      "pathfinder"
+    ],
+    "aliases": []
+  },
+  "spline": {
+    "tags": [
+      "curve",
+      "bezier",
+      "vector path",
+      "anchor points",
+      "handles"
+    ],
+    "aliases": []
+  },
+  "spray-can": {
+    "tags": [
+      "spray paint",
+      "aerosol",
+      "graffiti",
+      "airbrush",
+      "paint"
+    ],
+    "aliases": []
+  },
+  "square-dashed": {
+    "tags": [
+      "selection",
+      "placeholder",
+      "empty"
+    ],
+    "aliases": []
+  },
+  "swatches": {
+    "tags": [
+      "color samples",
+      "pantone",
+      "palette",
+      "color fan",
+      "brand colors"
+    ],
+    "aliases": []
+  },
+  "ungroup": {
+    "tags": [
+      "separate objects",
+      "split",
+      "break apart",
+      "detach",
+      "release"
+    ],
+    "aliases": []
+  }
+}

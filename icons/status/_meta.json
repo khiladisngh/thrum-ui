@@ -1,0 +1,396 @@
+{
+  "circle-alert": {
+    "tags": [
+      "error",
+      "exclamation",
+      "attention"
+    ],
+    "aliases": []
+  },
+  "bell": {
+    "tags": [
+      "notification",
+      "alert"
+    ],
+    "aliases": []
+  },
+  "circle-check": {
+    "tags": [
+      "success",
+      "done",
+      "valid"
+    ],
+    "aliases": []
+  },
+  "circle-x": {
+    "tags": [
+      "error",
+      "failed",
+      "invalid"
+    ],
+    "aliases": []
+  },
+  "triangle-alert": {
+    "tags": [
+      "warning",
+      "caution"
+    ],
+    "aliases": []
+  },
+  "info": {
+    "tags": [
+      "information",
+      "details",
+      "about"
+    ],
+    "aliases": []
+  },
+  "circle-help": {
+    "tags": [
+      "question",
+      "support"
+    ],
+    "aliases": []
+  },
+  "loader": {
+    "tags": [
+      "spinner",
+      "loading",
+      "busy"
+    ],
+    "aliases": []
+  },
+  "activity": {
+    "tags": [
+      "pulse",
+      "heartbeat",
+      "monitor",
+      "uptime",
+      "health check"
+    ],
+    "aliases": []
+  },
+  "circle-dot": {
+    "tags": [
+      "radio",
+      "selected",
+      "live",
+      "record",
+      "recording"
+    ],
+    "aliases": []
+  },
+  "circle-dashed": {
+    "tags": [
+      "pending",
+      "draft",
+      "incomplete"
+    ],
+    "aliases": []
+  },
+  "circle-slash": {
+    "tags": [
+      "ban",
+      "blocked",
+      "disabled"
+    ],
+    "aliases": []
+  },
+  "loader-circle": {
+    "tags": [
+      "spinner",
+      "progress"
+    ],
+    "aliases": []
+  },
+  "bell-off": {
+    "tags": [
+      "mute",
+      "silence"
+    ],
+    "aliases": []
+  },
+  "bell-dot": {
+    "tags": [
+      "unread",
+      "notification"
+    ],
+    "aliases": []
+  },
+  "check-check": {
+    "tags": [
+      "read",
+      "all done",
+      "double"
+    ],
+    "aliases": []
+  },
+  "badge-check": {
+    "tags": [
+      "verified",
+      "approved"
+    ],
+    "aliases": []
+  },
+  "square-check": {
+    "tags": [
+      "checkbox",
+      "task"
+    ],
+    "aliases": []
+  },
+  "signal": {
+    "tags": [
+      "strength",
+      "bars",
+      "connection"
+    ],
+    "aliases": []
+  },
+  "zap": {
+    "tags": [
+      "bolt",
+      "lightning",
+      "fast"
+    ],
+    "aliases": []
+  },
+  "octagon-alert": {
+    "tags": [
+      "critical",
+      "stop"
+    ],
+    "aliases": []
+  },
+  "square-minus": {
+    "tags": [
+      "indeterminate",
+      "partial"
+    ],
+    "aliases": []
+  },
+  "bell-plus": {
+    "tags": [
+      "add alert",
+      "add reminder",
+      "subscribe",
+      "new notification"
+    ],
+    "aliases": []
+  },
+  "bell-ring": {
+    "tags": [
+      "ringing",
+      "alarm",
+      "reminder",
+      "notification",
+      "alert"
+    ],
+    "aliases": []
+  },
+  "progress-quarter": {
+    "tags": [
+      "25 percent",
+      "started",
+      "in progress",
+      "task state",
+      "pie"
+    ],
+    "aliases": []
+  },
+  "progress-half": {
+    "tags": [
+      "50 percent",
+      "halfway",
+      "in progress",
+      "task state"
+    ],
+    "aliases": []
+  },
+  "progress-three-quarters": {
+    "tags": [
+      "75 percent",
+      "almost done",
+      "in review",
+      "task state"
+    ],
+    "aliases": []
+  },
+  "signal-low": {
+    "tags": [
+      "weak",
+      "poor connection",
+      "one bar",
+      "reception"
+    ],
+    "aliases": []
+  },
+  "signal-medium": {
+    "tags": [
+      "fair",
+      "two bars",
+      "connection",
+      "reception"
+    ],
+    "aliases": []
+  },
+  "square-alert": {
+    "tags": [
+      "error",
+      "warning",
+      "exclamation",
+      "attention"
+    ],
+    "aliases": []
+  },
+  "square-dot": {
+    "tags": [
+      "modified",
+      "changed",
+      "diff",
+      "edited file"
+    ],
+    "aliases": []
+  },
+  "square-slash": {
+    "tags": [
+      "disabled",
+      "blocked",
+      "ignored",
+      "not allowed"
+    ],
+    "aliases": []
+  },
+  "diamond-alert": {
+    "tags": [
+      "hazard",
+      "road sign",
+      "warning",
+      "caution"
+    ],
+    "aliases": []
+  },
+  "octagon-x": {
+    "tags": [
+      "stop",
+      "fatal",
+      "rejected",
+      "blocked",
+      "error"
+    ],
+    "aliases": []
+  },
+  "octagon-minus": {
+    "tags": [
+      "no entry",
+      "do not enter",
+      "stop",
+      "restricted"
+    ],
+    "aliases": []
+  },
+  "badge": {
+    "tags": [
+      "seal",
+      "rosette",
+      "unverified",
+      "sticker",
+      "award"
+    ],
+    "aliases": []
+  },
+  "badge-alert": {
+    "tags": [
+      "unverified",
+      "warning",
+      "account issue",
+      "attention"
+    ],
+    "aliases": []
+  },
+  "badge-x": {
+    "tags": [
+      "revoked",
+      "rejected",
+      "not verified",
+      "expired"
+    ],
+    "aliases": []
+  },
+  "badge-info": {
+    "tags": [
+      "details",
+      "about",
+      "note",
+      "information"
+    ],
+    "aliases": []
+  },
+  "siren": {
+    "tags": [
+      "emergency",
+      "alarm",
+      "police",
+      "incident",
+      "urgent"
+    ],
+    "aliases": []
+  },
+  "lightbulb": {
+    "tags": [
+      "idea",
+      "tip",
+      "hint",
+      "lamp",
+      "suggestion"
+    ],
+    "aliases": []
+  },
+  "lightbulb-off": {
+    "tags": [
+      "light off",
+      "hide tips",
+      "no hints",
+      "lamp off"
+    ],
+    "aliases": []
+  },
+  "construction": {
+    "tags": [
+      "barrier",
+      "roadworks",
+      "work in progress",
+      "maintenance",
+      "under construction"
+    ],
+    "aliases": []
+  },
+  "update-available": {
+    "tags": [
+      "upgrade",
+      "new version",
+      "software update",
+      "release"
+    ],
+    "aliases": []
+  },
+  "flame": {
+    "tags": [
+      "fire",
+      "hot",
+      "trending",
+      "streak",
+      "popular"
+    ],
+    "aliases": []
+  },
+  "circle-dashed-check": {
+    "tags": [
+      "draft approved",
+      "pre-approved",
+      "provisional",
+      "partly done"
+    ],
+    "aliases": []
+  }
+}

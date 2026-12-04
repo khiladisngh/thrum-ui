@@ -1,0 +1,37 @@
+{
+  "name": "segmented-control",
+  "type": "registry:ui",
+  "title": "Segmented control",
+  "description": "A row of options where exactly one is selected, with a thumb that slides to the choice. It is a radio group: Tab reaches it, the arrow keys change it.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/segmented-control.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [
+      "select"
+    ],
+    "history": [
+      { "version": "1.0.1", "date": "2026-12-03", "note": "Corners follow the project's --radius, down to square." },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

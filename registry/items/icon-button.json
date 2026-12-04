@@ -1,0 +1,30 @@
+{
+  "name": "icon-button",
+  "type": "registry:ui",
+  "title": "Icon button",
+  "description": "A square button for one icon, in three sizes and five variants. Its aria-label is required by the type, so it always has a name.",
+  "registryDependencies": [
+    "@thrum/button"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/icon-button.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

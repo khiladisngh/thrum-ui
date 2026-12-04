@@ -1,0 +1,87 @@
+{
+  "accessibility": {
+    "tags": [
+      "a11y",
+      "person"
+    ],
+    "aliases": []
+  },
+  "braille": {
+    "tags": [
+      "blind",
+      "tactile",
+      "touch reading",
+      "raised dots",
+      "visually impaired"
+    ],
+    "aliases": []
+  },
+  "contrast": {
+    "tags": [
+      "theme",
+      "half circle"
+    ],
+    "aliases": []
+  },
+  "ear": {
+    "tags": [
+      "hearing",
+      "listen",
+      "sound",
+      "audio",
+      "hearing aid"
+    ],
+    "aliases": []
+  },
+  "person-cane": {
+    "tags": [
+      "blind",
+      "white cane",
+      "visually impaired",
+      "walking stick",
+      "elderly"
+    ],
+    "aliases": []
+  },
+  "reduced-motion": {
+    "tags": [
+      "less motion",
+      "no animation",
+      "animation off",
+      "motion sensitivity",
+      "still"
+    ],
+    "aliases": []
+  },
+  "screen-reader": {
+    "tags": [
+      "text to speech",
+      "read aloud",
+      "voiceover",
+      "narrator",
+      "spoken text"
+    ],
+    "aliases": []
+  },
+  "sign-language": {
+    "tags": [
+      "asl",
+      "signing",
+      "deaf",
+      "interpreter",
+      "hand sign",
+      "i love you"
+    ],
+    "aliases": []
+  },
+  "wheelchair": {
+    "tags": [
+      "disabled",
+      "disability",
+      "mobility",
+      "step-free",
+      "accessible entrance"
+    ],
+    "aliases": []
+  }
+}

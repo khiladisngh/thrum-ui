@@ -1,0 +1,497 @@
+{
+  "rss": {
+    "tags": [
+      "feed",
+      "subscribe",
+      "news"
+    ],
+    "aliases": []
+  },
+  "mail": {
+    "tags": [
+      "email",
+      "envelope"
+    ],
+    "aliases": []
+  },
+  "inbox": {
+    "tags": [
+      "messages",
+      "tray"
+    ],
+    "aliases": []
+  },
+  "send": {
+    "tags": [
+      "paper plane",
+      "submit"
+    ],
+    "aliases": []
+  },
+  "message-square": {
+    "tags": [
+      "chat",
+      "comment"
+    ],
+    "aliases": []
+  },
+  "messages": {
+    "tags": [
+      "conversation",
+      "threads"
+    ],
+    "aliases": []
+  },
+  "reply": {
+    "tags": [
+      "respond",
+      "answer"
+    ],
+    "aliases": []
+  },
+  "phone": {
+    "tags": [
+      "call",
+      "telephone"
+    ],
+    "aliases": []
+  },
+  "video": {
+    "tags": [
+      "camera",
+      "meeting",
+      "call"
+    ],
+    "aliases": []
+  },
+  "at-sign": {
+    "tags": [
+      "mention",
+      "email"
+    ],
+    "aliases": []
+  },
+  "radio": {
+    "tags": [
+      "live",
+      "broadcast"
+    ],
+    "aliases": []
+  },
+  "reply-all": {
+    "tags": [
+      "respond all",
+      "answer everyone"
+    ],
+    "aliases": []
+  },
+  "languages": {
+    "tags": [
+      "translate",
+      "locale"
+    ],
+    "aliases": []
+  },
+  "life-buoy": {
+    "tags": [
+      "support",
+      "help"
+    ],
+    "aliases": []
+  },
+  "mail-open": {
+    "tags": [
+      "read",
+      "opened",
+      "envelope",
+      "email",
+      "newsletter"
+    ],
+    "aliases": []
+  },
+  "mail-plus": {
+    "tags": [
+      "new email",
+      "compose",
+      "invite",
+      "add recipient",
+      "envelope"
+    ],
+    "aliases": []
+  },
+  "mail-check": {
+    "tags": [
+      "email verified",
+      "confirmed",
+      "delivered",
+      "sent",
+      "envelope"
+    ],
+    "aliases": []
+  },
+  "mail-x": {
+    "tags": [
+      "bounced",
+      "undelivered",
+      "unsubscribe",
+      "email failed",
+      "envelope",
+      "spam",
+      "junk"
+    ],
+    "aliases": []
+  },
+  "mails": {
+    "tags": [
+      "emails",
+      "envelopes",
+      "bulk email",
+      "mailing list",
+      "campaign"
+    ],
+    "aliases": []
+  },
+  "mailbox": {
+    "tags": [
+      "letterbox",
+      "postbox",
+      "post",
+      "delivery",
+      "mailing address"
+    ],
+    "aliases": []
+  },
+  "message-circle": {
+    "tags": [
+      "chat",
+      "comment",
+      "speech bubble",
+      "conversation",
+      "direct message"
+    ],
+    "aliases": []
+  },
+  "message-text": {
+    "tags": [
+      "comment",
+      "chat",
+      "note",
+      "feedback",
+      "sms"
+    ],
+    "aliases": []
+  },
+  "message-plus": {
+    "tags": [
+      "new chat",
+      "add comment",
+      "start conversation",
+      "new thread"
+    ],
+    "aliases": []
+  },
+  "message-typing": {
+    "tags": [
+      "writing",
+      "is typing",
+      "ellipsis",
+      "chat",
+      "waiting for reply"
+    ],
+    "aliases": []
+  },
+  "message-x": {
+    "tags": [
+      "delete comment",
+      "close chat",
+      "message failed",
+      "dismiss"
+    ],
+    "aliases": []
+  },
+  "message-code": {
+    "tags": [
+      "code review",
+      "snippet",
+      "review comment",
+      "developer chat"
+    ],
+    "aliases": []
+  },
+  "message-alert": {
+    "tags": [
+      "report comment",
+      "warning",
+      "flagged",
+      "important message",
+      "not delivered"
+    ],
+    "aliases": []
+  },
+  "message-question": {
+    "tags": [
+      "ask",
+      "help",
+      "faq",
+      "q&a",
+      "support"
+    ],
+    "aliases": []
+  },
+  "message-heart": {
+    "tags": [
+      "like",
+      "love",
+      "praise",
+      "testimonial",
+      "kudos"
+    ],
+    "aliases": []
+  },
+  "message-off": {
+    "tags": [
+      "mute chat",
+      "comments disabled",
+      "chat closed",
+      "do not disturb"
+    ],
+    "aliases": []
+  },
+  "phone-call": {
+    "tags": [
+      "ringing",
+      "calling",
+      "active call",
+      "dial",
+      "hotline"
+    ],
+    "aliases": []
+  },
+  "phone-incoming": {
+    "tags": [
+      "inbound call",
+      "received call",
+      "answer",
+      "call log"
+    ],
+    "aliases": []
+  },
+  "phone-outgoing": {
+    "tags": [
+      "outbound call",
+      "dialled",
+      "place a call",
+      "call log"
+    ],
+    "aliases": []
+  },
+  "phone-missed": {
+    "tags": [
+      "missed call",
+      "unanswered",
+      "declined",
+      "rejected call",
+      "call log"
+    ],
+    "aliases": []
+  },
+  "voicemail": {
+    "tags": [
+      "answering machine",
+      "recorded message",
+      "tape",
+      "missed call"
+    ],
+    "aliases": []
+  },
+  "video-off": {
+    "tags": [
+      "camera off",
+      "stop video",
+      "hide camera",
+      "meeting"
+    ],
+    "aliases": []
+  },
+  "forward": {
+    "tags": [
+      "pass on",
+      "send on",
+      "redirect",
+      "share email"
+    ],
+    "aliases": []
+  },
+  "megaphone": {
+    "tags": [
+      "announcement",
+      "loudspeaker",
+      "bullhorn",
+      "marketing",
+      "campaign",
+      "what's new"
+    ],
+    "aliases": []
+  },
+  "smile": {
+    "tags": [
+      "happy",
+      "emoji",
+      "face",
+      "satisfied",
+      "good"
+    ],
+    "aliases": []
+  },
+  "frown": {
+    "tags": [
+      "sad",
+      "unhappy",
+      "emoji",
+      "face",
+      "bad",
+      "angry"
+    ],
+    "aliases": []
+  },
+  "meh": {
+    "tags": [
+      "neutral",
+      "indifferent",
+      "emoji",
+      "face",
+      "okay"
+    ],
+    "aliases": []
+  },
+  "laugh": {
+    "tags": [
+      "haha",
+      "funny",
+      "grin",
+      "emoji",
+      "face",
+      "delighted"
+    ],
+    "aliases": []
+  },
+  "smile-plus": {
+    "tags": [
+      "add reaction",
+      "react",
+      "emoji picker",
+      "insert emoji"
+    ],
+    "aliases": []
+  },
+  "thumbs-up": {
+    "tags": [
+      "like",
+      "approve",
+      "good",
+      "upvote",
+      "helpful"
+    ],
+    "aliases": []
+  },
+  "headset": {
+    "tags": [
+      "support",
+      "call center",
+      "customer service",
+      "agent",
+      "help desk"
+    ],
+    "aliases": []
+  },
+  "newspaper": {
+    "tags": [
+      "news",
+      "article",
+      "press",
+      "magazine",
+      "blog"
+    ],
+    "aliases": []
+  },
+  "satellite-dish": {
+    "tags": [
+      "antenna",
+      "receiver",
+      "ground station",
+      "satellite tv",
+      "uplink"
+    ],
+    "aliases": []
+  },
+  "satellite": {
+    "tags": [
+      "orbit",
+      "space",
+      "gps",
+      "telemetry",
+      "remote sensing"
+    ],
+    "aliases": []
+  },
+  "broadcast-tower": {
+    "tags": [
+      "antenna",
+      "radio mast",
+      "cell tower",
+      "transmitter",
+      "on air"
+    ],
+    "aliases": []
+  },
+  "vote": {
+    "tags": [
+      "ballot",
+      "election",
+      "polling",
+      "cast a vote",
+      "decision"
+    ],
+    "aliases": []
+  },
+  "poll": {
+    "tags": [
+      "survey",
+      "questionnaire",
+      "results",
+      "vote",
+      "multiple choice"
+    ],
+    "aliases": []
+  },
+  "send-clock": {
+    "tags": [
+      "scheduled send",
+      "send later",
+      "delayed",
+      "queued",
+      "paper plane"
+    ],
+    "aliases": []
+  },
+  "thumbs-down": {
+    "tags": [
+      "dislike",
+      "reject",
+      "bad",
+      "downvote",
+      "not helpful"
+    ],
+    "aliases": []
+  },
+  "phone-end": {
+    "tags": [
+      "hang up",
+      "end call",
+      "phone off",
+      "decline",
+      "disconnect"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "atm": {
+    "tags": [
+      "cash machine",
+      "withdraw",
+      "cashpoint",
+      "cash dispenser"
+    ],
+    "aliases": []
+  },
+  "banknote": {
+    "tags": [
+      "cash",
+      "bill"
+    ],
+    "aliases": []
+  },
+  "banknote-down": {
+    "tags": [
+      "pay in",
+      "deposit",
+      "receive money",
+      "income",
+      "cash in"
+    ],
+    "aliases": []
+  },
+  "banknote-up": {
+    "tags": [
+      "pay out",
+      "payout",
+      "withdraw",
+      "send money",
+      "cash out"
+    ],
+    "aliases": []
+  },
+  "card-terminal": {
+    "tags": [
+      "card reader",
+      "pos",
+      "point of sale",
+      "chip and pin",
+      "checkout"
+    ],
+    "aliases": []
+  },
+  "cash-register": {
+    "tags": [
+      "till",
+      "checkout",
+      "pos",
+      "point of sale",
+      "shop"
+    ],
+    "aliases": []
+  },
+  "circle-dollar": {
+    "tags": [
+      "coin",
+      "price",
+      "usd",
+      "cost",
+      "pricing",
+      "billing"
+    ],
+    "aliases": []
+  },
+  "circle-percent": {
+    "tags": [
+      "rate",
+      "interest",
+      "discount",
+      "apr",
+      "commission"
+    ],
+    "aliases": []
+  },
+  "coins": {
+    "tags": [
+      "money",
+      "tokens",
+      "credits"
+    ],
+    "aliases": []
+  },
+  "contactless": {
+    "tags": [
+      "tap to pay",
+      "nfc",
+      "wireless payment",
+      "touchless"
+    ],
+    "aliases": []
+  },
+  "credit-card": {
+    "tags": [
+      "payment",
+      "card"
+    ],
+    "aliases": []
+  },
+  "credit-card-off": {
+    "tags": [
+      "payment declined",
+      "no card",
+      "card blocked",
+      "cancel card"
+    ],
+    "aliases": []
+  },
+  "credit-card-plus": {
+    "tags": [
+      "add card",
+      "add payment method",
+      "new card"
+    ],
+    "aliases": []
+  },
+  "currency-bitcoin": {
+    "tags": [
+      "btc",
+      "crypto",
+      "coin",
+      "wallet",
+      "blockchain"
+    ],
+    "aliases": []
+  },
+  "currency-dollar": {
+    "tags": [
+      "usd",
+      "price",
+      "revenue"
+    ],
+    "aliases": []
+  },
+  "currency-euro": {
+    "tags": [
+      "eur",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-exchange": {
+    "tags": [
+      "convert",
+      "forex",
+      "fx",
+      "exchange rate",
+      "swap"
+    ],
+    "aliases": []
+  },
+  "currency-franc": {
+    "tags": [
+      "chf",
+      "swiss franc",
+      "switzerland",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-lira": {
+    "tags": [
+      "try",
+      "turkish lira",
+      "turkey",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-pound": {
+    "tags": [
+      "gbp",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-ruble": {
+    "tags": [
+      "rub",
+      "russian rouble",
+      "russia",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-rupee": {
+    "tags": [
+      "inr",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-won": {
+    "tags": [
+      "krw",
+      "korean won",
+      "korea",
+      "money"
+    ],
+    "aliases": []
+  },
+  "currency-yen": {
+    "tags": [
+      "jpy",
+      "money"
+    ],
+    "aliases": []
+  },
+  "hand-coins": {
+    "tags": [
+      "donate",
+      "give",
+      "charity",
+      "pay",
+      "tip",
+      "loan"
+    ],
+    "aliases": []
+  },
+  "home-dollar": {
+    "tags": [
+      "mortgage",
+      "property value",
+      "house price",
+      "rent",
+      "real estate"
+    ],
+    "aliases": []
+  },
+  "invoice": {
+    "tags": [
+      "bill",
+      "amount due",
+      "billing",
+      "statement"
+    ],
+    "aliases": []
+  },
+  "landmark": {
+    "tags": [
+      "bank",
+      "institution"
+    ],
+    "aliases": []
+  },
+  "ledger": {
+    "tags": [
+      "accounts",
+      "bookkeeping",
+      "accounting",
+      "journal",
+      "general ledger"
+    ],
+    "aliases": []
+  },
+  "money-bag": {
+    "tags": [
+      "wealth",
+      "funding",
+      "budget",
+      "capital",
+      "payout"
+    ],
+    "aliases": []
+  },
+  "piggy-bank": {
+    "tags": [
+      "savings",
+      "save",
+      "deposit",
+      "budget"
+    ],
+    "aliases": []
+  },
+  "receipt": {
+    "tags": [
+      "invoice",
+      "bill"
+    ],
+    "aliases": []
+  },
+  "receipt-check": {
+    "tags": [
+      "paid",
+      "purchase complete",
+      "order confirmed",
+      "approved expense"
+    ],
+    "aliases": []
+  },
+  "receipt-percent": {
+    "tags": [
+      "discount",
+      "tax",
+      "vat",
+      "offer",
+      "coupon"
+    ],
+    "aliases": []
+  },
+  "receipt-refund": {
+    "tags": [
+      "money back",
+      "return",
+      "reimburse",
+      "chargeback"
+    ],
+    "aliases": []
+  },
+  "repeat-dollar": {
+    "tags": [
+      "subscription",
+      "recurring payment",
+      "auto renew",
+      "billing cycle"
+    ],
+    "aliases": []
+  },
+  "wallet": {
+    "tags": [
+      "balance",
+      "money"
+    ],
+    "aliases": []
+  },
+  "wallet-cards": {
+    "tags": [
+      "payment methods",
+      "saved cards",
+      "cards",
+      "pass"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "coffee": {
+    "tags": [
+      "hot drink",
+      "tea",
+      "cafe",
+      "mug",
+      "break"
+    ],
+    "aliases": []
+  },
+  "cup-to-go": {
+    "tags": [
+      "takeaway",
+      "takeout",
+      "paper cup",
+      "coffee",
+      "cafe"
+    ],
+    "aliases": []
+  },
+  "wine": {
+    "tags": [
+      "wine glass",
+      "alcohol",
+      "drink",
+      "bar",
+      "restaurant"
+    ],
+    "aliases": []
+  },
+  "beer": {
+    "tags": [
+      "pint",
+      "ale",
+      "lager",
+      "pub",
+      "alcohol",
+      "brewery"
+    ],
+    "aliases": []
+  },
+  "cocktail": {
+    "tags": [
+      "martini",
+      "bar",
+      "drinks",
+      "alcohol",
+      "happy hour"
+    ],
+    "aliases": []
+  },
+  "bottle": {
+    "tags": [
+      "drink",
+      "beverage",
+      "water bottle",
+      "wine bottle",
+      "recycling"
+    ],
+    "aliases": []
+  },
+  "water-glass": {
+    "tags": [
+      "tumbler",
+      "drink",
+      "hydration",
+      "cup",
+      "drinking water"
+    ],
+    "aliases": []
+  },
+  "utensils": {
+    "tags": [
+      "fork and knife",
+      "cutlery",
+      "restaurant",
+      "dining",
+      "meal",
+      "eat"
+    ],
+    "aliases": []
+  },
+  "chef-hat": {
+    "tags": [
+      "cook",
+      "toque",
+      "kitchen",
+      "recipe",
+      "cooking"
+    ],
+    "aliases": []
+  },
+  "cooking-pot": {
+    "tags": [
+      "saucepan",
+      "stew",
+      "soup",
+      "kitchen",
+      "recipe"
+    ],
+    "aliases": []
+  },
+  "pizza": {
+    "tags": [
+      "slice",
+      "fast food",
+      "italian",
+      "takeaway",
+      "delivery"
+    ],
+    "aliases": []
+  },
+  "burger": {
+    "tags": [
+      "hamburger",
+      "cheeseburger",
+      "fast food",
+      "lunch",
+      "takeaway"
+    ],
+    "aliases": []
+  },
+  "ice-cream": {
+    "tags": [
+      "gelato",
+      "cone",
+      "dessert",
+      "scoop",
+      "sweet"
+    ],
+    "aliases": []
+  },
+  "cake": {
+    "tags": [
+      "birthday",
+      "party",
+      "celebration",
+      "dessert",
+      "bakery"
+    ],
+    "aliases": []
+  },
+  "apple": {
+    "tags": [
+      "fruit",
+      "healthy",
+      "diet",
+      "nutrition",
+      "snack"
+    ],
+    "aliases": []
+  },
+  "wheat": {
+    "tags": [
+      "grain",
+      "gluten",
+      "cereal",
+      "harvest",
+      "bakery",
+      "flour"
+    ],
+    "aliases": []
+  },
+  "noodles": {
+    "tags": [
+      "ramen",
+      "chopsticks",
+      "bowl",
+      "asian food",
+      "soup"
+    ],
+    "aliases": []
+  }
+}

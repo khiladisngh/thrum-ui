@@ -1,0 +1,34 @@
+{
+  "name": "tag",
+  "type": "registry:ui",
+  "title": "Tag",
+  "description": "A chip for a filter or a selection. It can be removed, selected and disabled, and a group adds wrapping, arrow keys and removal from the keyboard.",
+  "registryDependencies": [
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/tag.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "display"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [
+      "remove",
+      "toggleOn",
+      "toggleOff"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

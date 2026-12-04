@@ -1,0 +1,232 @@
+{
+  "cloud-fog": {
+    "tags": [
+      "fog",
+      "mist",
+      "haze",
+      "low visibility",
+      "smog"
+    ],
+    "aliases": []
+  },
+  "cloud-hail": {
+    "tags": [
+      "hail",
+      "hailstones",
+      "sleet",
+      "ice pellets",
+      "storm"
+    ],
+    "aliases": []
+  },
+  "cloud-lightning": {
+    "tags": [
+      "storm",
+      "thunder"
+    ],
+    "aliases": []
+  },
+  "cloud-moon": {
+    "tags": [
+      "cloudy night",
+      "overnight",
+      "partly cloudy",
+      "forecast"
+    ],
+    "aliases": []
+  },
+  "cloud-rain": {
+    "tags": [
+      "rain",
+      "weather"
+    ],
+    "aliases": []
+  },
+  "cloud-snow": {
+    "tags": [
+      "snow",
+      "weather"
+    ],
+    "aliases": []
+  },
+  "cloud-sun": {
+    "tags": [
+      "partly cloudy",
+      "fair",
+      "sunny intervals",
+      "forecast",
+      "day"
+    ],
+    "aliases": []
+  },
+  "comet": {
+    "tags": [
+      "meteor",
+      "shooting star",
+      "asteroid",
+      "space",
+      "impact"
+    ],
+    "aliases": []
+  },
+  "droplet": {
+    "tags": [
+      "water",
+      "humidity"
+    ],
+    "aliases": []
+  },
+  "droplets": {
+    "tags": [
+      "drops",
+      "humidity",
+      "moisture",
+      "water",
+      "liquid"
+    ],
+    "aliases": []
+  },
+  "moon": {
+    "tags": [
+      "dark mode",
+      "night"
+    ],
+    "aliases": []
+  },
+  "moon-star": {
+    "tags": [
+      "night",
+      "clear night",
+      "bedtime",
+      "sleep",
+      "do not disturb"
+    ],
+    "aliases": []
+  },
+  "rainbow": {
+    "tags": [
+      "arc",
+      "spectrum",
+      "pride",
+      "after rain",
+      "colors"
+    ],
+    "aliases": []
+  },
+  "snowflake": {
+    "tags": [
+      "snow",
+      "cold",
+      "winter",
+      "freeze",
+      "frozen",
+      "air conditioning"
+    ],
+    "aliases": []
+  },
+  "sun": {
+    "tags": [
+      "light mode",
+      "day",
+      "brightness"
+    ],
+    "aliases": []
+  },
+  "sun-dim": {
+    "tags": [
+      "low brightness",
+      "dim",
+      "brightness down",
+      "darker",
+      "screen light"
+    ],
+    "aliases": []
+  },
+  "sun-moon": {
+    "tags": [
+      "theme",
+      "light and dark",
+      "dark mode",
+      "appearance",
+      "color scheme"
+    ],
+    "aliases": []
+  },
+  "sunrise": {
+    "tags": [
+      "dawn",
+      "morning",
+      "sun up",
+      "daybreak"
+    ],
+    "aliases": []
+  },
+  "sunset": {
+    "tags": [
+      "dusk",
+      "evening",
+      "sundown",
+      "nightfall"
+    ],
+    "aliases": []
+  },
+  "thermometer": {
+    "tags": [
+      "temperature",
+      "heat"
+    ],
+    "aliases": []
+  },
+  "thermometer-snow": {
+    "tags": [
+      "freezing",
+      "cold",
+      "low temperature",
+      "frost",
+      "below zero"
+    ],
+    "aliases": []
+  },
+  "tornado": {
+    "tags": [
+      "twister",
+      "whirlwind",
+      "cyclone",
+      "hurricane",
+      "storm"
+    ],
+    "aliases": []
+  },
+  "umbrella": {
+    "tags": [
+      "rain",
+      "parasol",
+      "brolly",
+      "insurance",
+      "coverage"
+    ],
+    "aliases": []
+  },
+  "waves": {
+    "tags": [
+      "sea",
+      "ocean",
+      "water",
+      "swimming",
+      "pool",
+      "tide"
+    ],
+    "aliases": []
+  },
+  "wind": {
+    "tags": [
+      "breeze",
+      "gust",
+      "air",
+      "blow",
+      "ventilation",
+      "fan"
+    ],
+    "aliases": []
+  }
+}

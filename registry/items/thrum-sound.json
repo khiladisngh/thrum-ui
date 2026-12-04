@@ -1,0 +1,49 @@
+{
+  "name": "thrum-sound",
+  "type": "registry:lib",
+  "title": "Sound engine",
+  "description": "Sixteen short interface sounds in one key, synthesised in the browser with no audio files, levelled and limited. Off until the visitor turns it on.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/thrum/lib/thrum-sound.ts",
+      "type": "registry:lib"
+    }
+  ],
+  "categories": [],
+  "meta": {
+    "tier": "free",
+    "group": "Foundations",
+    "sound": [
+      "tick",
+      "hover",
+      "select",
+      "toggleOn",
+      "toggleOff",
+      "open",
+      "close",
+      "add",
+      "remove",
+      "lift",
+      "drop",
+      "success",
+      "warn",
+      "error",
+      "countDone",
+      "threshold"
+    ],
+    "history": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-03",
+        "note": "Redesigned palette: one timbre, levelled to loudness targets, success, warn and error ranked. New lift and drop. Softer repeats, a voice cap and a limiter."
+      },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "note": "First release."
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "button-group",
+  "type": "registry:ui",
+  "title": "Button group",
+  "description": "Joins related buttons into one connected row or column: round outer corners, square inner ones, shared borders. Works with buttons, icon buttons and toggles.",
+  "files": [
+    {
+      "path": "registry/thrum/ui/button-group.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

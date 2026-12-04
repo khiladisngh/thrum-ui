@@ -1,0 +1,39 @@
+{
+  "name": "command-palette",
+  "type": "registry:ui",
+  "title": "Command palette",
+  "description": "A search box over the page that finds and runs commands, with groups, icons, key hints and keyword matching. Starts of words rank above matches inside them.",
+  "dependencies": [
+    "@base-ui/react@1.9.0"
+  ],
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/command-palette.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays",
+    "search"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close",
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

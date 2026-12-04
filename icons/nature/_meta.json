@@ -1,0 +1,173 @@
+{
+  "bird": {
+    "tags": [
+      "sparrow",
+      "songbird",
+      "animal",
+      "birdwatching",
+      "wildlife"
+    ],
+    "aliases": []
+  },
+  "cactus": {
+    "tags": [
+      "saguaro",
+      "desert",
+      "succulent",
+      "dry",
+      "plant"
+    ],
+    "aliases": []
+  },
+  "cat": {
+    "tags": [
+      "kitten",
+      "kitty",
+      "pet",
+      "animal",
+      "feline"
+    ],
+    "aliases": []
+  },
+  "dog": {
+    "tags": [
+      "puppy",
+      "hound",
+      "pet",
+      "animal",
+      "canine"
+    ],
+    "aliases": []
+  },
+  "feather": {
+    "tags": [
+      "quill",
+      "plume",
+      "lightweight",
+      "writing",
+      "soft"
+    ],
+    "aliases": []
+  },
+  "fish": {
+    "tags": [
+      "seafood",
+      "fishing",
+      "aquarium",
+      "animal",
+      "pescatarian"
+    ],
+    "aliases": []
+  },
+  "flower": {
+    "tags": [
+      "bloom",
+      "blossom",
+      "daisy",
+      "florist",
+      "spring"
+    ],
+    "aliases": []
+  },
+  "leaf": {
+    "tags": [
+      "eco",
+      "organic",
+      "vegan",
+      "green",
+      "sustainability"
+    ],
+    "aliases": []
+  },
+  "mountain": {
+    "tags": [
+      "peak",
+      "summit",
+      "hill",
+      "hiking",
+      "terrain",
+      "landscape"
+    ],
+    "aliases": []
+  },
+  "mushroom": {
+    "tags": [
+      "toadstool",
+      "fungus",
+      "fungi",
+      "foraging",
+      "champignon"
+    ],
+    "aliases": []
+  },
+  "palm-tree": {
+    "tags": [
+      "beach",
+      "tropical",
+      "vacation",
+      "island",
+      "holiday"
+    ],
+    "aliases": []
+  },
+  "paw": {
+    "tags": [
+      "pet",
+      "animal",
+      "footprint",
+      "track",
+      "vet"
+    ],
+    "aliases": []
+  },
+  "rabbit": {
+    "tags": [
+      "bunny",
+      "hare",
+      "easter",
+      "pet",
+      "fast"
+    ],
+    "aliases": []
+  },
+  "solar-panel": {
+    "tags": [
+      "solar power",
+      "photovoltaic",
+      "renewable energy",
+      "green electricity",
+      "rooftop"
+    ],
+    "aliases": []
+  },
+  "sprout": {
+    "tags": [
+      "seedling",
+      "plant",
+      "grow",
+      "growth",
+      "gardening"
+    ],
+    "aliases": []
+  },
+  "tree": {
+    "tags": [
+      "oak",
+      "park",
+      "wood",
+      "forest",
+      "environment"
+    ],
+    "aliases": []
+  },
+  "tree-pine": {
+    "tags": [
+      "fir",
+      "conifer",
+      "christmas tree",
+      "evergreen",
+      "forest"
+    ],
+    "aliases": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "sound-toggle",
+  "type": "registry:ui",
+  "title": "Sound toggle",
+  "description": "The visitor's switch for the library's interface sounds. Off by default, saved in the browser, and shared by every component on the page.",
+  "registryDependencies": [
+    "@thrum/thrum-sound",
+    "@thrum/toggle"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/sound-toggle.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Controls",
+    "sound": [
+      "toggleOn"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

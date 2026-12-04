@@ -1,0 +1,145 @@
+{
+  "award": {
+    "tags": [
+      "rosette",
+      "prize",
+      "ribbon",
+      "achievement",
+      "certified"
+    ],
+    "aliases": []
+  },
+  "basketball": {
+    "tags": [
+      "ball",
+      "sport",
+      "hoops",
+      "court"
+    ],
+    "aliases": []
+  },
+  "bomb": {
+    "tags": [
+      "explosive",
+      "explosion",
+      "danger",
+      "blast",
+      "boom"
+    ],
+    "aliases": []
+  },
+  "chess-pawn": {
+    "tags": [
+      "chess",
+      "strategy",
+      "board game",
+      "piece",
+      "tactics"
+    ],
+    "aliases": []
+  },
+  "club": {
+    "tags": [
+      "clubs",
+      "card suit",
+      "clover",
+      "poker",
+      "playing card"
+    ],
+    "aliases": []
+  },
+  "dice": {
+    "tags": [
+      "die",
+      "random",
+      "chance",
+      "board game",
+      "roll"
+    ],
+    "aliases": []
+  },
+  "dumbbell": {
+    "tags": [
+      "gym",
+      "fitness",
+      "workout",
+      "weights",
+      "exercise"
+    ],
+    "aliases": []
+  },
+  "finish-flag": {
+    "tags": [
+      "checkered flag",
+      "race",
+      "goal",
+      "done",
+      "complete"
+    ],
+    "aliases": []
+  },
+  "football": {
+    "tags": [
+      "american football",
+      "rugby",
+      "sport",
+      "touchdown"
+    ],
+    "aliases": []
+  },
+  "ghost": {
+    "tags": [
+      "spooky",
+      "halloween",
+      "haunted",
+      "anonymous",
+      "incognito"
+    ],
+    "aliases": []
+  },
+  "medal": {
+    "tags": [
+      "winner",
+      "first place",
+      "prize",
+      "achievement"
+    ],
+    "aliases": []
+  },
+  "playing-cards": {
+    "tags": [
+      "poker",
+      "deck",
+      "card game",
+      "casino",
+      "hand"
+    ],
+    "aliases": []
+  },
+  "spade": {
+    "tags": [
+      "spades",
+      "card suit",
+      "poker",
+      "playing card"
+    ],
+    "aliases": []
+  },
+  "swords": {
+    "tags": [
+      "battle",
+      "fight",
+      "versus",
+      "duel",
+      "combat"
+    ],
+    "aliases": []
+  },
+  "trophy": {
+    "tags": [
+      "winner",
+      "leaderboard"
+    ],
+    "aliases": []
+  }
+}
