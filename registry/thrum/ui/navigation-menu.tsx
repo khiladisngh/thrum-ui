@@ -72,7 +72,7 @@ export function NavigationMenuContent({ className, ...props }: NavigationMenuPri
       <NavigationMenuPrimitive.Content
         data-slot="navigation-menu-content"
         className={cn(
-          // 8 pixels of padding keep every link clear of the fly-out's edge, which bends the page under liquid glass.
+          // 8 pixels of padding keep every link clear of the fly-out's rounded edge.
           "h-full w-max max-w-[calc(100vw-2rem)] p-2",
           // Coming from a neighbour the panel slides in from that side; the old one leaves the other way.
           "transition-[opacity,translate] duration-200 ease-out data-ending-style:opacity-0 data-starting-style:opacity-0 motion-reduce:transition-none",

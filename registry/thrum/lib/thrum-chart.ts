@@ -244,7 +244,7 @@ export const STATUS = {
   alarm: "var(--destructive)",
 } as const;
 
-/** Cartesian and polar gridline stroke that stays legible over solid, liquid and frosted glass surfaces. */
+/** Cartesian and polar gridline stroke that stays legible over solid and frosted glass surfaces. */
 export const GRID_STROKE = "color-mix(in srgb, var(--foreground) 16%, transparent)";
 
 /** Solid page background colour, unaffected by translucent `[data-surface]` overrides, for halos and cell ramps. */

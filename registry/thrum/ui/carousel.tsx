@@ -32,7 +32,6 @@ type Carousel = {
   orientation: CarouselOrientation;
   count: number;
   current: number;
-  visible: ReadonlySet<number>;
   atStart: boolean;
   atEnd: boolean;
   loop: boolean;
@@ -93,7 +92,6 @@ export function Carousel({ orientation = "horizontal", loop = false, autoplay, p
   const vertical = orientation === "vertical";
   const reduced = useReducedMotion();
   const [current, setCurrent] = useState(0);
-  const [visible, setVisible] = useState<ReadonlySet<number>>(() => new Set([0]));
   const [edges, setEdges] = useState({ atStart: true, atEnd: count <= 1 });
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
@@ -119,18 +117,11 @@ export function Carousel({ orientation = "horizontal", loop = false, autoplay, p
         const slides = Array.from(el.children);
         const index = slides.findIndex((slide) => (ratios.get(slide) ?? 0) >= 0.6);
         if (index >= 0) setCurrent(index);
-        const nextVisible = new Set<number>();
-        slides.forEach((slide, i) => {
-          if ((ratios.get(slide) ?? 0) > 0.05) nextVisible.add(i);
-        });
-        if (nextVisible.size > 0) {
-          setVisible((prev) => (prev.size === nextVisible.size && [...nextVisible].every((i) => prev.has(i)) ? prev : nextVisible));
-        }
         // Also the first measurement of the edges: two half-width slides already fill the view.
         const next = edgesOf(el, vertical);
         setEdges((now) => (sameEdges(now, next) ? now : next));
       },
-      { root: el, threshold: [0, 0.05, 0.6, 1] },
+      { root: el, threshold: [0, 0.6, 1] },
     );
     for (const slide of Array.from(el.children)) observer.observe(slide);
     return () => observer.disconnect();
@@ -164,7 +155,7 @@ export function Carousel({ orientation = "horizontal", loop = false, autoplay, p
     go(current + by);
   };
 
-  const carousel: Carousel = { orientation, count, current, visible, loop, rotating: running, go, step, measure, ...edges };
+  const carousel: Carousel = { orientation, count, current, loop, rotating: running, go, step, measure, ...edges };
 
   return (
     <CarouselContext value={carousel}>
@@ -250,7 +241,6 @@ export function CarouselContent({ className, children, onScroll, ...props }: Com
 export function CarouselItem({ className, ...props }: ComponentProps<"div">) {
   const carousel = useCarousel();
   const index = useContext(SlideIndex);
-  const inView = carousel.visible.has(index);
   return (
     <div
       role="group"
@@ -258,7 +248,6 @@ export function CarouselItem({ className, ...props }: ComponentProps<"div">) {
       aria-label={`${index + 1} of ${carousel.count}`}
       data-slot="carousel-item"
       data-current={index === carousel.current || undefined}
-      data-thrum-lens={inView ? undefined : "off"}
       className={cn("min-h-0 min-w-0 shrink-0 grow-0 basis-full snap-start", className)}
       {...props}
     />
