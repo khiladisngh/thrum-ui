@@ -1,0 +1,116 @@
+{
+  "name": "icon",
+  "type": "registry:component",
+  "title": "Icon",
+  "description": "Zero-dependency 24px SVG icon base with opt-in CSP-safe CSS motion.",
+  "files": [
+    {
+      "path": "registry/thrum/icons/icon.tsx",
+      "type": "registry:component",
+      "target": "@components/icons/icon.tsx"
+    }
+  ],
+  "css": {
+    "@keyframes icon-draw": {
+      "0%": { "stroke-dashoffset": "84" },
+      "100%": { "stroke-dashoffset": "0" }
+    },
+    "@keyframes icon-nudge": {
+      "0%,100%": { "transform": "translate(0)" },
+      "45%": { "transform": "translate(var(--inx,2.25px),var(--iny,0px))" }
+    },
+    "@keyframes icon-pulse": {
+      "0%,100%": { "transform": "scale(1)" },
+      "45%": { "transform": "scale(1.09)" }
+    },
+    "@keyframes icon-ring": {
+      "0%,100%": { "transform": "rotate(0)" },
+      "25%": { "transform": "rotate(-11deg)" },
+      "55%": { "transform": "rotate(9deg)" },
+      "80%": { "transform": "rotate(-4deg)" }
+    },
+    "@keyframes icon-spin": {
+      "0%": { "transform": "rotate(0)" },
+      "100%": { "transform": "rotate(var(--isd,180deg))" }
+    },
+    "@keyframes icon-lid": {
+      "0%,100%": { "transform": "translateY(0) rotate(0)" },
+      "45%": { "transform": "translateY(-1.75px) rotate(-8deg)" }
+    },
+    "@keyframes icon-needle": {
+      "0%,100%": { "transform": "rotate(0)" },
+      "45%": { "transform": "rotate(32deg)" }
+    },
+    "[data-icon-animate]": {
+      "--ie": "var(--ease-out,cubic-bezier(.23,1,.32,1))",
+      "--im": ".26s var(--ie) both",
+      "--ir": "1.35s var(--ie) infinite",
+      "transform-origin": "50%",
+      "animation": "var(--ik,none) var(--it)"
+    },
+    "[data-icon-animate] [data-icon-part]": {
+      "transform-box": "fill-box",
+      "transform-origin": "50%",
+      "animation": "var(--pk,none) var(--it)"
+    },
+    "[data-icon-animate=\"draw\"]": { "stroke-dasharray": "84", "--ik": "icon-draw" },
+    "[data-icon-animate=\"nudge\"]": { "--ik": "icon-nudge" },
+    "[data-icon-animate=\"pulse\"]": { "--ik": "icon-pulse" },
+    "[data-icon-animate=\"ring\"]": { "transform-origin": "50% 18%", "--ik": "icon-ring" },
+    "[data-icon-animate=\"spin\"]": { "--ik": "icon-spin", "--ir": ".7s linear infinite" },
+    "[data-icon-animate=\"spin\"][data-icon-trigger=\"loop\"]": { "--isd": "360deg" },
+    "[data-icon-parts]": { "--ik": "none" },
+    "[data-icon-choreo^=\"tray-\"] :is([data-icon-part=\"0\"],[data-icon-part=\"1\"]),:is([data-icon-choreo^=\"cloud-\"],[data-icon-choreo^=\"frame-\"]) :is([data-icon-part=\"1\"],[data-icon-part=\"2\"]),[data-icon-choreo=\"shackle-lift\"] [data-icon-part=\"1\"]": {
+      "--pk": "icon-nudge"
+    },
+    "[data-icon-choreo=\"lid-lift\"] :is([data-icon-part=\"0\"],[data-icon-part=\"1\"])": { "--pk": "icon-lid" },
+    "[data-icon-choreo=\"needle-sweep\"] :is([data-icon-part=\"1\"],[data-icon-part=\"2\"])": { "--pk": "icon-needle" },
+    "[data-icon-choreo=\"split-apart\"] [data-icon-part=\"0\"]": { "--inx": "-1.5px", "--pk": "icon-nudge" },
+    "[data-icon-choreo=\"split-apart\"] [data-icon-part=\"1\"]": { "--inx": "1.5px", "--pk": "icon-nudge" },
+    "[data-icon-choreo=\"search-peek\"] [data-icon-part=\"0\"]": { "--pk": "icon-pulse" },
+    "[data-icon-choreo=\"search-peek\"] [data-icon-part=\"1\"]": { "--inx": "1.25px", "--iny": "1.25px", "--pk": "icon-nudge", "animation-delay": "30ms" },
+    "[data-icon-choreo=\"check-draw\"] [data-icon-part=\"0\"]": { "stroke-dasharray": "none", "stroke-dashoffset": "0" },
+    ":is([data-icon-choreo=\"bell-ring\"],[data-icon-choreo=\"wave-stagger\"]) [data-icon-part=\"1\"]": { "animation-delay": "35ms" },
+    "[data-icon-choreo=\"wave-stagger\"] [data-icon-part=\"2\"]": { "animation-delay": "70ms" },
+    "[data-icon-choreo=\"wave-stagger\"] :is([data-icon-part=\"3\"],[data-icon-part=\"4\"],[data-icon-part=\"5\"])": { "animation-delay": "105ms" },
+    ":is([data-icon-trigger=\"mount\"],[data-icon-playing=\"true\"],[data-icon-trigger=\"click\"]:active),[data-icon-playing=\"true\"] [data-icon-animate],:is(button,a,.group,[data-slot=\"icon-frame\"]):active [data-icon-trigger=\"click\"]": {
+      "--it": "var(--im)"
+    },
+    "[data-icon-trigger=\"loop\"]": { "--it": "var(--ir)" },
+    "@media (hover:hover) and (pointer:fine)": {
+      "[data-icon-trigger=\"hover\"]:hover,:is(button,a,.group,[data-slot=\"icon-frame\"]):hover [data-icon-trigger=\"hover\"]": {
+        "--it": "var(--im)"
+      }
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      "[data-icon-animate],[data-icon-animate] [data-icon-part]": {
+        "animation": "none!important",
+        "stroke-dashoffset": "0!important"
+      }
+    },
+    "[data-motion=\"reduced\"] :is([data-icon-animate],[data-icon-animate] [data-icon-part])": {
+      "animation": "none!important",
+      "stroke-dashoffset": "0!important"
+    }
+  },
+  "categories": [
+    "foundations"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Foundations",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-06",
+        "note": "Added opt-in CSP-safe CSS motion presets, multi-part choreography and reduced-motion guards."
+      },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-03",
+        "note": "First release."
+      }
+    ]
+  }
+}

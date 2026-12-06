@@ -1,0 +1,50 @@
+{
+  "name": "icon-surface",
+  "type": "registry:ui",
+  "title": "Icon frame",
+  "description": "Solid or Frosted icon frame with Stroke, Plate and Duotone looks.",
+  "registryDependencies": [
+    "@thrum/thrum-material",
+    "@thrum/icon"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/icon-surface.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "css": {
+    "[data-icon-surface=\"solid\"]": {
+      "-webkit-backdrop-filter": "none",
+      "backdrop-filter": "none",
+      "background-color": "var(--thrum-base-card, var(--card))"
+    },
+    "[data-icon-look=\"plate\"]": {
+      "border-color": "color-mix(in srgb, currentColor 24%, var(--border))",
+      "background-color": "color-mix(in srgb, currentColor 10%, var(--card))",
+      "box-shadow": "inset 0 1px 0 0 rgb(255 255 255 / 0.14)"
+    },
+    "[data-icon-surface=\"solid\"][data-icon-look=\"plate\"]": {
+      "background-color": "color-mix(in srgb, currentColor 10%, var(--thrum-base-card, var(--card)))"
+    },
+    "[data-icon-look=\"duotone\"] [data-slot=\"icon\"] :is(path, circle, rect)": {
+      "fill": "color-mix(in srgb, currentColor 18%, transparent)",
+      "paint-order": "fill stroke"
+    }
+  },
+  "categories": [
+    "display"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Display",
+    "sound": [],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-06",
+        "note": "First release: Solid and Frosted icon frames with Stroke, Plate and Duotone looks."
+      }
+    ]
+  }
+}

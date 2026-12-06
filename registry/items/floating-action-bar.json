@@ -1,0 +1,43 @@
+{
+  "name": "floating-action-bar",
+  "type": "registry:ui",
+  "title": "Floating action bar",
+  "description": "A bottom-anchored contextual toolbar that rises when rows or items are selected, with an animated selection count, primary and secondary bulk actions, shortcut hints and a clear control.",
+  "dependencies": [
+    "@base-ui/react@1.9.0",
+    "motion"
+  ],
+  "registryDependencies": [
+    "@thrum/animated-number",
+    "@thrum/button",
+    "@thrum/kbd",
+    "@thrum/thrum-motion",
+    "@thrum/thrum-sound"
+  ],
+  "files": [
+    {
+      "path": "registry/thrum/ui/floating-action-bar.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "categories": [
+    "overlays",
+    "controls"
+  ],
+  "meta": {
+    "tier": "free",
+    "group": "Overlays",
+    "sound": [
+      "open",
+      "close",
+      "select"
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-06",
+        "note": "First release."
+      }
+    ]
+  }
+}

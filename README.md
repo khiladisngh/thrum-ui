@@ -6,9 +6,9 @@
 
 [![License: MIT](https://img.shields.io/github/license/khiladisngh/thrum-ui?style=flat-square&color=FFB200&labelColor=14171A)](./LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/khiladisngh/thrum-ui/ci.yml?branch=main&style=flat-square&label=CI&labelColor=14171A)](https://github.com/khiladisngh/thrum-ui/actions/workflows/ci.yml)
-[![Free Components](https://img.shields.io/badge/Free%20Components-82-FFB200?style=flat-square&labelColor=14171A)](#free-components-by-group)
+[![Free Components](https://img.shields.io/badge/Free%20Components-84-FFB200?style=flat-square&labelColor=14171A)](#free-components-by-group)
 [![MIT Icons](https://img.shields.io/badge/MIT%20Icons-1,067-FFB200?style=flat-square&labelColor=14171A)](./icons)
-[![Foundations](https://img.shields.io/badge/Foundations-5-FFB200?style=flat-square&labelColor=14171A)](#shared-foundations)
+[![Foundations](https://img.shields.io/badge/Foundations-6-FFB200?style=flat-square&labelColor=14171A)](#shared-foundations)
 [![React 19](https://img.shields.io/badge/React-19-14171A?style=flat-square&labelColor=272D33)](#what-is-included)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind%20CSS-v4-14171A?style=flat-square&labelColor=272D33)](#what-is-included)
 [![GitHub Stars](https://img.shields.io/github/stars/khiladisngh/thrum-ui?style=flat-square&color=FFB200&labelColor=14171A)](https://github.com/khiladisngh/thrum-ui/stargazers)
@@ -36,11 +36,11 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 .
 ├── icons/                  # 1,067 raw 24x24 MIT stroke SVGs organized by category
 ├── registry/
-│   ├── items/              # 87 shadcn-compatible JSON manifests (tier: free)
+│   ├── items/              # 90 shadcn-compatible JSON manifests (tier: free)
 │   └── thrum/
 │       ├── icons/          # 1,067 typed React icon components
-│       ├── lib/            # 5 shared foundations (motion, sound, chart, theme, glass)
-│       └── ui/             # 82 free animated UI & chart components
+│       ├── lib/            # 6 shared foundations (motion, sound, chart, theme, glass)
+│       └── ui/             # 84 free animated UI & chart components
 ├── LICENSE                 # MIT License
 └── README.md
 ```
@@ -49,10 +49,11 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 
 | Foundation | What it provides |
 |---|---|
+| `icon` | Zero-dependency 24px SVG icon base with opt-in CSP-safe CSS motion. |
 | `thrum-chart` | Scales, ticks, smooth paths, colour slots, number formatting, and the size and keyboard-cursor hooks every Thrum chart draws through. No dependencies beyond React. |
 | `thrum-material` | Crisp frosted glass for every surface in the library. Set data-material="frosted" on the page and menus, dialogs and cards turn translucent, with tunable transparency and blur and accessible solid fallbacks. |
 | `thrum-motion` | Shared durations, easings and springs, plus a reduced-motion hook. Data marks settle without overshoot; only chrome may spring. |
-| `thrum-sound` | Sixteen short interface sounds in one key, synthesised in the browser with no audio files, levelled and limited. Off until the visitor turns it on. |
+| `thrum-sound` | Procedural Web Audio sound engine with four sonic profiles and 46 semantic UI cues. Synthesised in the browser with zero audio files, levelled and soft-limited. |
 | `thrum-theme` | The Bench palette as a shadcn theme: warm greys, one amber signal colour and six chart colours checked for colour-blind readers, in light and dark. |
 
 ## Free components by group
@@ -62,21 +63,21 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 | **Blocks** | 2 | `app-shell`, `sign-in-form` |
 | **Charts** | 4 | `bar-chart`, `chart-legend`, `chart-tooltip`, `sparkline` |
 | **Controls** | 8 | `button-group`, `button`, `copy-button`, `icon-button`, `segmented-control`, `sound-toggle`, `toggle-group`, `toggle` |
-| **Display** | 14 | `avatar-group`, `avatar`, `badge`, `card`, `data-table`, `kbd`, `link`, `separator`, `skeleton`, `spinner`, `status-dot`, `table`, `tag`, `typography` |
+| **Display** | 15 | `avatar-group`, `avatar`, `badge`, `card`, `data-table`, `icon-surface`, `kbd`, `link`, `separator`, `skeleton`, `spinner`, `status-dot`, `table`, `tag`, `typography` |
 | **Effects** | 1 | `text-shimmer` |
 | **Feedback** | 3 | `alert`, `banner`, `empty-state` |
 | **Inputs** | 24 | `calendar`, `checkbox-group`, `checkbox`, `combobox`, `date-input`, `date-picker`, `date-range-picker`, `field`, `fieldset`, `form`, `input-group`, `input-otp`, `input`, `label`, `native-select`, `number-input`, `password-input`, `radio-group`, `search-field`, `select`, `slider`, `switch`, `textarea`, `theme-switcher` |
 | **Layout** | 7 | `accordion`, `aspect-ratio`, `carousel`, `collapsible`, `list`, `resizable-panels`, `scroll-area` |
 | **Navigation** | 4 | `breadcrumb`, `pagination`, `sidebar`, `tabs` |
 | **Numbers** | 1 | `animated-number` |
-| **Overlays** | 13 | `alert-dialog`, `command-palette`, `context-menu`, `dialog`, `drawer`, `dropdown-menu`, `hover-card`, `menubar`, `navigation-menu`, `popover`, `sheet`, `toast`, `tooltip` |
+| **Overlays** | 14 | `alert-dialog`, `command-palette`, `context-menu`, `dialog`, `drawer`, `dropdown-menu`, `floating-action-bar`, `hover-card`, `menubar`, `navigation-menu`, `popover`, `sheet`, `toast`, `tooltip` |
 | **Progress** | 1 | `progress-bar` |
 
 ## Free (MIT) vs Thrum Pro
 
 | Included | Thrum UI (MIT, this repo) | Thrum Pro (one-time licence) |
 |---|---|---|
-| React UI & chart components | **82** free components | All **168** components (+86 Pro) |
+| React UI & chart components | **84** free components | All **170** components (+86 Pro) |
 | Ready-made multi-chart dashboards | Included primitives | **7 complete dashboards** wired to live sample data |
 | MIT SVG & React icons | **1,067** icons | **1,067** icons |
 | Tunable Frosted Glass & sound foundations | Included | Included |

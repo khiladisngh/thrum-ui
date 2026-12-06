@@ -3,9 +3,13 @@ import { Icon, type IconProps } from "./icon";
 
 export function SearchIcon(props: IconProps) {
   return (
-    <Icon {...props}>
-      <circle cx="10.5" cy="10.5" r="6.75" />
-      <path d="M15 15L20.25 20.25" />
+    <Icon defaultAnimate="pulse" motionChoreography="search-peek" {...props}>
+      <g data-icon-part="0">
+        <circle cx="10.5" cy="10.5" r="6.75" />
+      </g>
+      <g data-icon-part="1">
+        <path d="M15 15L20.25 20.25" />
+      </g>
     </Icon>
   );
 }
