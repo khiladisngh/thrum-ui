@@ -2,7 +2,7 @@
 
 # Thrum UI
 
-**Free, MIT-licensed animated React UI components, charts, tunable Frosted Glass foundations, synthesised browser sound, and 1,067 stroke icons.**
+**Free, MIT-licensed animated React UI components, charts, tunable Frosted and Liquid Glass foundations, synthesised browser sound, and 1,067 stroke icons.**
 
 [![License: MIT](https://img.shields.io/github/license/khiladisngh/thrum-ui?style=flat-square&color=FFB200&labelColor=14171A)](./LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/khiladisngh/thrum-ui/ci.yml?branch=main&style=flat-square&label=CI&labelColor=14171A)](https://github.com/khiladisngh/thrum-ui/actions/workflows/ci.yml)
@@ -25,6 +25,7 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 |---|---|
 | **Instrument motion** | Numbers roll cleanly, bars and lines animate without overshoot, and ambient effects stop immediately under `prefers-reduced-motion`. |
 | **60 fps Frosted Glass** | Set `data-material="frosted"` to turn panels, dialogs, and controls translucent with tunable transparency and fog blur. |
+| **Liquid Glass** | Set `data-material="liquid"` for clear glass with a rim that bends the page behind it, with tunable refraction, rim width, colour split, glare and tint. Chromium bends; Safari and Firefox show clear glass with a lit edge. |
 | **Synthesised Web Audio sound** | 16 subtle interface sounds synthesised directly in the browser with zero audio files. Silent by default until opted in. |
 | **Accessible by default** | Single-tab-stop keyboard chart cursors (Arrow, Home, End, Escape), visually hidden data tables for screen readers, and verified light/dark contrast. |
 | **1,067 MIT stroke icons** | Drawn on a unified 24x24 grid and shipped both as clean raw SVGs (`icons/`) and typed React components (`registry/thrum/icons/`). |
@@ -51,7 +52,7 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 |---|---|
 | `icon` | Zero-dependency 24px SVG icon base with opt-in CSP-safe CSS motion. |
 | `thrum-chart` | Scales, ticks, smooth paths, colour slots, number formatting, and the size and keyboard-cursor hooks every Thrum chart draws through. No dependencies beyond React. |
-| `thrum-material` | Crisp frosted glass for every surface in the library. Set data-material="frosted" on the page and menus, dialogs and cards turn translucent, with tunable transparency and blur and accessible solid fallbacks. |
+| `thrum-material` | Frosted and liquid glass for every surface in the library. Set data-material on the page and menus, dialogs and cards turn translucent, with a real refracting rim on liquid glass and solid fallbacks. |
 | `thrum-motion` | Shared durations, easings and springs, plus a reduced-motion hook. Data marks settle without overshoot; only chrome may spring. |
 | `thrum-sound` | Procedural Web Audio sound engine with four sonic profiles and 46 semantic UI cues. Synthesised in the browser with zero audio files, levelled and soft-limited. |
 | `thrum-theme` | The Bench palette as a shadcn theme: warm greys, one amber signal colour and six chart colours checked for colour-blind readers, in light and dark. |
@@ -80,7 +81,7 @@ Every component, chart, foundation, and icon in this repository is plain, copyab
 | React UI & chart components | **84** free components | All **170** components (+86 Pro) |
 | Ready-made multi-chart dashboards | Included primitives | **7 complete dashboards** wired to live sample data |
 | MIT SVG & React icons | **1,067** icons | **1,067** icons |
-| Tunable Frosted Glass & sound foundations | Included | Included |
+| Tunable Frosted and Liquid Glass & sound foundations | Included | Included |
 | Plain TypeScript source ownership | MIT License | Yours to keep forever, no subscription |
 
 ## Licence

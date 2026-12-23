@@ -2,7 +2,7 @@
   "name": "icon-surface",
   "type": "registry:ui",
   "title": "Icon frame",
-  "description": "Solid or Frosted icon frame with Stroke, Plate and Duotone looks.",
+  "description": "Solid, Frosted or Liquid icon frame with Stroke, Plate and Duotone looks.",
   "registryDependencies": [
     "@thrum/thrum-material",
     "@thrum/icon"

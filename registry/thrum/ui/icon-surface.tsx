@@ -5,12 +5,12 @@ import { useCallback, useEffect, useRef, useState, type ComponentProps, type CSS
 import { cn } from "@/lib/utils";
 import type { IconTrigger } from "@/registry/thrum/icons/icon";
 
-export type IconSurface = "none" | "solid" | "frosted";
+export type IconSurface = "none" | "solid" | "frosted" | "liquid";
 export type IconLook = "stroke" | "plate" | "duotone";
 export type IconFrameSize = "sm" | "md" | "lg" | "xl";
 
 export type IconFrameProps = ComponentProps<"span"> & {
-  /** Frame material: `"none"` for bare iconography, `"solid"` for an opaque control tile, or `"frosted"` for translucent frosted glass. */
+  /** Frame material: `"none"` for bare iconography, `"solid"` for an opaque control tile, `"frosted"` for frosted glass, or `"liquid"` for refracting liquid glass. */
   surface?: IconSurface;
   /** Visual treatment of the icon inside the frame: `"stroke"`, `"plate"` (tinted engraved tile), or `"duotone"` (soft fill under stroke). */
   look?: IconLook;
@@ -33,10 +33,11 @@ const SURFACE_CLASS: Record<IconSurface, string> = {
   none: "border-transparent bg-transparent",
   solid: "border-border bg-card shadow-xs",
   frosted: "border-border bg-card",
+  liquid: "border-border bg-card",
 };
 
 /**
- * Companion surface frame for Thrum icons: Solid or Frosted glass (never opaque-incompatible effects)
+ * Companion surface frame for Thrum icons: Solid, Frosted glass, or Liquid glass
  * paired with Stroke, Plate, or Duotone treatments. Emits `data-surface="control"` for Thrum's material system.
  */
 export function IconFrame({
@@ -72,9 +73,9 @@ export function IconFrame({
     </span>
   );
 
-  if (surface === "frosted") {
+  if (surface === "frosted" || surface === "liquid") {
     return (
-      <span data-material="frosted" className="inline-flex shrink-0">
+      <span data-material={surface} className="inline-flex shrink-0">
         {frame}
       </span>
     );

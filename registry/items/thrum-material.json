@@ -2,10 +2,14 @@
   "name": "thrum-material",
   "type": "registry:item",
   "title": "Thrum materials",
-  "description": "Crisp frosted glass for every surface in the library. Set data-material=\"frosted\" on the page and menus, dialogs and cards turn translucent, with tunable transparency and blur and accessible solid fallbacks.",
+  "description": "Frosted and liquid glass for every surface in the library. Set data-material on the page and menus, dialogs and cards turn translucent, with a real refracting rim on liquid glass and solid fallbacks.",
   "files": [
     {
       "path": "registry/thrum/lib/thrum-material.tsx",
+      "type": "registry:lib"
+    },
+    {
+      "path": "registry/thrum/lib/thrum-lens.ts",
       "type": "registry:lib"
     }
   ],
@@ -24,29 +28,73 @@
       "--thrum-t": "var(--thrum-glass-transparency, 45%)",
       "--thrum-f": "var(--thrum-glass-fog, 20px)"
     },
+    ":where([data-material=\"liquid\"]) [data-surface]": {
+      "--thrum-t": "var(--thrum-glass-transparency, 84%)",
+      "--thrum-f": "var(--thrum-glass-fog, 2px)",
+      "--thrum-tint": "var(--thrum-glass-tint, 100%)",
+      "--thrum-shade": "brightness(calc(100% + var(--thrum-tint, 100%) * 0.15))"
+    },
+    ":where([data-material=\"liquid\"]) [data-surface]:where([data-surface=\"control\"])": {
+      "--thrum-f": "calc(var(--thrum-glass-fog, 2px) * 0.5)"
+    },
+    ":where([data-material=\"liquid\"]) [data-surface]:where([data-surface=\"panel\"])": {
+      "--thrum-t": "calc(var(--thrum-glass-transparency, 84%) * 0.8)",
+      "--thrum-f": "calc(var(--thrum-glass-fog, 2px) * 2)"
+    },
     ":where([data-material]) [data-surface]": {
-      "--background": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-background))",
-      "--card": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-card))",
-      "--popover": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-popover))",
-      "--muted": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-muted))",
-      "--secondary": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-secondary))",
-      "--accent": "color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-accent))",
+      "--background": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-background)) var(--thrum-tint, 100%), transparent)",
+      "--card": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-card)) var(--thrum-tint, 100%), transparent)",
+      "--popover": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-popover)) var(--thrum-tint, 100%), transparent)",
+      "--muted": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-muted)) var(--thrum-tint, 100%), transparent)",
+      "--secondary": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-secondary)) var(--thrum-tint, 100%), transparent)",
+      "--accent": "color-mix(in srgb, color-mix(in srgb, transparent var(--thrum-t), var(--thrum-base-accent)) var(--thrum-tint, 100%), transparent)",
       "--muted-foreground": "color-mix(in srgb, var(--foreground) 85%, var(--thrum-base-card))",
       "-webkit-backdrop-filter": "blur(var(--thrum-f)) saturate(165%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
       "backdrop-filter": "blur(var(--thrum-f)) saturate(165%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
-      "box-shadow": "inset 0 1px 0 0 rgb(255 255 255 / 0.14), inset 0 0 0 1px rgb(255 255 255 / 0.08), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+      "box-shadow": "inset 0 1px 0 0 rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.38)), inset 0 0 0 1px rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.16)), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
     },
     ":where(.dark, [data-theme=\"dark\"]) [data-surface]": {
-      "--thrum-shade": "brightness(0.62)"
+      "--thrum-shade": "brightness(calc(100% - var(--thrum-tint, 100%) * 0.38))"
     },
     ":where([data-material]:is(.dark, [data-theme=\"dark\"]), [data-material] :is(.dark, [data-theme=\"dark\"]), :is(.dark, [data-theme=\"dark\"]) [data-material]) [data-surface]:where(:not([data-surface=\"accent\"]))": {
       "--destructive": "color-mix(in srgb, var(--thrum-base-destructive, #ff5a47) 58%, white)"
+    },
+    ":where([data-material=\"liquid\"]) [data-surface]:where(:not([data-lens]))": {
+      "-webkit-backdrop-filter": "blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
+      "backdrop-filter": "blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
+      "background-image": "radial-gradient(260px circle at var(--thrum-mx, 18%) var(--thrum-my, 12%), rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.16)), transparent 62%), linear-gradient(135deg, rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.1)) 0%, transparent 42%, transparent 68%, rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.05)) 100%)",
+      "box-shadow": "inset 1.5px 1.5px 0 0 rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.68)), inset -1px -1px 0 0 rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.26)), inset 0 0 0 1px rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.2)), inset 1px 0 3px 0 rgb(120 210 255 / calc(var(--thrum-glass-dispersion, 14%) * 0.55)), inset -1px 0 3px 0 rgb(255 180 140 / calc(var(--thrum-glass-dispersion, 14%) * 0.45)), inset 0 0 16px 0 rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.1)), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+    },
+    ":where([data-material=\"liquid\"]) [data-surface]:where([data-lens])": {
+      "-webkit-backdrop-filter": "var(--thrum-lens) blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
+      "backdrop-filter": "var(--thrum-lens) blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
+      "background-image": "var(--thrum-rim, none), radial-gradient(260px circle at var(--thrum-mx, 18%) var(--thrum-my, 12%), rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.16)), transparent 62%), linear-gradient(135deg, rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.1)) 0%, transparent 42%, transparent 68%, rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.05)) 100%)",
+      "background-origin": "border-box",
+      "background-size": "100% 100%, auto, auto",
+      "background-repeat": "no-repeat",
+      "box-shadow": "inset 0 10px 16px -12px rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.36)), inset 0 -10px 18px -12px rgb(0 0 0 / calc(var(--thrum-glass-glare, 75%) * 0.45)), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+    },
+    ":where([data-material=\"liquid\"]) [data-surface]:where([data-thrum-lens=\"off\"])": {
+      "background-image": "none",
+      "box-shadow": "inset 0 1px 0 0 rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.38)), inset 0 0 0 1px rgb(255 255 255 / calc(var(--thrum-glass-glare, 75%) * 0.16)), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+    },
+    ":where([data-lens-scroll]) [data-lens]": {
+      "-webkit-backdrop-filter": "blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))",
+      "backdrop-filter": "blur(var(--thrum-f)) saturate(140%) var(--thrum-glass-shade, var(--thrum-shade, brightness(1.06)))"
     },
     ":where([data-material] [data-surface]) [data-surface]:where([data-surface=\"panel\"], [data-surface=\"control\"])": {
       "-webkit-backdrop-filter": "none",
       "backdrop-filter": "none",
       "background-image": "none",
       "box-shadow": "var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+    },
+    "@media (prefers-reduced-motion: no-preference)": {
+      ":where([data-material=\"liquid\"]:not([data-motion=\"reduced\"], [data-motion=\"reduced\"] *)) [data-surface=\"control\"]:where(:not(input, textarea, [data-slot=\"slider-thumb\"]))": {
+        "transition": "transform 280ms cubic-bezier(0.22, 1.4, 0.36, 1), background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out"
+      },
+      ":where([data-material=\"liquid\"]:not([data-motion=\"reduced\"], [data-motion=\"reduced\"] *)) [data-surface=\"control\"]:where(:not(input, textarea, [data-slot=\"slider-thumb\"], :disabled, [aria-disabled=\"true\"])):active": {
+        "transform": "scale(0.975)"
+      }
     },
     ":where([data-material]) [data-surface]:where([data-surface=\"accent\"])": {
       "--background": "var(--thrum-base-background)",
@@ -59,8 +107,8 @@
       "--destructive": "color-mix(in srgb, var(--thrum-base-destructive) 92%, transparent)",
       "-webkit-backdrop-filter": "blur(10px) saturate(180%)",
       "backdrop-filter": "blur(10px) saturate(180%)",
-      "background-image": "linear-gradient(135deg, rgb(255 255 255 / 0.16), rgb(255 255 255 / 0) 50%)",
-      "box-shadow": "inset 0 1px 0 0 rgb(255 255 255 / 0.22), inset 0 0 0 1px rgb(255 255 255 / 0.1), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
+      "background-image": "linear-gradient(135deg, rgb(255 255 255 / 0.34), rgb(255 255 255 / 0) 44%, rgb(255 255 255 / 0) 64%, rgb(255 255 255 / 0.14))",
+      "box-shadow": "inset 1.5px 1.5px 0 0 rgb(255 255 255 / 0.48), inset -1px -1px 0 0 rgb(255 255 255 / 0.2), inset 0 0 0 1px rgb(255 255 255 / 0.14), var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000)"
     },
     "@media (prefers-reduced-transparency: reduce), (prefers-contrast: more)": {
       ":where([data-material]) [data-surface]": {
